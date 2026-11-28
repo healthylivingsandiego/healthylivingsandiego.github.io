@@ -1,7 +1,111 @@
 {
-  "generated_at": "2026-11-27T22:30:23.628704+00:00",
-  "story_count": 76,
+  "generated_at": "2026-11-28T21:34:34.821058+00:00",
+  "story_count": 87,
   "stories": [
+    {
+      "headline": "A library door broke and the community hoped for a quick fix. They’re still waiting six months later",
+      "published": "2026-11-28T20:10:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "A library door broke and the community hoped for a quick fix. They’re still waiting six months later",
+          "link": "https://timesofsandiego.com/life/2026/11/28/san-diego-red-tape-library-door-broken-six-months/",
+          "published": "2026-11-28T20:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Scripps researchers study aerosols across the Arctic – and their effect on climate change",
+      "published": "2026-11-28T19:40:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Scripps researchers study aerosols across the Arctic – and their effect on climate change",
+          "link": "https://timesofsandiego.com/education/2026/11/28/scripps-oceanography-climate-change-arctic-clouds-2/",
+          "published": "2026-11-28T19:40:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Want to avoid holiday cyberscams? This city website can help you shop safely",
+      "published": "2026-11-28T19:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Want to avoid holiday cyberscams? This city website can help you shop safely",
+          "link": "https://timesofsandiego.com/data/2026/11/28/want-to-avoid-holiday-cyberscams-this-city-website-can-help-you-shop-safely/",
+          "published": "2026-11-28T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Southern California endures historic coastal flooding and devastating waves over Thanksgiving",
+      "published": "2026-11-28T17:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Southern California endures historic coastal flooding and devastating waves over Thanksgiving",
+          "link": "https://timesofsandiego.com/weather/2026/11/28/southern-california-endures-historic-coastal-flooding-and-devastating-waves-over-thanksgiving/",
+          "published": "2026-11-28T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Obituary – Fernando Garcia Acuña",
+      "published": "2026-11-28T15:05:48+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Obituary – Fernando Garcia Acuña",
+          "link": "https://thecoastnews.com/obituary-fernando-garcia-acuna/",
+          "published": "2026-11-28T15:05:48+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "How the label ‘Packed in San Diego’ became a mainstay for households around the US",
+      "published": "2026-11-28T15:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "How the label ‘Packed in San Diego’ became a mainstay for households around the US",
+          "link": "https://timesofsandiego.com/history/2026/11/28/how-the-label-packed-in-san-diego-became-a-mainstay-for-households-around-the-us/",
+          "published": "2026-11-28T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Olivenhain water district honors 2026 Pure Excellence winners",
+      "published": "2026-11-28T01:23:57+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Olivenhain water district honors 2026 Pure Excellence winners",
+          "link": "https://www.northcoastcurrent.com/north-coast-life/2026/11/olivenhain-water-district-honors-2026-pure-excellence-winners/",
+          "published": "2026-11-28T01:23:57+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Pedestrian in critical condition after being hit by car in Oceanside: police",
+      "published": "2026-11-27T23:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Pedestrian in critical condition after being hit by car in Oceanside: police",
+          "link": "https://timesofsandiego.com/crime/2026/11/27/pedestrian-in-critical-condition-after-being-hit-by-car-in-oceanside-police/",
+          "published": "2026-11-27T23:00:00+00:00"
+        }
+      ]
+    },
     {
       "headline": "Despite continuing to drop, Thanksgiving Day gas prices still set record high for San Diego County",
       "published": "2026-11-27T21:30:00+00:00",
@@ -55,19 +159,6 @@
       ]
     },
     {
-      "headline": "Grossmont Center open for holiday shoppers while owner plans new dining options",
-      "published": "2026-11-27T18:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Grossmont Center open for holiday shoppers while owner plans new dining options",
-          "link": "https://timesofsandiego.com/business/2026/11/27/grossmont-center-open-for-holiday-shoppers-while-owner-plans-new-dining-options/",
-          "published": "2026-11-27T18:00:00+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Sheriff’s detectives investigate shooting death in Vista",
       "published": "2026-11-27T17:04:14+00:00",
       "outlet_count": 1,
@@ -94,45 +185,6 @@
       ]
     },
     {
-      "headline": "Vatrer Power celebrates Black Friday with battery giveaways to power your next adventure",
-      "published": "2026-11-27T17:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Vatrer Power celebrates Black Friday with battery giveaways to power your next adventure",
-          "link": "https://timesofsandiego.com/branded-content/2026/11/27/vatrer-power-celebrates-black-friday-with-battery-giveaways-to-power-your-next-adventure/",
-          "published": "2026-11-27T17:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "La Mesa Courier: November 27, 2026",
-      "published": "2026-11-27T17:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "La Mesa Courier: November 27, 2026",
-          "link": "https://timesofsandiego.com/print-editions/2026/11/27/la-mesa-courier-november-27-2026/",
-          "published": "2026-11-27T17:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Peninsula Beacon: November 27, 2026",
-      "published": "2026-11-27T17:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Peninsula Beacon: November 27, 2026",
-          "link": "https://timesofsandiego.com/print-editions/2026/11/27/peninsula-beacon-november-27-2026/",
-          "published": "2026-11-27T17:00:00+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Opinion: When medical judgment becomes evidence, cancer care suffers",
       "published": "2026-11-27T16:56:23+00:00",
       "outlet_count": 1,
@@ -142,32 +194,6 @@
           "title": "Opinion: When medical judgment becomes evidence, cancer care suffers",
           "link": "https://thecoastnews.com/opinion-when-medical-judgment-becomes-evidence-cancer-care-suffers/",
           "published": "2026-11-27T16:56:23+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Shop Small Saturday and play OBeachy Bingo through December in Ocean Beach",
-      "published": "2026-11-27T16:55:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Shop Small Saturday and play OBeachy Bingo through December in Ocean Beach",
-          "link": "https://timesofsandiego.com/business/2026/11/27/shop-small-saturday-and-play-obeachy-bingo-through-december-in-ocean-beach/",
-          "published": "2026-11-27T16:55:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego’s Liberty Station celebrates the holidays — A list of family-friendly holiday events",
-      "published": "2026-11-27T16:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "San Diego’s Liberty Station celebrates the holidays — A list of family-friendly holiday events",
-          "link": "https://timesofsandiego.com/san-diego-events/2026/11/27/san-diegos-liberty-station-celebrates-the-holidays-a-list-of-family-friendly-holiday-events/",
-          "published": "2026-11-27T16:00:00+00:00"
         }
       ]
     },
@@ -472,14 +498,14 @@
     },
     {
       "headline": "Ocean Beach’s Pearl Hotel: From Seaside Lodging House to International Hostel",
-      "published": "2026-11-25T17:34:38+00:00",
+      "published": "2026-11-25T19:34:38+02:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
           "title": "Ocean Beach’s Pearl Hotel: From Seaside Lodging House to International Hostel",
-          "link": "https://obrag.org/2026/11/ocean-beachs-pearl-hotel-from-seaside-lodging-house-to-international-hostel/",
-          "published": "2026-11-25T17:34:38+00:00"
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDz1mdechC_stAGw1tYKtDyr?utm_source=follow.it",
+          "published": "2026-11-25T19:34:38+02:00"
         }
       ]
     },
@@ -718,6 +744,19 @@
       ]
     },
     {
+      "headline": "Trump Hands World Leadership to China",
+      "published": "2026-11-24T19:55:50+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Trump Hands World Leadership to China",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxcfrze6wV1Gc-9T5C7JsAl?utm_source=follow.it",
+          "published": "2026-11-24T19:55:50+02:00"
+        }
+      ]
+    },
+    {
       "headline": "Report Shows Significant Reductions in Gun Violence Across the County",
       "published": "2026-11-24T19:44:06+00:00",
       "outlet_count": 1,
@@ -731,54 +770,15 @@
       ]
     },
     {
-      "headline": "La Mirada Academy to return to elementary grades in 2027",
-      "published": "2026-11-24T19:30:34+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "La Mirada Academy to return to elementary grades in 2027",
-          "link": "https://thecoastnews.com/la-mirada-academy-to-return-to-elementary-grades-in-2027/",
-          "published": "2026-11-24T19:30:34+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Trump Hands World Leadership to China",
-      "published": "2026-11-24T17:55:50+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Trump Hands World Leadership to China",
-          "link": "https://obrag.org/2026/11/trump-hands-world-leadership-to-china/",
-          "published": "2026-11-24T17:55:50+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "The Holidays are Here, Remember to Double-Check Your Receipts",
-      "published": "2026-11-24T17:44:26+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "The Holidays are Here, Remember to Double-Check Your Receipts",
-          "link": "https://www.countynewscenter.com/the-holidays-are-here-remember-to-double-check-your-receipts/?utm_source=rss&utm_medium=rss&utm_campaign=the-holidays-are-here-remember-to-double-check-your-receipts",
-          "published": "2026-11-24T17:44:26+00:00"
-        }
-      ]
-    },
-    {
       "headline": "No More Enforcers as We Move On",
-      "published": "2026-11-24T17:42:53+00:00",
+      "published": "2026-11-24T19:42:53+02:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
           "title": "No More Enforcers as We Move On",
-          "link": "https://obrag.org/2026/11/no-more-enforcers-as-we-move-on/",
-          "published": "2026-11-24T17:42:53+00:00"
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyV1z5q7mCdbMi3VDybq_GJ?utm_source=follow.it",
+          "published": "2026-11-24T19:42:53+02:00"
         }
       ]
     }
