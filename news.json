@@ -1,7 +1,189 @@
 {
-  "generated_at": "2026-11-28T21:34:34.821058+00:00",
-  "story_count": 87,
+  "generated_at": "2026-11-29T21:34:18.640097+00:00",
+  "story_count": 79,
   "stories": [
+    {
+      "headline": "Ciudad de San Diego ofrece recursos gratuitos para evitar fraudes cibernéticos durante las compras navideñas",
+      "published": "2026-11-29T20:27:14+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Ciudad de San Diego ofrece recursos gratuitos para evitar fraudes cibernéticos durante las compras navideñas",
+          "link": "https://timesofsandiego.com/community/2026/11/29/ciudad-de-san-diego-ofrece-recursos-gratuitos-para-evitar-fraudes-ciberneticos-durante-las-compras-navidenas/",
+          "published": "2026-11-29T20:27:14+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Comité de Transporte rechaza entregar la ciudad el control total de fondos de estacionamiento",
+      "published": "2026-11-29T20:10:01+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Comité de Transporte rechaza entregar la ciudad el control total de fondos de estacionamiento",
+          "link": "https://timesofsandiego.com/community/2026/11/29/distritos-estacionamiento-san-diego-fondos/",
+          "published": "2026-11-29T20:10:01+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "‘Smart’ implants are driving up health costs — even when patients don’t ask for them",
+      "published": "2026-11-29T20:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "‘Smart’ implants are driving up health costs — even when patients don’t ask for them",
+          "link": "https://timesofsandiego.com/health/2026/11/29/smart-implants-are-driving-up-health-costs-even-when-patients-dont-ask-for-them/",
+          "published": "2026-11-29T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Un auditor encuentra supervisión insuficiente de los pagos de Medi-Cal",
+      "published": "2026-11-29T19:37:34+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Un auditor encuentra supervisión insuficiente de los pagos de Medi-Cal",
+          "link": "https://timesofsandiego.com/health/2026/11/29/auditoria-medi-cal-pagos-indebidos-california/",
+          "published": "2026-11-29T19:37:34+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Another rape reported at CSUSM student housing",
+      "published": "2026-11-29T19:28:56+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Another rape reported at CSUSM student housing",
+          "link": "https://thecoastnews.com/another-rape-reported-at-csusm-student-housing/",
+          "published": "2026-11-29T19:28:56+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Mike Love — RIP",
+      "published": "2026-11-29T19:22:33+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Mike Love — RIP",
+          "link": "https://obrag.org/2026/11/mike-love-rip/",
+          "published": "2026-11-29T19:22:33+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Woman arrested for allegedly starting tree fire near Vista Courthouse",
+      "published": "2026-11-29T18:05:45+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Woman arrested for allegedly starting tree fire near Vista Courthouse",
+          "link": "https://timesofsandiego.com/crime/2026/11/29/woman-arrested-for-allegedly-starting-tree-fire-near-vista-courthouse/",
+          "published": "2026-11-29T18:05:45+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The e-bike permit must work on Coronado’s streets",
+      "published": "2026-11-29T17:47:12+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Coronado Times",
+          "title": "The e-bike permit must work on Coronado’s streets",
+          "link": "https://coronadotimes.com/news/2026/11/29/the-e-bike-permit-must-work-on-coronados-streets/",
+          "published": "2026-11-29T17:47:12+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "What the blue wave could mean for California’s economy",
+      "published": "2026-11-29T17:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "What the blue wave could mean for California’s economy",
+          "link": "https://timesofsandiego.com/politics/2026/11/29/what-the-blue-wave-could-mean-for-californias-economy/",
+          "published": "2026-11-29T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Auditor cites insufficient oversight of Medi-Cal payments",
+      "published": "2026-11-29T15:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Auditor cites insufficient oversight of Medi-Cal payments",
+          "link": "https://timesofsandiego.com/health/2026/11/29/auditor-cites-insufficient-oversight-of-medi-cal-payments/",
+          "published": "2026-11-29T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Oceanside digital marketing agency Echo Local expands nationwide",
+      "published": "2026-11-29T01:29:26+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Oceanside digital marketing agency Echo Local expands nationwide",
+          "link": "https://www.northcoastcurrent.com/business-notes/2026/11/oceanside-digital-marketing-agency-echo-local-expands-nationwide/",
+          "published": "2026-11-29T01:29:26+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Studio ACE events celebrate Giving Tuesday and holiday season",
+      "published": "2026-11-29T01:10:33+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Studio ACE events celebrate Giving Tuesday and holiday season",
+          "link": "https://www.northcoastcurrent.com/in-the-spirit/2026/11/studio-ace-events-celebrate-giving-tuesday-and-holiday-season/",
+          "published": "2026-11-29T01:10:33+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Rain could return to San Diego County on Tuesday and Wednesday: NWS",
+      "published": "2026-11-29T00:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Rain could return to San Diego County on Tuesday and Wednesday: NWS",
+          "link": "https://timesofsandiego.com/weather/2026/11/28/rain-could-return-to-san-diego-county-on-tuesday-and-wednesday-nws/",
+          "published": "2026-11-29T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "‘American Idol of ballet’ gives three San Diego dancers more than a shot at stardom",
+      "published": "2026-11-28T22:05:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "‘American Idol of ballet’ gives three San Diego dancers more than a shot at stardom",
+          "link": "https://timesofsandiego.com/arts/2026/11/28/american-idol-ballet-san-diego-dancers/",
+          "published": "2026-11-28T22:05:00+00:00"
+        }
+      ]
+    },
     {
       "headline": "A library door broke and the community hoped for a quick fix. They’re still waiting six months later",
       "published": "2026-11-28T20:10:00+00:00",
@@ -12,45 +194,6 @@
           "title": "A library door broke and the community hoped for a quick fix. They’re still waiting six months later",
           "link": "https://timesofsandiego.com/life/2026/11/28/san-diego-red-tape-library-door-broken-six-months/",
           "published": "2026-11-28T20:10:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Scripps researchers study aerosols across the Arctic – and their effect on climate change",
-      "published": "2026-11-28T19:40:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Scripps researchers study aerosols across the Arctic – and their effect on climate change",
-          "link": "https://timesofsandiego.com/education/2026/11/28/scripps-oceanography-climate-change-arctic-clouds-2/",
-          "published": "2026-11-28T19:40:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Want to avoid holiday cyberscams? This city website can help you shop safely",
-      "published": "2026-11-28T19:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Want to avoid holiday cyberscams? This city website can help you shop safely",
-          "link": "https://timesofsandiego.com/data/2026/11/28/want-to-avoid-holiday-cyberscams-this-city-website-can-help-you-shop-safely/",
-          "published": "2026-11-28T19:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Southern California endures historic coastal flooding and devastating waves over Thanksgiving",
-      "published": "2026-11-28T17:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Southern California endures historic coastal flooding and devastating waves over Thanksgiving",
-          "link": "https://timesofsandiego.com/weather/2026/11/28/southern-california-endures-historic-coastal-flooding-and-devastating-waves-over-thanksgiving/",
-          "published": "2026-11-28T17:00:00+00:00"
         }
       ]
     },
@@ -68,19 +211,6 @@
       ]
     },
     {
-      "headline": "How the label ‘Packed in San Diego’ became a mainstay for households around the US",
-      "published": "2026-11-28T15:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "How the label ‘Packed in San Diego’ became a mainstay for households around the US",
-          "link": "https://timesofsandiego.com/history/2026/11/28/how-the-label-packed-in-san-diego-became-a-mainstay-for-households-around-the-us/",
-          "published": "2026-11-28T15:00:00+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Olivenhain water district honors 2026 Pure Excellence winners",
       "published": "2026-11-28T01:23:57+00:00",
       "outlet_count": 1,
@@ -90,71 +220,6 @@
           "title": "Olivenhain water district honors 2026 Pure Excellence winners",
           "link": "https://www.northcoastcurrent.com/north-coast-life/2026/11/olivenhain-water-district-honors-2026-pure-excellence-winners/",
           "published": "2026-11-28T01:23:57+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Pedestrian in critical condition after being hit by car in Oceanside: police",
-      "published": "2026-11-27T23:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Pedestrian in critical condition after being hit by car in Oceanside: police",
-          "link": "https://timesofsandiego.com/crime/2026/11/27/pedestrian-in-critical-condition-after-being-hit-by-car-in-oceanside-police/",
-          "published": "2026-11-27T23:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Despite continuing to drop, Thanksgiving Day gas prices still set record high for San Diego County",
-      "published": "2026-11-27T21:30:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Despite continuing to drop, Thanksgiving Day gas prices still set record high for San Diego County",
-          "link": "https://timesofsandiego.com/transportation/2026/11/27/despite-continuing-to-drop-thanksgiving-day-gas-prices-still-set-record-high-for-san-diego-county/",
-          "published": "2026-11-27T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Transportation committee rejects effort to permanently remove parking district power",
-      "published": "2026-11-27T21:15:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Transportation committee rejects effort to permanently remove parking district power",
-          "link": "https://timesofsandiego.com/politics/2026/11/27/san-diego-transportation-rejects-end-parking-district-power/",
-          "published": "2026-11-27T21:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Record number of low-income seniors enjoy Thanksgiving dinner at downtown wellness center",
-      "published": "2026-11-27T20:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Record number of low-income seniors enjoy Thanksgiving dinner at downtown wellness center",
-          "link": "https://timesofsandiego.com/community/2026/11/27/record-number-of-low-income-seniors-enjoy-thanksgiving-dinner-at-downtown-wellness-center/",
-          "published": "2026-11-27T20:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego approves $51 annual permit fee for out-of-town cannabis deliveries",
-      "published": "2026-11-27T19:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "San Diego approves $51 annual permit fee for out-of-town cannabis deliveries",
-          "link": "https://timesofsandiego.com/business/2026/11/27/san-diego-approves-51-annual-permit-fee-for-out-of-town-cannabis-deliveries/",
-          "published": "2026-11-27T19:00:00+00:00"
         }
       ]
     },
@@ -498,14 +563,14 @@
     },
     {
       "headline": "Ocean Beach’s Pearl Hotel: From Seaside Lodging House to International Hostel",
-      "published": "2026-11-25T19:34:38+02:00",
+      "published": "2026-11-25T17:34:38+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
           "title": "Ocean Beach’s Pearl Hotel: From Seaside Lodging House to International Hostel",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDz1mdechC_stAGw1tYKtDyr?utm_source=follow.it",
-          "published": "2026-11-25T19:34:38+02:00"
+          "link": "https://obrag.org/2026/11/ocean-beachs-pearl-hotel-from-seaside-lodging-house-to-international-hostel/",
+          "published": "2026-11-25T17:34:38+00:00"
         }
       ]
     },
@@ -714,71 +779,6 @@
           "title": "Oceanside moves to cap local campaign contributions",
           "link": "https://thecoastnews.com/oceanside-moves-to-cap-local-campaign-contributions/",
           "published": "2026-11-24T22:28:13+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Oceanside council unanimously renames Cesar Chavez Park",
-      "published": "2026-11-24T20:18:58+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Oceanside council unanimously renames Cesar Chavez Park",
-          "link": "https://thecoastnews.com/oceanside-council-unanimously-renames-cesar-chavez-park/",
-          "published": "2026-11-24T20:18:58+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Cartoon: Scott Chambers",
-      "published": "2026-11-24T20:07:01+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Cartoon: Scott Chambers",
-          "link": "https://thecoastnews.com/cartoon-scott-chambers-338/",
-          "published": "2026-11-24T20:07:01+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Trump Hands World Leadership to China",
-      "published": "2026-11-24T19:55:50+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Trump Hands World Leadership to China",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxcfrze6wV1Gc-9T5C7JsAl?utm_source=follow.it",
-          "published": "2026-11-24T19:55:50+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Report Shows Significant Reductions in Gun Violence Across the County",
-      "published": "2026-11-24T19:44:06+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "Report Shows Significant Reductions in Gun Violence Across the County",
-          "link": "https://www.countynewscenter.com/report-shows-significant-reductions-in-gun-violence-across-the-county/?utm_source=rss&utm_medium=rss&utm_campaign=report-shows-significant-reductions-in-gun-violence-across-the-county",
-          "published": "2026-11-24T19:44:06+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "No More Enforcers as We Move On",
-      "published": "2026-11-24T19:42:53+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "No More Enforcers as We Move On",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyV1z5q7mCdbMi3VDybq_GJ?utm_source=follow.it",
-          "published": "2026-11-24T19:42:53+02:00"
         }
       ]
     }
