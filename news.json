@@ -1,7 +1,683 @@
 {
-  "generated_at": "2026-12-01T04:28:21.149720+00:00",
-  "story_count": 78,
+  "generated_at": "2026-12-02T12:16:10.112437+00:00",
+  "story_count": 101,
   "stories": [
+    {
+      "headline": "New Padres Owners Go ‘All In’ Before Locking Out",
+      "published": "2026-12-02T10:15:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "New Padres Owners Go ‘All In’ Before Locking Out",
+          "link": "https://voiceofsandiego.org/2026/12/02/new-padres-owners-go-all-in-before-locking-out/",
+          "published": "2026-12-02T10:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "A Once Outsider Candidate Goes Insider with Chief of Staff Choice",
+      "published": "2026-12-02T02:03:29+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "A Once Outsider Candidate Goes Insider with Chief of Staff Choice",
+          "link": "https://voiceofsandiego.org/2026/12/01/a-once-outsider-candidate-goes-insider-with-chief-of-staff-choice/",
+          "published": "2026-12-02T02:03:29+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
+      "published": "2026-12-02T01:37:55+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
+          "link": "https://timesofsandiego.com/weather/2026/12/01/una-persona-muere-mientras-fuertes-lluvias-provocan-inundaciones-en-baja-california-tijuana-activa-respuesta-de-emergencia/",
+          "published": "2026-12-02T01:37:55+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Viskanta wins Encinitas mayor’s race by 118 votes",
+      "published": "2026-12-02T01:17:58+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Viskanta wins Encinitas mayor’s race by 118 votes",
+          "link": "https://www.northcoastcurrent.com/election-2026/2026/12/viskanta-wins-encinitas-mayors-race-by-118-votes/",
+          "published": "2026-12-02T01:17:58+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "With lockout pending, Padres new owners put financial stamp on team with flurry of moves",
+      "published": "2026-12-02T00:27:04+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "With lockout pending, Padres new owners put financial stamp on team with flurry of moves",
+          "link": "https://timesofsandiego.com/sports/2026/12/01/padres-felicianp-jones-signings-lockout-miller-suzuki-king/",
+          "published": "2026-12-02T00:27:04+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Fallen tree damages four cars, home in Leucadia during storm",
+      "published": "2026-12-02T00:24:17+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Fallen tree damages four cars, home in Leucadia during storm",
+          "link": "https://thecoastnews.com/fallen-tree-damages-four-cars-home-in-leucadia-during-storm/",
+          "published": "2026-12-02T00:24:17+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Here’s how Tuesday’s storms are affecting San Diego County",
+      "published": "2026-12-02T00:17:34+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Here’s how Tuesday’s storms are affecting San Diego County",
+          "link": "https://timesofsandiego.com/weather/2026/12/01/heres-how-tuesdays-storms-are-affecting-san-diego-county/",
+          "published": "2026-12-02T00:17:34+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego delegation divided as House passes sweeping energy permitting bill",
+      "published": "2026-12-02T00:00:57+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego delegation divided as House passes sweeping energy permitting bill",
+          "link": "https://timesofsandiego.com/politics/2026/12/01/peters-levin-democrats-baaja-permit-reform-clean-energy/",
+          "published": "2026-12-02T00:00:57+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Antes de convertirse en un ícono laboral, Dolores Huerta fue maestra. ‘Nunca dejó de enseñar’",
+      "published": "2026-12-01T23:46:15+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Antes de convertirse en un ícono laboral, Dolores Huerta fue maestra. ‘Nunca dejó de enseñar’",
+          "link": "https://timesofsandiego.com/community/2026/12/01/antes-de-convertirse-en-un-icono-laboral-dolores-huerta-fue-maestra-nunca-dejo-de-ensenar/",
+          "published": "2026-12-01T23:46:15+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Más allá de un techo: las historias de cinco californianos que lograron dejar la vida en la calle",
+      "published": "2026-12-01T23:38:33+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Más allá de un techo: las historias de cinco californianos que lograron dejar la vida en la calle",
+          "link": "https://timesofsandiego.com/community/2026/12/01/mas-alla-de-un-techo-las-historias-de-cinco-californianos-que-lograron-dejar-la-vida-en-la-calle/",
+          "published": "2026-12-01T23:38:33+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The 3 products most people actually need in a skincare routine",
+      "published": "2026-12-01T23:31:41+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "The 3 products most people actually need in a skincare routine",
+          "link": "https://thecoastnews.com/the-3-products-most-people-actually-need-in-a-skincare-routine/",
+          "published": "2026-12-01T23:31:41+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The art of rest",
+      "published": "2026-12-01T23:23:52+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "The art of rest",
+          "link": "https://thecoastnews.com/the-art-of-rest/",
+          "published": "2026-12-01T23:23:52+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Condado de San Diego sufre inundaciones y fuertes vientos. Sigue el estado de alerta",
+      "published": "2026-12-01T23:21:51+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Condado de San Diego sufre inundaciones y fuertes vientos. Sigue el estado de alerta",
+          "link": "https://timesofsandiego.com/weather/2026/12/01/condado-de-san-diego-sufre-inundaciones-y-fuertes-vientos-sigue-el-estado-de-alerta/",
+          "published": "2026-12-01T23:21:51+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Q&A: I have ADHD … now what?",
+      "published": "2026-12-01T23:18:41+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Q&A: I have ADHD … now what?",
+          "link": "https://thecoastnews.com/qa-i-have-adhd-now-what/",
+          "published": "2026-12-01T23:18:41+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The rhythm of well-being",
+      "published": "2026-12-01T23:09:25+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "The rhythm of well-being",
+          "link": "https://thecoastnews.com/the-rhythm-of-well-being/",
+          "published": "2026-12-01T23:09:25+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Clark apartments developer is ‘itching to sue’ Encinitas, lawyer says",
+      "published": "2026-12-01T23:05:43+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Clark apartments developer is ‘itching to sue’ Encinitas, lawyer says",
+          "link": "https://thecoastnews.com/clark-apartments-developer-is-itching-to-sue-encinitas-lawyer-says/",
+          "published": "2026-12-01T23:05:43+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Powerful rainstorm deluges San Diego County",
+      "published": "2026-12-01T22:24:08+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Powerful rainstorm deluges San Diego County",
+          "link": "https://thecoastnews.com/powerful-rainstorm-deluges-san-diego-county/",
+          "published": "2026-12-01T22:24:08+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "It’s the Holiday Shipping Season, Don’t Pack a Pest",
+      "published": "2026-12-01T22:08:01+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "It’s the Holiday Shipping Season, Don’t Pack a Pest",
+          "link": "https://www.countynewscenter.com/its-the-holiday-shipping-season-dont-pack-a-pest/?utm_source=rss&utm_medium=rss&utm_campaign=its-the-holiday-shipping-season-dont-pack-a-pest",
+          "published": "2026-12-01T22:08:01+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Airbnb donates $250K to keep Mission Bay bathrooms open",
+      "published": "2026-12-01T21:45:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Airbnb donates $250K to keep Mission Bay bathrooms open",
+          "link": "https://timesofsandiego.com/politics/2026/12/01/airbnb-donates-250k-to-keep-mission-bay-bathrooms-open/",
+          "published": "2026-12-01T21:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Flash Flood Warning Issued for San Diego County Communities",
+      "published": "2026-12-01T21:36:16+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "Flash Flood Warning Issued for San Diego County Communities",
+          "link": "https://www.countynewscenter.com/flash-flood-warning-issued-for-san-diego-county-communities/?utm_source=rss&utm_medium=rss&utm_campaign=flash-flood-warning-issued-for-san-diego-county-communities",
+          "published": "2026-12-01T21:36:16+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "OB’s (Crooked) Christmas Tree Arrives and Goes Up",
+      "published": "2026-12-01T21:22:53+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "OB’s (Crooked) Christmas Tree Arrives and Goes Up",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxjYknFkrSqiAcUS7HS2lRa?utm_source=follow.it",
+          "published": "2026-12-01T21:22:53+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Your marketing needs more magnetism",
+      "published": "2026-12-01T21:00:07+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Your marketing needs more magnetism",
+          "link": "https://thecoastnews.com/your-marketing-needs-more-magnetism/",
+          "published": "2026-12-01T21:00:07+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "A road trip to El Cajon for Syrian cooking at Mal Al Sham",
+      "published": "2026-12-01T20:46:58+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "A road trip to El Cajon for Syrian cooking at Mal Al Sham",
+          "link": "https://thecoastnews.com/a-road-trip-to-el-cajon-for-syrian-cooking-at-mal-al-sham/",
+          "published": "2026-12-01T20:46:58+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Letter: Trump Isn’t Republicans’ Main Obstacle",
+      "published": "2026-12-01T20:45:49+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "Letter: Trump Isn’t Republicans’ Main Obstacle",
+          "link": "https://voiceofsandiego.org/2026/12/01/letter-trump-isnt-republicans-main-obstacle/",
+          "published": "2026-12-01T20:45:49+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Vendors Crowd Balboa Park (Again)",
+      "published": "2026-12-01T20:39:14+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Vendors Crowd Balboa Park (Again)",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwu3XxyenPCI0JgmX2uJPy7?utm_source=follow.it",
+          "published": "2026-12-01T20:39:14+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Judge consolidates two lawsuits over former Del Mar polo fields",
+      "published": "2026-12-01T20:30:06+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Judge consolidates two lawsuits over former Del Mar polo fields",
+          "link": "https://thecoastnews.com/judge-consolidates-two-lawsuits-over-former-del-mar-polo-fields/",
+          "published": "2026-12-01T20:30:06+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Before becoming a labor icon, Dolores Huerta was an educator. She ‘never left teaching’",
+      "published": "2026-12-01T20:20:04+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Before becoming a labor icon, Dolores Huerta was an educator. She ‘never left teaching’",
+          "link": "https://timesofsandiego.com/education/2026/12/01/dolores-huerta-teacher-advocate/",
+          "published": "2026-12-01T20:20:04+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "El condado de San Diego se encuentra en alerta por inundaciones debido a las fuertes lluvias y vientos intensos",
+      "published": "2026-12-01T20:08:41+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "El condado de San Diego se encuentra en alerta por inundaciones debido a las fuertes lluvias y vientos intensos",
+          "link": "https://timesofsandiego.com/weather/2026/12/01/condado-san-diego-alerta-inundaciones-lluvias-vientos/",
+          "published": "2026-12-01T20:08:41+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "December 2026 Events from the Ocean Beach Green Center",
+      "published": "2026-12-01T20:03:45+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "December 2026 Events from the Ocean Beach Green Center",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwYBPQMtMgRn9efpb4p6OU0?utm_source=follow.it",
+          "published": "2026-12-01T20:03:45+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Council to decide appeal of Hamilton Lane subdivision",
+      "published": "2026-12-01T19:40:22+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times-Advocate (Escondido)",
+          "title": "Council to decide appeal of Hamilton Lane subdivision",
+          "link": "https://www.times-advocate.com/articles/council-to-decide-appeal-of-hamilton-lane-subdivision/",
+          "published": "2026-12-01T19:40:22+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Dominelli scandal echoes in lawsuits against financier, developer",
+      "published": "2026-12-01T19:35:30+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Dominelli scandal echoes in lawsuits against financier, developer",
+          "link": "https://thecoastnews.com/dominelli-scandal-echoes-in-lawsuits-against-financier-developer/",
+          "published": "2026-12-01T19:35:30+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "When Point Loma Prepared for World War II: The Soldiers Who Guarded San Diego’s Harbor",
+      "published": "2026-12-01T19:33:35+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "When Point Loma Prepared for World War II: The Soldiers Who Guarded San Diego’s Harbor",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDzpK9lk0-ODnp7-TWpzP_St?utm_source=follow.it",
+          "published": "2026-12-01T19:33:35+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Obituary – Marion Lily Alyward Sherman",
+      "published": "2026-12-01T19:27:13+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Obituary – Marion Lily Alyward Sherman",
+          "link": "https://thecoastnews.com/obituary-marion-lily-alyward-sherman/",
+          "published": "2026-12-01T19:27:13+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "End-of-Year ICE-Capades",
+      "published": "2026-12-01T19:01:56+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "End-of-Year ICE-Capades",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyo9e_WA_wPFc4_VlTcFBnA?utm_source=follow.it",
+          "published": "2026-12-01T19:01:56+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego County Probation Youth Share Thanksgiving Meal with Family, Mentors and Supporters",
+      "published": "2026-12-01T17:54:21+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "San Diego County Probation Youth Share Thanksgiving Meal with Family, Mentors and Supporters",
+          "link": "https://www.countynewscenter.com/san-diego-county-probation-youth-share-thanksgiving-meal-with-family-mentors-and-supporters/?utm_source=rss&utm_medium=rss&utm_campaign=san-diego-county-probation-youth-share-thanksgiving-meal-with-family-mentors-and-supporters",
+          "published": "2026-12-01T17:54:21+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Floodwater Safety: How to Protect Yourself and Your Family",
+      "published": "2026-12-01T17:50:21+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "Floodwater Safety: How to Protect Yourself and Your Family",
+          "link": "https://www.countynewscenter.com/floodwater-safety-how-to-protect-yourself-and-your-family/?utm_source=rss&utm_medium=rss&utm_campaign=floodwater-safety-how-to-protect-yourself-and-your-family",
+          "published": "2026-12-01T17:50:21+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Vista couple shares passion for mahjong with community gatherings",
+      "published": "2026-12-01T17:20:13+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Vista couple shares passion for mahjong with community gatherings",
+          "link": "https://thecoastnews.com/vista-couple-turns-passion-for-mahjong-into-community-gatherings/",
+          "published": "2026-12-01T17:20:13+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Marine veteran recovers after saving toddler son from cabin fire",
+      "published": "2026-12-01T16:37:47+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Marine veteran recovers after saving toddler son from cabin fire",
+          "link": "https://thecoastnews.com/marine-veteran-recovers-after-saving-toddler-son-from-cabin-fire/",
+          "published": "2026-12-01T16:37:47+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "McMinnville, Oregon: College town gets an A for autumn",
+      "published": "2026-12-01T15:56:37+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "McMinnville, Oregon: College town gets an A for autumn",
+          "link": "https://thecoastnews.com/mcminnville-oregon-college-town-gets-an-a-for-autumn/",
+          "published": "2026-12-01T15:56:37+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Can the County Really Fix the Tijuana Sewage Crisis?",
+      "published": "2026-12-01T10:15:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "Can the County Really Fix the Tijuana Sewage Crisis?",
+          "link": "https://voiceofsandiego.org/2026/12/01/can-the-county-really-fix-the-tijuana-sewage-crisis/",
+          "published": "2026-12-01T10:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The Tijuana River Is the County’s Problem Now?",
+      "published": "2026-12-01T10:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "The Tijuana River Is the County’s Problem Now?",
+          "link": "https://voiceofsandiego.org/2026/12/01/the-tijuana-river-is-the-countys-problem-now/",
+          "published": "2026-12-01T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Del Mar Community Connections",
+      "published": "2026-12-01T08:11:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "Del Mar Community Connections",
+          "link": "https://delmarsandpiper.org/2026-12-011/",
+          "published": "2026-12-01T08:11:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "DMF: Behind The Scenes",
+      "published": "2026-12-01T08:10:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "DMF: Behind The Scenes",
+          "link": "https://delmarsandpiper.org/2026-12-010/",
+          "published": "2026-12-01T08:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Del Mar’s Special Trees",
+      "published": "2026-12-01T08:09:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "Del Mar’s Special Trees",
+          "link": "https://delmarsandpiper.org/2026-12-009/",
+          "published": "2026-12-01T08:09:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The Cost of Climate Inaction",
+      "published": "2026-12-01T08:08:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "The Cost of Climate Inaction",
+          "link": "https://delmarsandpiper.org/2026-12-008/",
+          "published": "2026-12-01T08:08:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Nuke Solutions?",
+      "published": "2026-12-01T08:07:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "Nuke Solutions?",
+          "link": "https://delmarsandpiper.org/2026-12-007/",
+          "published": "2026-12-01T08:07:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Living Levee Layout",
+      "published": "2026-12-01T08:06:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "Living Levee Layout",
+          "link": "https://delmarsandpiper.org/2026-12-006/",
+          "published": "2026-12-01T08:06:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Thanks Vets",
+      "published": "2026-12-01T08:05:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "Thanks Vets",
+          "link": "https://delmarsandpiper.org/2026-12-005/",
+          "published": "2026-12-01T08:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Eco-Holidays",
+      "published": "2026-12-01T08:04:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "Eco-Holidays",
+          "link": "https://delmarsandpiper.org/2026-12-004/",
+          "published": "2026-12-01T08:04:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Dam Shame",
+      "published": "2026-12-01T08:03:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "Dam Shame",
+          "link": "https://delmarsandpiper.org/2026-12-003/",
+          "published": "2026-12-01T08:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Editorial: Building Bridges",
+      "published": "2026-12-01T08:02:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Del Mar Sandpiper",
+          "title": "Editorial: Building Bridges",
+          "link": "https://delmarsandpiper.org/2026-12-002/",
+          "published": "2026-12-01T08:02:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Dog Beach Has Officially Re-Opened",
+      "published": "2026-12-01T03:04:21+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Dog Beach Has Officially Re-Opened",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyd7ze0Uk_77IDMAeAtUXbw?utm_source=follow.it",
+          "published": "2026-12-01T03:04:21+02:00"
+        }
+      ]
+    },
     {
       "headline": "Event to Spotlight Women in Human Rights Advocacy",
       "published": "2026-12-01T01:25:45+00:00",
@@ -12,32 +688,6 @@
           "title": "Event to Spotlight Women in Human Rights Advocacy",
           "link": "https://voiceofsandiego.org/2026/11/30/event-to-spotlight-women-in-human-rights-advocacy/",
           "published": "2026-12-01T01:25:45+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Dog Beach Has Officially Re-Opened",
-      "published": "2026-12-01T01:04:21+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Dog Beach Has Officially Re-Opened",
-          "link": "https://obrag.org/2026/11/dog-beach-has-officially-re-opened/",
-          "published": "2026-12-01T01:04:21+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Heavy rain, flood threat loom for San Diego County",
-      "published": "2026-12-01T00:49:38+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Heavy rain, flood threat loom for San Diego County",
-          "link": "https://thecoastnews.com/heavy-rain-flood-threat-loom-for-san-diego-county/",
-          "published": "2026-12-01T00:49:38+00:00"
         }
       ]
     },
@@ -55,19 +705,6 @@
       ]
     },
     {
-      "headline": "SDG&E reroutes proposed power line through rural North County",
-      "published": "2026-12-01T00:15:08+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "SDG&E reroutes proposed power line through rural North County",
-          "link": "https://thecoastnews.com/sdge-reroutes-proposed-power-line-through-rural-north-county/",
-          "published": "2026-12-01T00:15:08+00:00"
-        }
-      ]
-    },
-    {
       "headline": "San Diego Storm: Heavy Rain, Flood Watch and Dangerous Roads",
       "published": "2026-12-01T00:11:06+00:00",
       "outlet_count": 1,
@@ -81,96 +718,6 @@
       ]
     },
     {
-      "headline": "Encinitas closes access points at Beacon’s, Grandview beaches",
-      "published": "2026-12-01T00:06:17+00:00",
-      "outlet_count": 2,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Encinitas closes access points at Beacon’s, Grandview beaches",
-          "link": "https://thecoastnews.com/encinitas-closes-access-points-at-beacons-grandview-beaches/",
-          "published": "2026-12-01T00:06:17+00:00"
-        },
-        {
-          "source": "North Coast Current",
-          "title": "Encinitas closes Beacon’s Beach access after trail collapse",
-          "link": "https://www.northcoastcurrent.com/encinitas-news/2026/11/encinitas-closes-beacons-beach-access-after-trail-collapse/",
-          "published": "2026-11-30T06:14:27+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Getting Deals Done: At Johnny Rad’z, McGill brings community together",
-      "published": "2026-12-01T00:01:04+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Getting Deals Done: At Johnny Rad’z, McGill brings community together",
-          "link": "https://thecoastnews.com/getting-deals-done-at-johnny-radz-mcgill-brings-community-together/",
-          "published": "2026-12-01T00:01:04+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "University City Centurions win Div. III CIF football championship over Cavers",
-      "published": "2026-11-30T23:55:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "University City Centurions win Div. III CIF football championship over Cavers",
-          "link": "https://timesofsandiego.com/sports/2026/11/30/university-city-centurions-win-div-iii-cif-football-championship-over-cavers/",
-          "published": "2026-11-30T23:55:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "City releases new Ocean Beach Library designs ahead of 2027 construction",
-      "published": "2026-11-30T23:22:02+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "City releases new Ocean Beach Library designs ahead of 2027 construction",
-          "link": "https://timesofsandiego.com/community/2026/11/30/city-releases-new-ocean-beach-library-designs-ahead-of-2027-construction/",
-          "published": "2026-11-30T23:22:02+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Defense’s late stop lifts Torrey Pines to CIF Div. 1 football title",
-      "published": "2026-11-30T23:15:00+00:00",
-      "outlet_count": 2,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Defense’s late stop lifts Torrey Pines to CIF Div. 1 football title",
-          "link": "https://timesofsandiego.com/sports/2026/11/30/defenses-late-stop-lifts-torrey-pines-to-cif-div-1-football-title/",
-          "published": "2026-11-30T23:15:00+00:00"
-        },
-        {
-          "source": "The Coast News",
-          "title": "Torrey Pines wins first CIF football title in 22 years",
-          "link": "https://thecoastnews.com/torrey-pines-wins-first-cif-football-title-in-22-years/",
-          "published": "2026-11-30T21:35:57+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "La construcción de un hospital veterinario en San Diego tiene como objetivo solucionar la causa principal del abandono de perros",
-      "published": "2026-11-30T22:42:07+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "La construcción de un hospital veterinario en San Diego tiene como objetivo solucionar la causa principal del abandono de perros",
-          "link": "https://timesofsandiego.com/community/2026/11/30/la-construccion-de-un-hospital-veterinario-en-san-diego-tiene-como-objetivo-solucionar-la-causa-principal-del-abandono-de-perros/",
-          "published": "2026-11-30T22:42:07+00:00"
-        }
-      ]
-    },
-    {
       "headline": "San Diego County Election Results Certified After Record-Breaking Gubernatorial Participation",
       "published": "2026-11-30T22:30:06+00:00",
       "outlet_count": 1,
@@ -180,19 +727,6 @@
           "title": "San Diego County Election Results Certified After Record-Breaking Gubernatorial Participation",
           "link": "https://www.countynewscenter.com/san-diego-county-election-results-certified-after-record-breaking-gubernatorial-participation/?utm_source=rss&utm_medium=rss&utm_campaign=san-diego-county-election-results-certified-after-record-breaking-gubernatorial-participation",
           "published": "2026-11-30T22:30:06+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Carlsbad alum Jake Hall scores 40 as Lobos top unbeaten Utah State",
-      "published": "2026-11-30T22:10:13+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Carlsbad alum Jake Hall scores 40 as Lobos top unbeaten Utah State",
-          "link": "https://thecoastnews.com/carlsbad-alum-jake-hall-scores-40-as-lobos-top-unbeaten-utah-state/",
-          "published": "2026-11-30T22:10:13+00:00"
         }
       ]
     },
@@ -236,561 +770,15 @@
       ]
     },
     {
-      "headline": "Lamb’s Festival of Christmas 2026: “Fargo North of Normal”",
-      "published": "2026-11-30T21:35:07+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "Lamb’s Festival of Christmas 2026: “Fargo North of Normal”",
-          "link": "https://coronadotimes.com/news/2026/11/30/lambs-festival-of-christmas-2026-fargo-north-of-normal/",
-          "published": "2026-11-30T21:35:07+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Advocates want to bring bike share back to San Diego",
-      "published": "2026-11-30T21:25:27+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Advocates want to bring bike share back to San Diego",
-          "link": "https://timesofsandiego.com/transportation/2026/11/30/advocates-want-to-bring-bike-share-back-to-san-diego/",
-          "published": "2026-11-30T21:25:27+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "City Council agenda: Solar for the library’s new roof, an expedited pump station, and more",
-      "published": "2026-11-30T21:19:35+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "City Council agenda: Solar for the library’s new roof, an expedited pump station, and more",
-          "link": "https://coronadotimes.com/news/2026/11/30/city-council-agenda-solar-for-the-librarys-new-roof-an-expedited-pump-station-and-more/",
-          "published": "2026-11-30T21:19:35+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Opinion: Rep. Peters, don’t cut a bad deal with Trump on BAAJA",
-      "published": "2026-11-30T20:47:28+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Opinion: Rep. Peters, don’t cut a bad deal with Trump on BAAJA",
-          "link": "https://timesofsandiego.com/opinion/2026/11/30/peters-trump-baaja-clean-energy-capretz/",
-          "published": "2026-11-30T20:47:28+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Un trago a la vez: cómo Gino Santos construyó un negocio donde pocos veían una oportunidad",
-      "published": "2026-11-30T20:40:32+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Un trago a la vez: cómo Gino Santos construyó un negocio donde pocos veían una oportunidad",
-          "link": "https://timesofsandiego.com/business/2026/11/30/premium-blend-alternativas-licores-licencia-cerveza-vino/",
-          "published": "2026-11-30T20:40:32+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Una mujer es arrestada por presuntamente provocar un incendio cerca del juzgado de Vista",
-      "published": "2026-11-30T20:20:14+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Una mujer es arrestada por presuntamente provocar un incendio cerca del juzgado de Vista",
-          "link": "https://timesofsandiego.com/crime/2026/11/30/una-mujer-es-arrestada-por-presuntamente-provocar-un-incendio-cerca-del-juzgado-de-vista/",
-          "published": "2026-11-30T20:20:14+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "La Mesa’s new council looks at first priorities amid budget challenges",
-      "published": "2026-11-30T20:16:54+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "La Mesa’s new council looks at first priorities amid budget challenges",
-          "link": "https://timesofsandiego.com/politics/2026/11/30/la-mesa-ciry-council-first-priorities-budget-challenges/",
-          "published": "2026-11-30T20:16:54+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego County under flood watch as heavy rain, high winds hit Tuesday",
-      "published": "2026-11-30T19:49:05+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "San Diego County under flood watch as heavy rain, high winds hit Tuesday",
-          "link": "https://timesofsandiego.com/weather/2026/11/30/san-diego-county-under-flood-watch-as-heavy-rain-high-winds-hit-tuesday/",
-          "published": "2026-11-30T19:49:05+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "CoSA Conservatory of Classical and Contemporary Dance presents “Descent”",
-      "published": "2026-11-30T19:41:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "CoSA Conservatory of Classical and Contemporary Dance presents “Descent”",
-          "link": "https://coronadotimes.com/news/2026/11/30/cosa-conservatory-of-classical-and-contemporary-dance-presents-descent/",
-          "published": "2026-11-30T19:41:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "OB’s 41st Annual Holiday Food & Toy Drive Runs From Dec. 14 to Dec. 19",
-      "published": "2026-11-30T19:38:28+00:00",
+      "headline": "OB’s 41st Annual Holiday Food &amp; Toy Drive Runs From Dec. 14 to Dec. 19",
+      "published": "2026-11-30T21:38:28+02:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
-          "title": "OB’s 41st Annual Holiday Food & Toy Drive Runs From Dec. 14 to Dec. 19",
-          "link": "https://obrag.org/2026/11/obs-41st-annual-holiday-food-toy-drive-runs-from-dec-14-to-dec-19/",
-          "published": "2026-11-30T19:38:28+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "$80-Million Maritime Museum: Wrong Building In the Wrong Location",
-      "published": "2026-11-30T19:06:33+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "$80-Million Maritime Museum: Wrong Building In the Wrong Location",
-          "link": "https://obrag.org/2026/11/80-million-maritime-museum-wrong-building-in-the-wrong-location/",
-          "published": "2026-11-30T19:06:33+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "PLHS Coach Taylor Bobbitt Named ‘2026 LA Rams Girls Flag High School Coach of the Year’",
-      "published": "2026-11-30T18:15:48+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "PLHS Coach Taylor Bobbitt Named ‘2026 LA Rams Girls Flag High School Coach of the Year’",
-          "link": "https://obrag.org/2026/11/plhs-coach-taylor-bobbitt-named-2026-la-rams-girls-flag-high-school-coach-of-the-year/",
-          "published": "2026-11-30T18:15:48+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego Leaders Condemn Allegations of Systemic Sexual Harassment and Discrimination Among City Lifeguards",
-      "published": "2026-11-30T18:00:05+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "San Diego Leaders Condemn Allegations of Systemic Sexual Harassment and Discrimination Among City Lifeguards",
-          "link": "https://obrag.org/2026/11/san-diego-leaders-condemn-allegations-of-systemic-sexual-harassment-and-discrimination-among-city-lifeguards/",
-          "published": "2026-11-30T18:00:05+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Coronado USTA women’s tennis team advances to Sectionals in Orange County",
-      "published": "2026-11-30T17:59:17+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "Coronado USTA women’s tennis team advances to Sectionals in Orange County",
-          "link": "https://coronadotimes.com/news/2026/11/30/coronado-usta-womens-tennis-team-advances-to-sectionals-in-orange-county/",
-          "published": "2026-11-30T17:59:17+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Who’s News: 12/4/26",
-      "published": "2026-11-30T17:58:05+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Who’s News: 12/4/26",
-          "link": "https://thecoastnews.com/whos-news-12-4-26/",
-          "published": "2026-11-30T17:58:05+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Ocean Beach Pier Suffers More Damage",
-      "published": "2026-11-30T17:25:49+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Ocean Beach Pier Suffers More Damage",
-          "link": "https://obrag.org/2026/11/ocean-beach-pier-suffers-more-damage/",
-          "published": "2026-11-30T17:25:49+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego City Council on Legislative Recess This Week",
-      "published": "2026-11-30T17:12:30+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "San Diego City Council on Legislative Recess This Week",
-          "link": "https://obrag.org/2026/11/san-diego-city-council-on-legislative-recess-this-week/",
-          "published": "2026-11-30T17:12:30+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Only in OB — 24-Hour Hug Zone",
-      "published": "2026-11-30T16:55:06+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Only in OB — 24-Hour Hug Zone",
-          "link": "https://obrag.org/2026/11/only-in-ob-24-hour-hug-zone/",
-          "published": "2026-11-30T16:55:06+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Driver arrested for alleged DUI after fatal collision in Vista",
-      "published": "2026-11-30T16:28:59+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Driver arrested for alleged DUI after fatal collision in Vista",
-          "link": "https://thecoastnews.com/driver-arrested-for-alleged-dui-after-fatal-collision-in-vista/",
-          "published": "2026-11-30T16:28:59+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Encinitas council advances pay raise proposal for future members",
-      "published": "2026-11-30T16:10:47+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Encinitas council advances pay raise proposal for future members",
-          "link": "https://thecoastnews.com/encinitas-council-advances-pay-raise-proposal-for-future-members/",
-          "published": "2026-11-30T16:10:47+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Beachwalk gets a facelift in Solana Beach, more changes ahead",
-      "published": "2026-11-30T16:04:35+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Beachwalk gets a facelift in Solana Beach, more changes ahead",
-          "link": "https://thecoastnews.com/beachwalk-gets-a-facelift-in-solana-beach-more-changes-ahead/",
-          "published": "2026-11-30T16:04:35+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Foster Youth Celebrate Family and Forever Homes",
-      "published": "2026-11-30T15:12:28+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "Foster Youth Celebrate Family and Forever Homes",
-          "link": "https://www.countynewscenter.com/foster-youth-celebrate-family-and-forever-homes/?utm_source=rss&utm_medium=rss&utm_campaign=foster-youth-celebrate-family-and-forever-homes",
-          "published": "2026-11-30T15:12:28+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "CV Mayor: Union Leader Bragged City Officials Were ‘In His Pocket’",
-      "published": "2026-11-30T10:15:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "CV Mayor: Union Leader Bragged City Officials Were ‘In His Pocket’",
-          "link": "https://voiceofsandiego.org/2026/11/30/cv-mayor-union-leader-bragged-city-officials-were-in-his-pocket/",
-          "published": "2026-11-30T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Chula Vista Mayor Says Union Leader Bragged City Officials Were ‘In His Pocket’",
-      "published": "2026-11-30T10:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Chula Vista Mayor Says Union Leader Bragged City Officials Were ‘In His Pocket’",
-          "link": "https://voiceofsandiego.org/2026/11/30/chula-vista-mayor-says-union-leader-bragged-city-officials-were-in-his-pocket/",
-          "published": "2026-11-30T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego County Storms to Bring Heavy Rain, Wind and Flood Risk",
-      "published": "2026-11-29T22:28:09+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "San Diego County Storms to Bring Heavy Rain, Wind and Flood Risk",
-          "link": "https://www.countynewscenter.com/san-diego-county-storms-to-bring-heavy-rain-wind-and-flood-risk/?utm_source=rss&utm_medium=rss&utm_campaign=san-diego-county-storms-to-bring-heavy-rain-wind-and-flood-risk",
-          "published": "2026-11-29T22:28:09+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Another rape reported at CSUSM student housing",
-      "published": "2026-11-29T19:28:56+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Another rape reported at CSUSM student housing",
-          "link": "https://thecoastnews.com/another-rape-reported-at-csusm-student-housing/",
-          "published": "2026-11-29T19:28:56+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Mike Love — RIP",
-      "published": "2026-11-29T19:22:33+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Mike Love — RIP",
-          "link": "https://obrag.org/2026/11/mike-love-rip/",
-          "published": "2026-11-29T19:22:33+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "The e-bike permit must work on Coronado’s streets",
-      "published": "2026-11-29T17:47:12+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "The e-bike permit must work on Coronado’s streets",
-          "link": "https://coronadotimes.com/news/2026/11/29/the-e-bike-permit-must-work-on-coronados-streets/",
-          "published": "2026-11-29T17:47:12+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Oceanside digital marketing agency Echo Local expands nationwide",
-      "published": "2026-11-29T01:29:26+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "North Coast Current",
-          "title": "Oceanside digital marketing agency Echo Local expands nationwide",
-          "link": "https://www.northcoastcurrent.com/business-notes/2026/11/oceanside-digital-marketing-agency-echo-local-expands-nationwide/",
-          "published": "2026-11-29T01:29:26+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Studio ACE events celebrate Giving Tuesday and holiday season",
-      "published": "2026-11-29T01:10:33+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "North Coast Current",
-          "title": "Studio ACE events celebrate Giving Tuesday and holiday season",
-          "link": "https://www.northcoastcurrent.com/in-the-spirit/2026/11/studio-ace-events-celebrate-giving-tuesday-and-holiday-season/",
-          "published": "2026-11-29T01:10:33+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Obituary – Fernando Garcia Acuña",
-      "published": "2026-11-28T15:05:48+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Obituary – Fernando Garcia Acuña",
-          "link": "https://thecoastnews.com/obituary-fernando-garcia-acuna/",
-          "published": "2026-11-28T15:05:48+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Olivenhain water district honors 2026 Pure Excellence winners",
-      "published": "2026-11-28T01:23:57+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "North Coast Current",
-          "title": "Olivenhain water district honors 2026 Pure Excellence winners",
-          "link": "https://www.northcoastcurrent.com/north-coast-life/2026/11/olivenhain-water-district-honors-2026-pure-excellence-winners/",
-          "published": "2026-11-28T01:23:57+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Sheriff’s detectives investigate shooting death in Vista",
-      "published": "2026-11-27T17:04:14+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Sheriff’s detectives investigate shooting death in Vista",
-          "link": "https://thecoastnews.com/sheriffs-detectives-investigate-shooting-death-in-vista/",
-          "published": "2026-11-27T17:04:14+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "VOSD Podcast: Why American Cities Stopped Building Public Restrooms",
-      "published": "2026-11-27T17:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "VOSD Podcast: Why American Cities Stopped Building Public Restrooms",
-          "link": "https://voiceofsandiego.org/2026/11/27/vosd-podcast-why-american-cities-stopped-building-public-restrooms/",
-          "published": "2026-11-27T17:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Opinion: When medical judgment becomes evidence, cancer care suffers",
-      "published": "2026-11-27T16:56:23+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Opinion: When medical judgment becomes evidence, cancer care suffers",
-          "link": "https://thecoastnews.com/opinion-when-medical-judgment-becomes-evidence-cancer-care-suffers/",
-          "published": "2026-11-27T16:56:23+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Beef Week: Republicans Are Still Fighting Carl DeMaio",
-      "published": "2026-11-27T10:15:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Beef Week: Republicans Are Still Fighting Carl DeMaio",
-          "link": "https://voiceofsandiego.org/2026/11/27/beef-week-republicans-are-still-fighting-carl-demaio/",
-          "published": "2026-11-27T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "It’s No Longer DeMaio vs. Republicans; DeMaio Is the SD GOP But Still They Beef",
-      "published": "2026-11-27T10:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "It’s No Longer DeMaio vs. Republicans; DeMaio Is the SD GOP But Still They Beef",
-          "link": "https://voiceofsandiego.org/2026/11/27/its-no-longer-demaio-vs-republicans-demaio-is-the-sd-gop-but-still-they-beef/",
-          "published": "2026-11-27T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "One City, Two Online Communities, Resentments Galore",
-      "published": "2026-11-27T10:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "One City, Two Online Communities, Resentments Galore",
-          "link": "https://voiceofsandiego.org/2026/11/27/one-city-two-online-communities-resentments-galore/",
-          "published": "2026-11-27T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Citizen Koenig: A quick note of gratitude",
-      "published": "2026-11-27T04:48:07+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "North Coast Current",
-          "title": "Citizen Koenig: A quick note of gratitude",
-          "link": "https://www.northcoastcurrent.com/columnists/2026/11/citizen-koenig-a-quick-note-of-gratitude/",
-          "published": "2026-11-27T04:48:07+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Beef Week: The Blurring Line Between Local Influencers and Local News",
-      "published": "2026-11-26T10:15:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Beef Week: The Blurring Line Between Local Influencers and Local News",
-          "link": "https://voiceofsandiego.org/2026/11/26/beef-week-the-blurring-line-between-local-influencers-and-local-news/",
-          "published": "2026-11-26T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "The Blurring Line Between Local Influencers and Local News",
-      "published": "2026-11-26T10:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "The Blurring Line Between Local Influencers and Local News",
-          "link": "https://voiceofsandiego.org/2026/11/26/the-blurring-line-between-local-influencers-and-local-news/",
-          "published": "2026-11-26T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "A local commitment to military families: Inside the work of STEP (Support the Enlisted Project)",
-      "published": "2026-11-26T05:16:49+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "A local commitment to military families: Inside the work of STEP (Support the Enlisted Project)",
-          "link": "https://coronadotimes.com/news/2026/11/25/a-local-commitment-to-military-families-inside-the-work-of-step-support-the-enlisted-project/",
-          "published": "2026-11-26T05:16:49+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "County Urges Two-Dose Vaccination After Spike in Mpox Cases",
-      "published": "2026-11-26T00:03:19+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "County Urges Two-Dose Vaccination After Spike in Mpox Cases",
-          "link": "https://www.countynewscenter.com/county-urges-two-dose-vaccination-after-spike-in-mpox-cases/?utm_source=rss&utm_medium=rss&utm_campaign=county-urges-two-dose-vaccination-after-spike-in-mpox-cases",
-          "published": "2026-11-26T00:03:19+00:00"
+          "title": "OB’s 41st Annual Holiday Food &amp; Toy Drive Runs From Dec. 14 to Dec. 19",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyQ3eucCre7KPedSx_iNpPQ?utm_source=follow.it",
+          "published": "2026-11-30T21:38:28+02:00"
         }
       ]
     }
