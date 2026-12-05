@@ -1,121 +1,277 @@
 {
-  "generated_at": "2026-12-04T21:49:38.609230+00:00",
-  "story_count": 103,
+  "generated_at": "2026-12-05T21:44:20.203619+00:00",
+  "story_count": 94,
   "stories": [
     {
+      "headline": "San Diego activates homeless shelter program ahead of cooler weather Saturday night",
+      "published": "2026-12-05T21:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego activates homeless shelter program ahead of cooler weather Saturday night",
+          "link": "https://timesofsandiego.com/weather/2026/12/05/san-diego-activates-homeless-shelter-program-ahead-of-cooler-weather-saturday-night/",
+          "published": "2026-12-05T21:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Opinion: Charitable giving should be made with your head as well as your heart",
+      "published": "2026-12-05T20:30:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Opinion: Charitable giving should be made with your head as well as your heart",
+          "link": "https://timesofsandiego.com/opinion/2026/12/05/opinion-charitable-giving-should-be-made-with-your-head-as-well-as-your-heart/",
+          "published": "2026-12-05T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Clay Aiken to headline December Nights closing festivities on Saturday",
+      "published": "2026-12-05T20:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Clay Aiken to headline December Nights closing festivities on Saturday",
+          "link": "https://timesofsandiego.com/san-diego-events/2026/12/05/clay-aiken-to-headline-december-nights-closing-festivities-on-saturday/",
+          "published": "2026-12-05T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "El Centro Democratic Rep. Ruiz introduces bill to reverse GOP’s Medicaid work requirements",
+      "published": "2026-12-05T19:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "El Centro Democratic Rep. Ruiz introduces bill to reverse GOP’s Medicaid work requirements",
+          "link": "https://timesofsandiego.com/politics/2026/12/05/el-centro-democratic-rep-ruiz-introduces-bill-to-reverse-gops-medicaid-work-requirements/",
+          "published": "2026-12-05T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "More Americans who give to charity before the year ends can trim their 2026 tax bills",
+      "published": "2026-12-05T18:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "More Americans who give to charity before the year ends can trim their 2026 tax bills",
+          "link": "https://timesofsandiego.com/economy/2026/12/05/charitble-giving-trim-2026-taxes/",
+          "published": "2026-12-05T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Parents sue Google over ‘coerced’ AI product integration in schools",
+      "published": "2026-12-05T17:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Parents sue Google over ‘coerced’ AI product integration in schools",
+          "link": "https://timesofsandiego.com/education/2026/12/05/parents-sue-google-over-coerced-ai-product-integration-in-schools/",
+          "published": "2026-12-05T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Everyone has a Mission Trails story: What’s yours?",
+      "published": "2026-12-05T16:50:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Everyone has a Mission Trails story: What’s yours?",
+          "link": "https://timesofsandiego.com/environment/2026/12/05/everyone-has-a-mission-trails-story-whats-yours/",
+          "published": "2026-12-05T16:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "When reindeer came to North Park: The Christmas parade that attracted 300,000 people",
+      "published": "2026-12-05T15:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "When reindeer came to North Park: The Christmas parade that attracted 300,000 people",
+          "link": "https://timesofsandiego.com/san-diego-events/2026/12/05/when-reindeer-came-to-north-park-the-christmas-parade-that-attracted-300000-people/",
+          "published": "2026-12-05T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Oceanside sales tax hike ekes out a win",
+      "published": "2026-12-05T04:00:58+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Oceanside sales tax hike ekes out a win",
+          "link": "https://www.northcoastcurrent.com/election-2026/2026/12/oceanside-sales-tax-hike-ekes-out-a-win/",
+          "published": "2026-12-05T04:00:58+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "VOSD Podcast: A Truce in La Jolla Cove",
+      "published": "2026-12-05T01:49:02+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "VOSD Podcast: A Truce in La Jolla Cove",
+          "link": "https://voiceofsandiego.org/2026/12/04/vosd-podcast-a-truce-in-la-jolla-cove/",
+          "published": "2026-12-05T01:49:02+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "El Niño Storm Triggers First Activation of County Fire Water Rescue Team",
+      "published": "2026-12-05T00:49:37+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "El Niño Storm Triggers First Activation of County Fire Water Rescue Team",
+          "link": "https://www.countynewscenter.com/el-nino-storm-triggers-first-activation-of-county-fire-water-rescue-team/?utm_source=rss&utm_medium=rss&utm_campaign=el-nino-storm-triggers-first-activation-of-county-fire-water-rescue-team",
+          "published": "2026-12-05T00:49:37+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "District Attorney alleges Ocean Beach smoke shop was illegally selling nitrous oxide",
+      "published": "2026-12-05T00:38:57+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "District Attorney alleges Ocean Beach smoke shop was illegally selling nitrous oxide",
+          "link": "https://timesofsandiego.com/crime/2026/12/04/district-attorney-alleges-ocean-beach-smoke-shop-was-illegally-selling-nitrous-oxide/",
+          "published": "2026-12-05T00:38:57+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Holiday Happenings Around the Peninsula",
+      "published": "2026-12-05T00:20:31+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Holiday Happenings Around the Peninsula",
+          "link": "https://obrag.org/2026/12/holiday-happenings-around-the-peninsula/",
+          "published": "2026-12-05T00:20:31+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Letters: Cut regulations, taxes to make housing more affordable",
+      "published": "2026-12-05T00:00:08+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Letters: Cut regulations, taxes to make housing more affordable",
+          "link": "https://thecoastnews.com/letters-cut-regulations-taxes-to-make-housing-more-affordable/",
+          "published": "2026-12-05T00:00:08+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "‘Help, help, please’ – Family of man who died during prone restraint in El Cajon files wrongful death suit",
+      "published": "2026-12-04T23:49:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "‘Help, help, please’ – Family of man who died during prone restraint in El Cajon files wrongful death suit",
+          "link": "https://timesofsandiego.com/crime/2026/12/04/el-cajon-police-family-man-died-restraint-wrongful-death/",
+          "published": "2026-12-04T23:49:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Letters: Supreme Court considers California’s assault weapons ban",
+      "published": "2026-12-04T23:30:11+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Letters: Supreme Court considers California’s assault weapons ban",
+          "link": "https://thecoastnews.com/letters-supreme-court-considers-californias-assault-weapons-ban/",
+          "published": "2026-12-04T23:30:11+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Driver denies murder charges in double fatal Fallbrook crash",
+      "published": "2026-12-04T22:43:18+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Driver denies murder charges in double fatal Fallbrook crash",
+          "link": "https://thecoastnews.com/driver-denies-murder-charges-in-double-fatal-fallbrook-crash/",
+          "published": "2026-12-04T22:43:18+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Driver pleads not guilty to murder in suspected DUI crash in Vista",
+      "published": "2026-12-04T22:05:42+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Driver pleads not guilty to murder in suspected DUI crash in Vista",
+          "link": "https://thecoastnews.com/driver-pleads-not-guilty-to-murder-in-suspected-dui-crash-in-vista/",
+          "published": "2026-12-04T22:05:42+00:00"
+        }
+      ]
+    },
+    {
       "headline": "University of California Regents Approve Military-Grade Weapons for 5 UC Campuses — Including UCSD",
-      "published": "2026-12-04T22:22:08+02:00",
+      "published": "2026-12-04T20:22:08+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
           "title": "University of California Regents Approve Military-Grade Weapons for 5 UC Campuses — Including UCSD",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwiyal5CGQS3B5s4_5OQ23U?utm_source=follow.it",
-          "published": "2026-12-04T22:22:08+02:00"
+          "link": "https://obrag.org/2026/12/university-of-california-regents-approve-military-grade-weapons-for-5-uc-campuses-including-ucsd/",
+          "published": "2026-12-04T20:22:08+00:00"
         }
       ]
     },
     {
-      "headline": "Downtown News: December 4, 2026",
-      "published": "2026-12-04T21:09:29+00:00",
+      "headline": "Scripps Inst of Oceanography: Point Loma and La Jolla Kelp Forests Being Decimated by El Niño",
+      "published": "2026-12-04T18:42:27+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "Times of San Diego",
-          "title": "Downtown News: December 4, 2026",
-          "link": "https://timesofsandiego.com/print-editions/2026/12/04/downtown-news-december-4-2026/",
-          "published": "2026-12-04T21:09:29+00:00"
+          "source": "OB Rag",
+          "title": "Scripps Inst of Oceanography: Point Loma and La Jolla Kelp Forests Being Decimated by El Niño",
+          "link": "https://obrag.org/2026/12/scripps-inst-point-loma-and-la-jolla-kelp-forests-being-decimated-by-el-nino/",
+          "published": "2026-12-04T18:42:27+00:00"
         }
       ]
     },
     {
       "headline": "Donna Frye: Midway Rising- One More Time — Tuesday, Dec.8th",
-      "published": "2026-12-04T20:18:09+02:00",
+      "published": "2026-12-04T18:18:09+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
           "title": "Donna Frye: Midway Rising- One More Time — Tuesday, Dec.8th",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDy6sUvT_rxX9XD_2JUbfUS3?utm_source=follow.it",
-          "published": "2026-12-04T20:18:09+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Uptown News: December 4, 2026",
-      "published": "2026-12-04T20:16:14+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Uptown News: December 4, 2026",
-          "link": "https://timesofsandiego.com/print-editions/2026/12/04/uptown-news-december-4-2026/",
-          "published": "2026-12-04T20:16:14+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Hanukkah 2026 begins at sundown Friday with lighting of the first candle",
-      "published": "2026-12-04T20:14:02+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Hanukkah 2026 begins at sundown Friday with lighting of the first candle",
-          "link": "https://timesofsandiego.com/life/2026/12/04/hanukkah-2026-san-diego-menorah-lightings/",
-          "published": "2026-12-04T20:14:02+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Viejones (El blues de los olvidados)",
-      "published": "2026-12-04T20:06:31+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Viejones (El blues de los olvidados)",
-          "link": "https://timesofsandiego.com/arts/2026/12/04/viejones-el-blues-de-los-olvidados/",
-          "published": "2026-12-04T20:06:31+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "El planeta cruzó un umbral climático antes de tiempo",
-      "published": "2026-12-04T19:52:22+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "El planeta cruzó un umbral climático antes de tiempo",
-          "link": "https://timesofsandiego.com/weather/2026/12/04/el-planeta-cruzo-un-umbral-climatico-antes-de-tiempo/",
-          "published": "2026-12-04T19:52:22+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "La Jolla Village News: December 4, 2026",
-      "published": "2026-12-04T19:35:40+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "La Jolla Village News: December 4, 2026",
-          "link": "https://timesofsandiego.com/print-editions/2026/12/04/la-jolla-village-news-december-4-2026/",
-          "published": "2026-12-04T19:35:40+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Beach and Bay Press: December 4, 2026",
-      "published": "2026-12-04T19:16:52+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Beach and Bay Press: December 4, 2026",
-          "link": "https://timesofsandiego.com/print-editions/2026/12/04/beach-and-bay-press-december-4-2026/",
-          "published": "2026-12-04T19:16:52+00:00"
+          "link": "https://obrag.org/2026/12/donna-frye-midway-rising-one-more-time-tuesday-dec-8th/",
+          "published": "2026-12-04T18:18:09+00:00"
         }
       ]
     },
@@ -146,28 +302,15 @@
       ]
     },
     {
-      "headline": "San Diego drag queen Eda Mame, full of ‘energy, sass,’ will compete on ‘RuPaul’s Drag Race’ Season 19",
-      "published": "2026-12-04T17:27:38+00:00",
+      "headline": "Is Airbnb Buying Goodwill at San Diego City Hall? $250,000 Donation Arrives One Week Before Vacation Rental Vote",
+      "published": "2026-12-04T17:11:29+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "Times of San Diego",
-          "title": "San Diego drag queen Eda Mame, full of ‘energy, sass,’ will compete on ‘RuPaul’s Drag Race’ Season 19",
-          "link": "https://timesofsandiego.com/arts/2026/12/04/san-diego-drag-queen-eda-mame-rupauls-drag-race/",
-          "published": "2026-12-04T17:27:38+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "State funds may offset some Obamacare cuts, but many Californians don’t know it",
-      "published": "2026-12-04T17:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "State funds may offset some Obamacare cuts, but many Californians don’t know it",
-          "link": "https://timesofsandiego.com/health/2026/12/04/state-funds-may-offset-some-obamacare-cuts-but-many-californians-dont-know-it/",
-          "published": "2026-12-04T17:00:00+00:00"
+          "source": "OB Rag",
+          "title": "Is Airbnb Buying Goodwill at San Diego City Hall? $250,000 Donation Arrives One Week Before Vacation Rental Vote",
+          "link": "https://obrag.org/2026/12/is-airbnb-buying-goodwill-at-san-diego-city-hall-250000-donation-arrives-one-week-before-vacation-rental-vote/",
+          "published": "2026-12-04T17:11:29+00:00"
         }
       ]
     },
@@ -185,15 +328,28 @@
       ]
     },
     {
-      "headline": "The wait is over; Josie’s diner in Hillcrest has arrived",
-      "published": "2026-12-04T15:25:00+00:00",
+      "headline": "OB Kiwanis’ Red Flyer Food & Toy Drive Pick Up and Deliver Begins Sunday, Dec. 6th — Volunteers to Link Up with OB Community Foundation",
+      "published": "2026-12-04T16:43:59+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "Times of San Diego",
-          "title": "The wait is over; Josie’s diner in Hillcrest has arrived",
-          "link": "https://timesofsandiego.com/business/2026/12/04/the-wait-is-over-josies-diner-in-hillcrest-has-arrived/",
-          "published": "2026-12-04T15:25:00+00:00"
+          "source": "OB Rag",
+          "title": "OB Kiwanis’ Red Flyer Food & Toy Drive Pick Up and Deliver Begins Sunday, Dec. 6th — Volunteers to Link Up with OB Community Foundation",
+          "link": "https://obrag.org/2026/12/ob-kiwanis-red-flyer-food-toy-drive-pick-up-and-deliver-begins-sunday-dec-6th-volunteers-to-link-up-with-ob-community-foundation/",
+          "published": "2026-12-04T16:43:59+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The OB Pier and the Holiday Tree Are Taking Some Hits!",
+      "published": "2026-12-04T16:38:39+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "The OB Pier and the Holiday Tree Are Taking Some Hits!",
+          "link": "https://obrag.org/2026/12/the-ob-pier-and-the-holiday-tree-are-taking-some-hits/",
+          "published": "2026-12-04T16:38:39+00:00"
         }
       ]
     },
@@ -289,19 +445,6 @@
       ]
     },
     {
-      "headline": "Planning Commission Votes to Allow Up to 466 New Housing Units at Old Midway Post Office",
-      "published": "2026-12-03T22:30:47+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Planning Commission Votes to Allow Up to 466 New Housing Units at Old Midway Post Office",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxP7GbYejvyGvedSx_iNpPQ?utm_source=follow.it",
-          "published": "2026-12-03T22:30:47+02:00"
-        }
-      ]
-    },
-    {
       "headline": "Motorcyclist gravely injured in Oceanside collision with SUV",
       "published": "2026-12-03T22:16:21+00:00",
       "outlet_count": 1,
@@ -328,19 +471,6 @@
       ]
     },
     {
-      "headline": "City Wants to Add 900 Miles of New Bike Lanes — But Have Not Consulted With Any of San Diego’s 4 Dozen Community Planning Groups",
-      "published": "2026-12-03T21:33:50+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "City Wants to Add 900 Miles of New Bike Lanes — But Have Not Consulted With Any of San Diego’s 4 Dozen Community Planning Groups",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxIBazXO46QjFsnRWG5shN0?utm_source=follow.it",
-          "published": "2026-12-03T21:33:50+02:00"
-        }
-      ]
-    },
-    {
       "headline": "Satirical newspaper ‘The Onion’ new sponsor of Holiday Bowl",
       "published": "2026-12-03T21:23:06+00:00",
       "outlet_count": 1,
@@ -350,19 +480,6 @@
           "title": "Satirical newspaper ‘The Onion’ new sponsor of Holiday Bowl",
           "link": "https://thecoastnews.com/satirical-newspaper-the-onion-new-sponsor-of-holiday-bowl/",
           "published": "2026-12-03T21:23:06+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Airbnb Donates $250,000 to City Parks to Keep 13 Mission Bay Restrooms Open",
-      "published": "2026-12-03T21:00:59+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Airbnb Donates $250,000 to City Parks to Keep 13 Mission Bay Restrooms Open",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwlYdpqxCS4_4tT_UQUxJ59?utm_source=follow.it",
-          "published": "2026-12-03T21:00:59+02:00"
         }
       ]
     },
@@ -380,28 +497,41 @@
       ]
     },
     {
-      "headline": "What went wrong with Prop. 40, the Billionaire Tax",
-      "published": "2026-12-03T20:42:21+02:00",
+      "headline": "Planning Commission Votes to Allow Up to 466 New Housing Units at Old Midway Post Office",
+      "published": "2026-12-03T20:30:47+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
-          "title": "What went wrong with Prop. 40, the Billionaire Tax",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxdWeDOak7LYZ8pADN3HjuL?utm_source=follow.it",
-          "published": "2026-12-03T20:42:21+02:00"
+          "title": "Planning Commission Votes to Allow Up to 466 New Housing Units at Old Midway Post Office",
+          "link": "https://obrag.org/2026/12/planning-commission-votes-to-allow-up-to-466-new-housing-units-at-old-midway-post-office/",
+          "published": "2026-12-03T20:30:47+00:00"
         }
       ]
     },
     {
-      "headline": "Cornish Heights and the Point Loma Building Boom of the 1920s",
-      "published": "2026-12-03T20:28:19+02:00",
+      "headline": "City Wants to Add 900 Miles of New Bike Lanes — But Has Not Consulted With Any of San Diego’s 4 Dozen Community Planning Groups",
+      "published": "2026-12-03T19:33:50+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
-          "title": "Cornish Heights and the Point Loma Building Boom of the 1920s",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDx-HZTG4HKcaQDt-aQZLHcE?utm_source=follow.it",
-          "published": "2026-12-03T20:28:19+02:00"
+          "title": "City Wants to Add 900 Miles of New Bike Lanes — But Has Not Consulted With Any of San Diego’s 4 Dozen Community Planning Groups",
+          "link": "https://obrag.org/2026/12/city-wants-to-add-900-miles-of-new-bike-lanes-but-have-not-consulted-with-any-of-san-diegos-4-dozen-community-planning-groups/",
+          "published": "2026-12-03T19:33:50+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Airbnb Donates $250,000 to City Parks to Keep 13 Mission Bay Restrooms Open",
+      "published": "2026-12-03T19:00:59+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Airbnb Donates $250,000 to City Parks to Keep 13 Mission Bay Restrooms Open",
+          "link": "https://obrag.org/2026/12/airbnb-donates-250000-to-city-parks-to-keep-13-mission-bay-restrooms-open/",
+          "published": "2026-12-03T19:00:59+00:00"
         }
       ]
     },
@@ -471,19 +601,6 @@
       ]
     },
     {
-      "headline": "Legal Notices, December 4, 2026",
-      "published": "2026-12-03T16:07:54+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Legal Notices, December 4, 2026",
-          "link": "https://thecoastnews.com/legal-notices-december-4-2026/",
-          "published": "2026-12-03T16:07:54+00:00"
-        }
-      ]
-    },
-    {
       "headline": "San Diego County’s First Socialist Mayor",
       "published": "2026-12-03T10:15:00+00:00",
       "outlet_count": 1,
@@ -536,19 +653,6 @@
       ]
     },
     {
-      "headline": "DA Files Suit Against ‘Smokers’ on Santa Monica for Illegally Selling Nitrous Oxide (‘Laughing Gas’), and More",
-      "published": "2026-12-03T01:33:35+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "DA Files Suit Against ‘Smokers’ on Santa Monica for Illegally Selling Nitrous Oxide (‘Laughing Gas’), and More",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDw6dFKWRn_pO_grEGZ28LHm?utm_source=follow.it",
-          "published": "2026-12-03T01:33:35+02:00"
-        }
-      ]
-    },
-    {
       "headline": "Why Escondido’s Kit Carson Park Is Always So Fiercely Protected",
       "published": "2026-12-03T01:22:08+00:00",
       "outlet_count": 1,
@@ -584,110 +688,6 @@
           "title": "Local author Jack Hedden to sign books at VFW Christmas Vendors’ Market",
           "link": "https://coronadotimes.com/news/2026/12/02/local-author-jack-hedden-to-sign-books-at-vfw-christmas-vendors-market/",
           "published": "2026-12-03T00:14:16+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Chula Vista Police and Nat’l City First Responders Prevented Father From Saving Son in Backyard Loader Incident — Family Files Wrongful Death Suit",
-      "published": "2026-12-02T23:46:07+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Chula Vista Police and Nat’l City First Responders Prevented Father From Saving Son in Backyard Loader Incident — Family Files Wrongful Death Suit",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDy_EbljNOhXUUCse_68KKIy?utm_source=follow.it",
-          "published": "2026-12-02T23:46:07+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Red Cross opens blood donor center in San Marcos",
-      "published": "2026-12-02T23:43:42+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Red Cross opens blood donor center in San Marcos",
-          "link": "https://thecoastnews.com/red-cross-opens-blood-donor-center-in-san-marcos/",
-          "published": "2026-12-02T23:43:42+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Trump Hands America Over to Stephen Miller",
-      "published": "2026-12-02T23:25:49+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Trump Hands America Over to Stephen Miller",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyYpIDJXddxFE_O91kQ8yK4?utm_source=follow.it",
-          "published": "2026-12-02T23:25:49+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Details of the New OB Library Design",
-      "published": "2026-12-02T23:08:07+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Details of the New OB Library Design",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDz9FEsMshMzxOTHqhU8ytQd?utm_source=follow.it",
-          "published": "2026-12-02T23:08:07+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Mountain alchemy: Discovering Smoketree in the Eastern Sierra",
-      "published": "2026-12-02T21:18:20+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Mountain alchemy: Discovering Smoketree in the Eastern Sierra",
-          "link": "https://thecoastnews.com/mountain-alchemy-discovering-smoketree-in-the-eastern-sierra/",
-          "published": "2026-12-02T21:18:20+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "From surf to snow, Christmas shopping at Hansen’s",
-      "published": "2026-12-02T21:13:33+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "From surf to snow, Christmas shopping at Hansen’s",
-          "link": "https://thecoastnews.com/from-surf-to-snow-christmas-shopping-at-hansens/",
-          "published": "2026-12-02T21:13:33+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "A Door Broke at Their Local College-Rolando Library — 6 Months Later, the Community Is Still Waiting for It to Be Fixed",
-      "published": "2026-12-02T21:12:43+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "A Door Broke at Their Local College-Rolando Library — 6 Months Later, the Community Is Still Waiting for It to Be Fixed",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyVOS1vc0n-RsBsIlXNwayd?utm_source=follow.it",
-          "published": "2026-12-02T21:12:43+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "When Tuna Ruled San Diego’s Waterfront — Part 3",
-      "published": "2026-12-02T20:18:28+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "When Tuna Ruled San Diego’s Waterfront — Part 3",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwzujZL0WPf7OmYJY-jPWxA?utm_source=follow.it",
-          "published": "2026-12-02T20:18:28+02:00"
         }
       ]
     },
