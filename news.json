@@ -1,30 +1,329 @@
 {
-  "generated_at": "2026-12-08T03:21:57.455258+00:00",
-  "story_count": 104,
+  "generated_at": "2026-12-09T00:32:50.099445+00:00",
+  "story_count": 95,
   "stories": [
     {
-      "headline": "Neither wind nor rain could stop OB’s crooked Christmas tree’s arrival",
-      "published": "2026-12-08T01:33:00+00:00",
+      "headline": "State board extends Del Mar Racetrack lease through 2038",
+      "published": "2026-12-08T23:55:05+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "Times of San Diego",
-          "title": "Neither wind nor rain could stop OB’s crooked Christmas tree’s arrival",
-          "link": "https://timesofsandiego.com/community/2026/12/07/neither-wind-nor-rain-could-stop-obs-crooked-christmas-trees-arrival/",
-          "published": "2026-12-08T01:33:00+00:00"
+          "source": "The Coast News",
+          "title": "State board extends Del Mar Racetrack lease through 2038",
+          "link": "https://thecoastnews.com/state-board-extends-del-mar-racetrack-lease-through-2038/",
+          "published": "2026-12-08T23:55:05+00:00"
         }
       ]
     },
     {
-      "headline": "Feeding San Diego to offer holiday food distributions in Point Loma, Sorrento Valley, more",
-      "published": "2026-12-08T00:54:12+00:00",
+      "headline": "South Bay punk pioneers, jam band surprises and holiday treats – This week in live music",
+      "published": "2026-12-08T23:45:50+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "Feeding San Diego to offer holiday food distributions in Point Loma, Sorrento Valley, more",
-          "link": "https://timesofsandiego.com/life/2026/12/07/feeding-san-diego-holiday-food-distribution/",
-          "published": "2026-12-08T00:54:12+00:00"
+          "title": "South Bay punk pioneers, jam band surprises and holiday treats – This week in live music",
+          "link": "https://timesofsandiego.com/arts/2026/12/08/south-bay-punk-pioneers-jam-band-holiday-san-diego-live-music/",
+          "published": "2026-12-08T23:45:50+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Windansea seawall collapses, prompting emergency stabilization project ahead of king tides",
+      "published": "2026-12-08T22:43:54+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Windansea seawall collapses, prompting emergency stabilization project ahead of king tides",
+          "link": "https://timesofsandiego.com/weather/2026/12/08/windansea-seawall-collapses-prompting-emergency-stabilization-project-ahead-of-king-tides/",
+          "published": "2026-12-08T22:43:54+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Mega-ADU development in PB dealt blow as judge says city approval violated state law",
+      "published": "2026-12-08T22:02:47+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Mega-ADU development in PB dealt blow as judge says city approval violated state law",
+          "link": "https://timesofsandiego.com/community/2026/12/08/pacific-beach-mega-adu-death-blow-judge-city-violated-ceqa/",
+          "published": "2026-12-08T22:02:47+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "‘A wonderful evening’: Encinitas lights up at first holiday market",
+      "published": "2026-12-08T21:47:41+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "‘A wonderful evening’: Encinitas lights up at first holiday market",
+          "link": "https://thecoastnews.com/a-wonderful-evening-encinitas-lights-up-at-first-holiday-market/",
+          "published": "2026-12-08T21:47:41+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "EPD issue 71 citations during speed enforcement detail",
+      "published": "2026-12-08T21:37:13+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times-Advocate (Escondido)",
+          "title": "EPD issue 71 citations during speed enforcement detail",
+          "link": "https://www.times-advocate.com/articles/epd-issue-71-citations-during-speed-enforcement-detail/",
+          "published": "2026-12-08T21:37:13+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Cómo apoyar a alguien que está en tratamiento contra el cáncer",
+      "published": "2026-12-08T21:20:19+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Cómo apoyar a alguien que está en tratamiento contra el cáncer",
+          "link": "https://timesofsandiego.com/health/2026/12/08/como-apoyar-a-alguien-que-esta-en-tratamiento-contra-el-cancer/",
+          "published": "2026-12-08T21:20:19+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Board Declares Election Results Following Record Voter Participation",
+      "published": "2026-12-08T21:08:44+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "Board Declares Election Results Following Record Voter Participation",
+          "link": "https://www.countynewscenter.com/board-declares-election-results-following-record-voter-participation/?utm_source=rss&utm_medium=rss&utm_campaign=board-declares-election-results-following-record-voter-participation",
+          "published": "2026-12-08T21:08:44+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Distribuirán más de 100,000 libras de comida gratis este mes en todo el condado de San Diego",
+      "published": "2026-12-08T21:02:14+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Distribuirán más de 100,000 libras de comida gratis este mes en todo el condado de San Diego",
+          "link": "https://timesofsandiego.com/community/2026/12/08/distribucion-comida-gratis-san-diego-feeding-america/",
+          "published": "2026-12-08T21:02:14+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Seed sorting season: Get ready for winter",
+      "published": "2026-12-08T20:37:47+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Seed sorting season: Get ready for winter",
+          "link": "https://thecoastnews.com/seed-sorting-season-get-ready-for-winter/",
+          "published": "2026-12-08T20:37:47+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "District 4’s New Chief of Staff and the Future of Black Leadership",
+      "published": "2026-12-08T20:06:06+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "District 4’s New Chief of Staff and the Future of Black Leadership",
+          "link": "https://voiceofsandiego.org/2026/12/08/district-4s-new-chief-of-staff-and-the-future-of-black-leadership/",
+          "published": "2026-12-08T20:06:06+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Midway shop makes handmade, small-batch Belgian-style chocolates",
+      "published": "2026-12-08T19:55:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Midway shop makes handmade, small-batch Belgian-style chocolates",
+          "link": "https://timesofsandiego.com/business/2026/12/08/midway-shop-makes-handmade-small-batch-belgian-style-chocolates/",
+          "published": "2026-12-08T19:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Victim of Rancho Peñasquitos hit-and-run identified as Kenneth Chau, 33",
+      "published": "2026-12-08T19:37:42+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Victim of Rancho Peñasquitos hit-and-run identified as Kenneth Chau, 33",
+          "link": "https://timesofsandiego.com/crime/2026/12/08/rancho-penasquitos-hit-run-identified-kenneth-chau/",
+          "published": "2026-12-08T19:37:42+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "OB’s Jefferson Jay salutes season with sequel to ‘Hunt for Holiday Spirit’ children’s book",
+      "published": "2026-12-08T19:15:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "OB’s Jefferson Jay salutes season with sequel to ‘Hunt for Holiday Spirit’ children’s book",
+          "link": "https://timesofsandiego.com/arts/2026/12/08/ocean-beach-jefferson-jay-sequel-hunt-holiday-spirit-book/",
+          "published": "2026-12-08T19:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Donna Frye: Midway Rising- One More Time — Tuesday, Dec.8th",
+      "published": "2026-12-08T18:15:09+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Donna Frye: Midway Rising- One More Time — Tuesday, Dec.8th",
+          "link": "https://obrag.org/2026/12/donna-frye-midway-rising-one-more-time-tuesday-dec-8th/",
+          "published": "2026-12-08T18:15:09+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Nicole Crosby Has Long List of Priorities: Protect Canyons and Open Space, New Rules on Short-Term Rentals, Opposition to ADU Incentives and ‘Complete Communities’",
+      "published": "2026-12-08T18:08:08+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Nicole Crosby Has Long List of Priorities: Protect Canyons and Open Space, New Rules on Short-Term Rentals, Opposition to ADU Incentives and ‘Complete Communities’",
+          "link": "https://obrag.org/2026/12/nicole-crosby-has-long-list-of-priorities-protect-canyons-and-open-space-new-rules-on-short-term-rentals-opposition-to-adu-incentives-and-complete-communities/",
+          "published": "2026-12-08T18:08:08+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Escondido sets rules for city staff interactions with immigration officers",
+      "published": "2026-12-08T18:02:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Escondido sets rules for city staff interactions with immigration officers",
+          "link": "https://thecoastnews.com/escondido-sets-rules-for-city-staff-interactions-with-immigration-officers/",
+          "published": "2026-12-08T18:02:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Opinion: How Becerra can help workers beat California’s high cost of living",
+      "published": "2026-12-08T18:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Opinion: How Becerra can help workers beat California’s high cost of living",
+          "link": "https://timesofsandiego.com/opinion/2026/12/08/becerra-california-workers-high-cost-of-living/",
+          "published": "2026-12-08T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "CAO Selected for Statewide Women’s Leadership Forum Role",
+      "published": "2026-12-08T17:42:51+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "CAO Selected for Statewide Women’s Leadership Forum Role",
+          "link": "https://www.countynewscenter.com/cao-selected-for-womens-leadership-role/?utm_source=rss&utm_medium=rss&utm_campaign=cao-selected-for-womens-leadership-role",
+          "published": "2026-12-08T17:42:51+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego City Council Passed Ordinance Keeping Beach and Mission Bay Parking Free for the Public",
+      "published": "2026-12-08T17:31:52+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "San Diego City Council Passed Ordinance Keeping Beach and Mission Bay Parking Free for the Public",
+          "link": "https://obrag.org/2026/12/san-diego-city-council-passed-ordinance-keeping-beach-and-mission-bay-parking-free-for-the-public/",
+          "published": "2026-12-08T17:31:52+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Jen Campbell’s Folly Is for San Diego to Keep",
+      "published": "2026-12-08T17:27:40+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Jen Campbell’s Folly Is for San Diego to Keep",
+          "link": "https://obrag.org/2026/12/jen-campbells-folly-is-for-san-diego-to-keep/",
+          "published": "2026-12-08T17:27:40+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Mageo signs with Washington after helping rebuild Oceanside football",
+      "published": "2026-12-08T17:10:59+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Mageo signs with Washington after helping rebuild Oceanside football",
+          "link": "https://thecoastnews.com/mageo-signs-with-washington-after-helping-rebuild-oceanside-football/",
+          "published": "2026-12-08T17:10:59+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Carlsbad 14U team punches ticket to Pop Warner Super Bowl final",
+      "published": "2026-12-08T16:50:30+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Carlsbad 14U team punches ticket to Pop Warner Super Bowl final",
+          "link": "https://thecoastnews.com/carlsbad-14u-team-punches-ticket-to-pop-warner-super-bowl-final/",
+          "published": "2026-12-08T16:50:30+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego City Council votes to keep beach parking free – for the time being",
+      "published": "2026-12-08T16:33:03+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego City Council votes to keep beach parking free – for the time being",
+          "link": "https://timesofsandiego.com/politics/2026/12/08/san-diego-city-council-votes-beach-parking-free/",
+          "published": "2026-12-08T16:33:03+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Border Sewage Plant Project Still Has a Funding Gap",
+      "published": "2026-12-08T10:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "Border Sewage Plant Project Still Has a Funding Gap",
+          "link": "https://voiceofsandiego.org/2026/12/08/border-sewage-plant-project-still-has-a-funding-gap/",
+          "published": "2026-12-08T10:00:00+00:00"
         }
       ]
     },
@@ -70,45 +369,13 @@
     {
       "headline": "Why it Took 10 Years and $92 Million for California to Make a Campaign Finance Website",
       "published": "2026-12-08T00:24:16+00:00",
-      "outlet_count": 2,
+      "outlet_count": 1,
       "coverage": [
         {
           "source": "Voice of San Diego",
           "title": "Why it Took 10 Years and $92 Million for California to Make a Campaign Finance Website",
           "link": "https://voiceofsandiego.org/2026/12/07/why-it-took-10-years-and-92-million-for-california-to-make-a-campaign-finance-website/",
           "published": "2026-12-08T00:24:16+00:00"
-        },
-        {
-          "source": "Times of San Diego",
-          "title": "Why it took 10 years and $92 million for California to update the state’s campaign finance website",
-          "link": "https://timesofsandiego.com/politics/2026/12/07/why-it-took-10-years-and-92-million-for-california-to-update-the-states-campaign-finance-website/",
-          "published": "2026-12-07T18:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Monday, Dec. 7th: City Council to Consider Ordinance Banning Paid Parking at Beaches and Mission Bay for Residents",
-      "published": "2026-12-07T23:40:45+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Monday, Dec. 7th: City Council to Consider Ordinance Banning Paid Parking at Beaches and Mission Bay for Residents",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwe_om2NkpwaBD7IEgXczxi?utm_source=follow.it",
-          "published": "2026-12-07T23:40:45+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "America Marks the 85th Anniversary of the Attack on Pearl Harbor",
-      "published": "2026-12-07T23:38:48+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "America Marks the 85th Anniversary of the Attack on Pearl Harbor",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwe_om2NkpwaNp5VRQTAb3v?utm_source=follow.it",
-          "published": "2026-12-07T23:38:48+02:00"
         }
       ]
     },
@@ -122,32 +389,6 @@
           "title": "Cathedral Catholic beats San Juan Hills to reach state final",
           "link": "https://thecoastnews.com/cathedral-catholic-beats-san-juan-hills-to-reach-state-final/",
           "published": "2026-12-07T23:24:42+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego sufre otra derrota judicial en relación con su ordenanza sobre vendedores ambulantes",
-      "published": "2026-12-07T23:24:11+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "San Diego sufre otra derrota judicial en relación con su ordenanza sobre vendedores ambulantes",
-          "link": "https://timesofsandiego.com/community/2026/12/07/san-diego-sufre-otra-derrota-judicial-en-relacion-con-su-ordenanza-sobre-vendedores-ambulantes/",
-          "published": "2026-12-07T23:24:11+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "After 12 years, Mayor Arapostathis leaves office with message to La Mesa: Embrace change",
-      "published": "2026-12-07T23:17:30+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "After 12 years, Mayor Arapostathis leaves office with message to La Mesa: Embrace change",
-          "link": "https://timesofsandiego.com/politics/2026/12/07/after-12-years-mayor-arapostathis-leaves-office-with-message-to-la-mesa-embrace-change/",
-          "published": "2026-12-07T23:17:30+00:00"
         }
       ]
     },
@@ -174,32 +415,6 @@
           "title": "Friends of the Coronado Public Library looking for a treasurer to join Board of Directors",
           "link": "https://coronadotimes.com/news/2026/12/07/friends-of-the-coronado-public-library-looking-for-a-treasurer-to-join-board-of-directors/",
           "published": "2026-12-07T23:10:27+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Reader Rant: ‘It’s Time for San Diego to Decriminalize Magic Mushrooms’",
-      "published": "2026-12-07T23:08:13+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Reader Rant: ‘It’s Time for San Diego to Decriminalize Magic Mushrooms’",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDx0ehPmZlmcg7uEKvGO72jd?utm_source=follow.it",
-          "published": "2026-12-07T23:08:13+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Los bomberos de San Diego desplegaron un nuevo equipo de rescate para inundaciones durante la pasada tormenta",
-      "published": "2026-12-07T23:07:06+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Los bomberos de San Diego desplegaron un nuevo equipo de rescate para inundaciones durante la pasada tormenta",
-          "link": "https://timesofsandiego.com/community/2026/12/07/nuevo-equipo-rescate-inundaciones-bomberos-san-diego/",
-          "published": "2026-12-07T23:07:06+00:00"
         }
       ]
     },
@@ -256,28 +471,28 @@
       ]
     },
     {
-      "headline": "San Diego hit with another legal defeat over street vendor ordinance",
-      "published": "2026-12-07T22:18:07+00:00",
+      "headline": "Monday, Dec. 7th: City Council to Consider Ordinance Banning Paid Parking at Beaches and Mission Bay for Residents",
+      "published": "2026-12-07T21:40:45+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "Times of San Diego",
-          "title": "San Diego hit with another legal defeat over street vendor ordinance",
-          "link": "https://timesofsandiego.com/life/2026/12/07/san-diego-hit-with-another-legal-defeat-over-street-vendor-ordinance/",
-          "published": "2026-12-07T22:18:07+00:00"
+          "source": "OB Rag",
+          "title": "Monday, Dec. 7th: City Council to Consider Ordinance Banning Paid Parking at Beaches and Mission Bay for Residents",
+          "link": "https://obrag.org/2026/12/monday-dec-7th-city-council-to-consider-ordinance-banning-paid-parking-at-beaches-and-mission-bay-for-residents/",
+          "published": "2026-12-07T21:40:45+00:00"
         }
       ]
     },
     {
-      "headline": "University City football to play for state title on Saturday",
-      "published": "2026-12-07T22:01:00+00:00",
+      "headline": "America Marks the 85th Anniversary of the Attack on Pearl Harbor",
+      "published": "2026-12-07T21:38:48+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "Times of San Diego",
-          "title": "University City football to play for state title on Saturday",
-          "link": "https://timesofsandiego.com/sports/2026/12/07/university-city-football-to-play-for-state-title-on-saturday/",
-          "published": "2026-12-07T22:01:00+00:00"
+          "source": "OB Rag",
+          "title": "America Marks the 85th Anniversary of the Attack on Pearl Harbor",
+          "link": "https://obrag.org/2026/12/america-marks-the-85th-anniversary-of-the-attack-on-pearl-harbor/",
+          "published": "2026-12-07T21:38:48+00:00"
         }
       ]
     },
@@ -291,6 +506,19 @@
           "title": "Carlsbad police arrest man on suspicion of lewd acts with a child",
           "link": "https://thecoastnews.com/carlsbad-police-arrest-man-on-suspicion-of-lewd-acts-with-a-child/",
           "published": "2026-12-07T21:32:38+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Reader Rant: ‘It’s Time for San Diego to Decriminalize Magic Mushrooms’",
+      "published": "2026-12-07T21:08:13+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Reader Rant: ‘It’s Time for San Diego to Decriminalize Magic Mushrooms’",
+          "link": "https://obrag.org/2026/12/reader-rant-its-time-for-san-diego-to-decriminalize-magic-mushrooms/",
+          "published": "2026-12-07T21:08:13+00:00"
         }
       ]
     },
@@ -334,19 +562,6 @@
       ]
     },
     {
-      "headline": "‘Nonna’ — the Grandmother Behind Solare Ristorante in Point Loma",
-      "published": "2026-12-07T19:28:54+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "‘Nonna’ — the Grandmother Behind Solare Ristorante in Point Loma",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxcmcbndDTDPdNrfgDu0Uzz?utm_source=follow.it",
-          "published": "2026-12-07T19:28:54+02:00"
-        }
-      ]
-    },
-    {
       "headline": "Another sale is coming soon",
       "published": "2026-12-07T19:24:13+00:00",
       "outlet_count": 1,
@@ -360,54 +575,15 @@
       ]
     },
     {
-      "headline": "Community Coalition Bulletin: This Week at City Hall, Dec. 7 — 11",
-      "published": "2026-12-07T18:31:46+02:00",
+      "headline": "‘Nonna’ — the Grandmother Behind Solare Ristorante in Point Loma",
+      "published": "2026-12-07T17:28:54+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
-          "title": "Community Coalition Bulletin: This Week at City Hall, Dec. 7 — 11",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyD5i-SN9cYn5E1jK9dNXbn?utm_source=follow.it",
-          "published": "2026-12-07T18:31:46+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Construction begins on Oceanside’s new dog park",
-      "published": "2026-12-07T18:22:43+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Construction begins on Oceanside’s new dog park",
-          "link": "https://thecoastnews.com/construction-begins-on-oceansides-new-dog-park/",
-          "published": "2026-12-07T18:22:43+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Anila’s Cucina Rustica hides in plain sight",
-      "published": "2026-12-07T18:02:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Anila’s Cucina Rustica hides in plain sight",
-          "link": "https://thecoastnews.com/anilas-cucina-rustica-hides-in-plain-sight/",
-          "published": "2026-12-07T18:02:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Who’s News: 12/11/26",
-      "published": "2026-12-07T17:05:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Who’s News: 12/11/26",
-          "link": "https://thecoastnews.com/whos-news-12-11-26/",
-          "published": "2026-12-07T17:05:00+00:00"
+          "title": "‘Nonna’ — the Grandmother Behind Solare Ristorante in Point Loma",
+          "link": "https://obrag.org/2026/12/nonna-the-grandmother-behind-solare-ristorante-in-point-loma/",
+          "published": "2026-12-07T17:28:54+00:00"
         }
       ]
     },
@@ -425,67 +601,28 @@
       ]
     },
     {
-      "headline": "What are the best dental labs in Southern California? A 2027 dentist’s guide",
-      "published": "2026-12-07T17:00:00+00:00",
+      "headline": "Community Coalition Bulletin: This Week at City Hall, Dec. 7 — 11",
+      "published": "2026-12-07T16:31:46+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "Times of San Diego",
-          "title": "What are the best dental labs in Southern California? A 2027 dentist’s guide",
-          "link": "https://timesofsandiego.com/branded-content/2026/12/07/what-are-the-best-dental-labs-in-southern-california-a-2027-dentists-guide/",
-          "published": "2026-12-07T17:00:00+00:00"
+          "source": "OB Rag",
+          "title": "Community Coalition Bulletin: This Week at City Hall, Dec. 7 — 11",
+          "link": "https://obrag.org/2026/12/community-coalition-bulletin-this-week-at-city-hall-dec-7-11/",
+          "published": "2026-12-07T16:31:46+00:00"
         }
       ]
     },
     {
-      "headline": "Oceanside crash leaves woman in critical condition",
-      "published": "2026-12-07T16:19:28+00:00",
+      "headline": "Memories of the OB Holiday Parade",
+      "published": "2026-12-07T15:40:25+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "The Coast News",
-          "title": "Oceanside crash leaves woman in critical condition",
-          "link": "https://thecoastnews.com/oceanside-crash-leaves-woman-in-critical-condition/",
-          "published": "2026-12-07T16:19:28+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Rancho Santa Fe board approves Silvergate senior living project",
-      "published": "2026-12-07T16:14:27+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Rancho Santa Fe board approves Silvergate senior living project",
-          "link": "https://thecoastnews.com/rancho-santa-fe-board-approves-silvergate-senior-living-project/",
-          "published": "2026-12-07T16:14:27+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Escondido hit-and-run defendant gets year in jail",
-      "published": "2026-12-07T16:00:51+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Escondido hit-and-run defendant gets year in jail",
-          "link": "https://thecoastnews.com/escondido-hit-and-run-defendant-gets-year-in-jail/",
-          "published": "2026-12-07T16:00:51+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Mission Beach newsletter highlights locals’ love for community",
-      "published": "2026-12-07T15:33:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Mission Beach newsletter highlights locals’ love for community",
-          "link": "https://timesofsandiego.com/community/2026/12/07/mission-beach-newsletter-highlights-locals-love-for-community/",
-          "published": "2026-12-07T15:33:00+00:00"
+          "source": "OB Rag",
+          "title": "Memories of the OB Holiday Parade",
+          "link": "https://obrag.org/2026/12/memories-of-the-ob-holiday-parade/",
+          "published": "2026-12-07T15:40:25+00:00"
         }
       ]
     },
@@ -633,19 +770,6 @@
       ]
     },
     {
-      "headline": "Holiday Happenings Around the Peninsula",
-      "published": "2026-12-05T02:20:31+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Holiday Happenings Around the Peninsula",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDy0qYmqZsCcAbbxGkpaS-gs?utm_source=follow.it",
-          "published": "2026-12-05T02:20:31+02:00"
-        }
-      ]
-    },
-    {
       "headline": "VOSD Podcast: A Truce in La Jolla Cove",
       "published": "2026-12-05T01:49:02+00:00",
       "outlet_count": 1,
@@ -655,136 +779,6 @@
           "title": "VOSD Podcast: A Truce in La Jolla Cove",
           "link": "https://voiceofsandiego.org/2026/12/04/vosd-podcast-a-truce-in-la-jolla-cove/",
           "published": "2026-12-05T01:49:02+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "El Niño Storm Triggers First Activation of County Fire Water Rescue Team",
-      "published": "2026-12-05T00:49:37+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "El Niño Storm Triggers First Activation of County Fire Water Rescue Team",
-          "link": "https://www.countynewscenter.com/el-nino-storm-triggers-first-activation-of-county-fire-water-rescue-team/?utm_source=rss&utm_medium=rss&utm_campaign=el-nino-storm-triggers-first-activation-of-county-fire-water-rescue-team",
-          "published": "2026-12-05T00:49:37+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "University of California Regents Approve Military-Grade Weapons for 5 UC Campuses — Including UCSD",
-      "published": "2026-12-04T22:22:08+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "University of California Regents Approve Military-Grade Weapons for 5 UC Campuses — Including UCSD",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwiyal5CGQS3B5s4_5OQ23U?utm_source=follow.it",
-          "published": "2026-12-04T22:22:08+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Donna Frye: Midway Rising- One More Time — Tuesday, Dec.8th",
-      "published": "2026-12-04T20:18:09+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Donna Frye: Midway Rising- One More Time — Tuesday, Dec.8th",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDy6sUvT_rxX9XD_2JUbfUS3?utm_source=follow.it",
-          "published": "2026-12-04T20:18:09+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Another SDG&E Rate Hike Incoming",
-      "published": "2026-12-04T10:15:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Another SDG&E Rate Hike Incoming",
-          "link": "https://voiceofsandiego.org/2026/12/04/another-sdge-rate-hike-incoming/",
-          "published": "2026-12-04T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "KOCT to wrap up operations after four decades",
-      "published": "2026-12-04T05:15:43+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "North Coast Current",
-          "title": "KOCT to wrap up operations after four decades",
-          "link": "https://www.northcoastcurrent.com/top-stories/2026/12/koct-to-wrap-up-operations-after-four-decades/",
-          "published": "2026-12-04T05:15:43+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego’s Political Future Is 12 Years Old and Has a Cat Named Louie",
-      "published": "2026-12-04T02:07:01+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "San Diego’s Political Future Is 12 Years Old and Has a Cat Named Louie",
-          "link": "https://voiceofsandiego.org/2026/12/03/san-diegos-political-future-is-12-years-old-and-has-a-cat-named-louie/",
-          "published": "2026-12-04T02:07:01+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Coronado’s beaches close from Tijuana sewage",
-      "published": "2026-12-04T01:23:54+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "Coronado’s beaches close from Tijuana sewage",
-          "link": "https://coronadotimes.com/news/2026/12/03/coronados-beaches-close-from-tijuana-sewage/",
-          "published": "2026-12-04T01:23:54+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Body found floating on Coronado’s South Beach",
-      "published": "2026-12-04T00:17:25+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "Body found floating on Coronado’s South Beach",
-          "link": "https://coronadotimes.com/news/2026/12/03/body-found-floating-on-coronados-south-beach/",
-          "published": "2026-12-04T00:17:25+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Planning Commission Votes to Allow Up to 466 New Housing Units at Old Midway Post Office",
-      "published": "2026-12-03T22:30:47+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Planning Commission Votes to Allow Up to 466 New Housing Units at Old Midway Post Office",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxP7GbYejvyGvedSx_iNpPQ?utm_source=follow.it",
-          "published": "2026-12-03T22:30:47+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "City Wants to Add 900 Miles of New Bike Lanes — But Have Not Consulted With Any of San Diego’s 4 Dozen Community Planning Groups",
-      "published": "2026-12-03T21:33:50+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "City Wants to Add 900 Miles of New Bike Lanes — But Have Not Consulted With Any of San Diego’s 4 Dozen Community Planning Groups",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxIBazXO46QjFsnRWG5shN0?utm_source=follow.it",
-          "published": "2026-12-03T21:33:50+02:00"
         }
       ]
     }
