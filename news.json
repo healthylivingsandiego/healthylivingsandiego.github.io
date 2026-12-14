@@ -1,17 +1,212 @@
 {
-  "generated_at": "2026-12-13T05:32:48.952210+00:00",
+  "generated_at": "2026-12-14T04:50:32.020366+00:00",
   "story_count": 85,
   "stories": [
     {
-      "headline": "City launches new assessment of local pavement conditions",
-      "published": "2026-12-13T01:06:30+00:00",
+      "headline": "ENCINITAS: Botanic Garden’s Lightscape continues through Jan. 3",
+      "published": "2026-12-14T01:55:34+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "ENCINITAS: Botanic Garden’s Lightscape continues through Jan. 3",
+          "link": "https://www.northcoastcurrent.com/currentevents/2026/12/encinitas-botanic-gardens-lightscape-continues-through-jan-3/",
+          "published": "2026-12-14T01:55:34+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "CARLSBAD: Magicians on stage Dec. 28 at New Village Arts",
+      "published": "2026-12-14T01:45:43+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "CARLSBAD: Magicians on stage Dec. 28 at New Village Arts",
+          "link": "https://www.northcoastcurrent.com/currentevents/2026/12/carlsbad-magicians-on-stage-dec-28-at-new-village-arts/",
+          "published": "2026-12-14T01:45:43+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "A lovely lemon cake for the holidays from cookbook author Ellen Wright",
+      "published": "2026-12-14T01:10:57+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "A lovely lemon cake for the holidays from cookbook author Ellen Wright",
+          "link": "https://www.northcoastcurrent.com/food-and-brew/2026/12/a-lovely-lemon-cake-for-the-holidays-from-cookbook-author-ellen-wright/",
+          "published": "2026-12-14T01:10:57+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "MarketInk: Alex Zapata named news director for NBC 7 and Telemundo 20",
+      "published": "2026-12-14T00:27:43+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "City launches new assessment of local pavement conditions",
-          "link": "https://timesofsandiego.com/politics/2026/12/12/city-launches-new-assessment-of-local-pavement-conditions/",
-          "published": "2026-12-13T01:06:30+00:00"
+          "title": "MarketInk: Alex Zapata named news director for NBC 7 and Telemundo 20",
+          "link": "https://timesofsandiego.com/business/2026/12/13/marketink-alex-zapata-named-news-director-for-nbc-7-and-telemundo-20/",
+          "published": "2026-12-14T00:27:43+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Warmer weather expected to return around San Diego",
+      "published": "2026-12-14T00:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Warmer weather expected to return around San Diego",
+          "link": "https://timesofsandiego.com/weather/2026/12/13/warmer-weather-expected-to-return-around-san-diego/",
+          "published": "2026-12-14T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Lo que debes saber antes de usar el CBX para volar desde el aeropuerto de Tijuana",
+      "published": "2026-12-13T23:27:45+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Lo que debes saber antes de usar el CBX para volar desde el aeropuerto de Tijuana",
+          "link": "https://timesofsandiego.com/community/2026/12/13/conviene-pagar-cbx-volar-tijuana-san-diego/",
+          "published": "2026-12-13T23:27:45+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "SDPD investigating Colina Del Sol man’s suspicious death",
+      "published": "2026-12-13T22:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "SDPD investigating Colina Del Sol man’s suspicious death",
+          "link": "https://timesofsandiego.com/crime/2026/12/13/sdpd-investigating-colina-del-sol-mans-suspicious-death/",
+          "published": "2026-12-13T22:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "One person hospitalized after shooting involving Carlsbad Police",
+      "published": "2026-12-13T21:39:38+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "One person hospitalized after shooting involving Carlsbad Police",
+          "link": "https://timesofsandiego.com/crime/2026/12/13/one-person-hospitalized-after-shooting-involving-carlsbad-police/",
+          "published": "2026-12-13T21:39:38+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "A goodbye to Vigilucci’s in Leucadia",
+      "published": "2026-12-13T21:29:39+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "A goodbye to Vigilucci’s in Leucadia",
+          "link": "https://thecoastnews.com/a-goodbye-to-vigiluccis-in-leucadia/",
+          "published": "2026-12-13T21:29:39+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "In the beer view mirror: Looking back at 2026",
+      "published": "2026-12-13T21:05:11+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "In the beer view mirror: Looking back at 2026",
+          "link": "https://thecoastnews.com/in-the-beer-view-mirror-looking-back-at-2026/",
+          "published": "2026-12-13T21:05:11+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Southern California will make 90 percent of water cuts state needs to meet Colorado River plan",
+      "published": "2026-12-13T21:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Southern California will make 90 percent of water cuts state needs to meet Colorado River plan",
+          "link": "https://timesofsandiego.com/environment/2026/12/13/southern-california-will-make-cuts-to-meet-colorado-river-plan/",
+          "published": "2026-12-13T21:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Aumenta el decomiso de Suboxone, un medicamento contra la adicción a los opioides, en las cárceles de San Diego",
+      "published": "2026-12-13T20:41:54+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Aumenta el decomiso de Suboxone, un medicamento contra la adicción a los opioides, en las cárceles de San Diego",
+          "link": "https://timesofsandiego.com/crime/2026/12/13/aumentan-decomisos-suboxone-carceles-san-diego/",
+          "published": "2026-12-13T20:41:54+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "City officials activate weather shelter program ahead of Sunday night",
+      "published": "2026-12-13T20:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "City officials activate weather shelter program ahead of Sunday night",
+          "link": "https://timesofsandiego.com/life/2026/12/13/city-officials-activate-weather-shelter-program-ahead-of-sunday-night/",
+          "published": "2026-12-13T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "El Alzheimer les cambió la vida, pero encontraron apoyo en un grupo de hombres de San Diego",
+      "published": "2026-12-13T19:08:11+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "El Alzheimer les cambió la vida, pero encontraron apoyo en un grupo de hombres de San Diego",
+          "link": "https://timesofsandiego.com/health/2026/12/13/alzheimer-san-diego-hombres-apoyo-cuidadores/",
+          "published": "2026-12-13T19:08:11+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Seizures of a drug intended to treat opioid addiction now surging in San Diego County Jails",
+      "published": "2026-12-13T19:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Seizures of a drug intended to treat opioid addiction now surging in San Diego County Jails",
+          "link": "https://timesofsandiego.com/crime/2026/12/13/drugs-seized-san-diego-county-jails-suboxone-opioids/",
+          "published": "2026-12-13T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "How to Get Through the Q4 Sprint",
+      "published": "2026-12-13T14:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "How to Get Through the Q4 Sprint",
+          "link": "https://voiceofsandiego.org/2026/12/13/how-to-get-through-the-q4-sprint/",
+          "published": "2026-12-13T14:00:00+00:00"
         }
       ]
     },
@@ -29,106 +224,41 @@
       ]
     },
     {
-      "headline": "Gas prices around San Diego down to lowest average since March",
-      "published": "2026-12-12T23:39:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Gas prices around San Diego down to lowest average since March",
-          "link": "https://timesofsandiego.com/transportation/2026/12/12/gas-prices-around-san-diego-down-to-lowest-average-since-march/",
-          "published": "2026-12-12T23:39:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "With Medi-Cal changing in 2027, here are 5 things you need to know about the new rules",
-      "published": "2026-12-12T22:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "With Medi-Cal changing in 2027, here are 5 things you need to know about the new rules",
-          "link": "https://timesofsandiego.com/health/2026/12/12/medi-cal-is-changing-in-here-are-some-of-the-new-rules/",
-          "published": "2026-12-12T22:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Bruce Bochy spent his formative years with the Padres. But he forged his path to the Hall of Fame after leaving San Diego",
-      "published": "2026-12-12T21:05:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Bruce Bochy spent his formative years with the Padres. But he forged his path to the Hall of Fame after leaving San Diego",
-          "link": "https://timesofsandiego.com/sports/2026/12/12/bruce-bochy-spent-his-formative-years-with-the-padres-but-he-forged-his-path-to-the-hall-of-fame-after-leaving-san-diego/",
-          "published": "2026-12-12T21:05:00+00:00"
-        }
-      ]
-    },
-    {
       "headline": "A Christmas Celebration at Lomaland: The Holiday Life of Point Loma’s Theosophical Community",
-      "published": "2026-12-12T20:14:34+02:00",
+      "published": "2026-12-12T18:14:34+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
           "title": "A Christmas Celebration at Lomaland: The Holiday Life of Point Loma’s Theosophical Community",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxofOe5UiilQvw6FR-a0AHP?utm_source=follow.it",
-          "published": "2026-12-12T20:14:34+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Grand jury indicts man behind ADU company in $17 million wire fraud scheme",
-      "published": "2026-12-12T20:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Grand jury indicts man behind ADU company in $17 million wire fraud scheme",
-          "link": "https://timesofsandiego.com/crime/2026/12/12/grand-jury-indicts-man-behind-adu-company-in-17-million-wire-fraud-scheme/",
-          "published": "2026-12-12T20:00:00+00:00"
+          "link": "https://obrag.org/2026/12/a-christmas-celebration-at-lomaland-the-holiday-life-of-point-lomas-theosophical-community/",
+          "published": "2026-12-12T18:14:34+00:00"
         }
       ]
     },
     {
       "headline": "Nicole Crosby’s Prepared Remarks at Her Swearing In as New Councilmember for District 2",
-      "published": "2026-12-12T19:49:14+02:00",
+      "published": "2026-12-12T17:49:14+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
           "title": "Nicole Crosby’s Prepared Remarks at Her Swearing In as New Councilmember for District 2",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDx9mR9TdGISws9fpvr5wnVO?utm_source=follow.it",
-          "published": "2026-12-12T19:49:14+02:00"
+          "link": "https://obrag.org/2026/12/nicole-crosbys-prepared-remarks-at-her-swearing-in-as-new-councilmember-for-district-2/",
+          "published": "2026-12-12T17:49:14+00:00"
         }
       ]
     },
     {
       "headline": "Is Point Loma Prepared for the Traffic Nightmare Coming Our Way With Midway Rising and NAVWAR?",
-      "published": "2026-12-12T18:58:14+02:00",
+      "published": "2026-12-12T16:58:14+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
           "title": "Is Point Loma Prepared for the Traffic Nightmare Coming Our Way With Midway Rising and NAVWAR?",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwBH5bPHN9_fo83ZgXm-4UF?utm_source=follow.it",
-          "published": "2026-12-12T18:58:14+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Active shooter-like drills, worried parents: ICE crackdown unnerves California early childhood providers",
-      "published": "2026-12-12T17:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Active shooter-like drills, worried parents: ICE crackdown unnerves California early childhood providers",
-          "link": "https://timesofsandiego.com/education/2026/12/12/active-shooter-like-drills-worried-parents-ice-crackdown-unnerves-california-early-childhood-providers/",
-          "published": "2026-12-12T17:00:00+00:00"
+          "link": "https://obrag.org/2026/12/is-point-loma-prepared-for-the-traffic-nightmare-coming-our-way-with-midway-rising-and-navwar/",
+          "published": "2026-12-12T16:58:14+00:00"
         }
       ]
     },
@@ -142,19 +272,6 @@
           "title": "A New City Council, Same Prez",
           "link": "https://voiceofsandiego.org/2026/12/12/a-new-city-council-same-prez/",
           "published": "2026-12-12T16:11:40+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Camp Elliott: The former Marine training ground that became Mission Trails",
-      "published": "2026-12-12T15:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Camp Elliott: The former Marine training ground that became Mission Trails",
-          "link": "https://timesofsandiego.com/history/2026/12/12/camp-elliott-the-former-marine-training-ground-that-became-mission-trails/",
-          "published": "2026-12-12T15:00:00+00:00"
         }
       ]
     },
@@ -198,19 +315,6 @@
       ]
     },
     {
-      "headline": "Tijuana River Valley clean-up projects receive majority of more than $45 million in state grants",
-      "published": "2026-12-12T00:38:12+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Tijuana River Valley clean-up projects receive majority of more than $45 million in state grants",
-          "link": "https://timesofsandiego.com/environment/2026/12/11/tijuana-river-valley-california-grants-million/",
-          "published": "2026-12-12T00:38:12+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Encinitas moves closer to citywide rail quiet zone",
       "published": "2026-12-12T00:24:11+00:00",
       "outlet_count": 1,
@@ -237,19 +341,6 @@
       ]
     },
     {
-      "headline": "SDPD boosts patrols around San Diego mosques after fatal Milwaukee shooting",
-      "published": "2026-12-11T23:19:16+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "SDPD boosts patrols around San Diego mosques after fatal Milwaukee shooting",
-          "link": "https://timesofsandiego.com/crime/2026/12/11/police-patrols-san-diego-mosques-milwaukee-shooting/",
-          "published": "2026-12-11T23:19:16+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Carlsbad Lethal Lancers win 14U Pop Warner national title",
       "published": "2026-12-11T23:16:03+00:00",
       "outlet_count": 1,
@@ -259,19 +350,6 @@
           "title": "Carlsbad Lethal Lancers win 14U Pop Warner national title",
           "link": "https://thecoastnews.com/carlsbad-lethal-lancers-win-14u-pop-warner-national-title/",
           "published": "2026-12-11T23:16:03+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "How to watch Sunday’s Geminid meteor shower at Anza-Borrego Desert State Park",
-      "published": "2026-12-11T21:20:28+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "How to watch Sunday’s Geminid meteor shower at Anza-Borrego Desert State Park",
-          "link": "https://timesofsandiego.com/things-to-do/2026/12/11/geminid-meteor-shower-stargaze-anza-borrego-desert-state-park/",
-          "published": "2026-12-11T21:20:28+00:00"
         }
       ]
     },
@@ -328,19 +406,6 @@
       ]
     },
     {
-      "headline": "Can San Diegans Count on New City Councilmembers and Future Mayor to Stand Up to Developers of Midway Rising?",
-      "published": "2026-12-11T20:01:01+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Can San Diegans Count on New City Councilmembers and Future Mayor to Stand Up to Developers of Midway Rising?",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwiBZI59-EPU7V-1WYAVZsL?utm_source=follow.it",
-          "published": "2026-12-11T20:01:01+02:00"
-        }
-      ]
-    },
-    {
       "headline": "Holiday Laptop Giveaway Helps Foster Youth Bridge Digital Divide",
       "published": "2026-12-11T19:53:57+00:00",
       "outlet_count": 1,
@@ -363,6 +428,19 @@
           "title": "Preliminary report details helicopter crash that killed Escondido pilot",
           "link": "https://thecoastnews.com/preliminary-report-details-helicopter-crash-that-killed-escondido-pilot/",
           "published": "2026-12-11T19:21:33+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Can San Diegans Count on New City Councilmembers and Future Mayor to Stand Up to Developers of Midway Rising?",
+      "published": "2026-12-11T18:01:01+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Can San Diegans Count on New City Councilmembers and Future Mayor to Stand Up to Developers of Midway Rising?",
+          "link": "https://obrag.org/2026/12/can-san-diegans-count-on-new-city-councilmembers-and-future-mayor-to-stand-up-to-developers-of-midway-rising/",
+          "published": "2026-12-11T18:01:01+00:00"
         }
       ]
     },
@@ -458,19 +536,6 @@
       ]
     },
     {
-      "headline": "Jen Campbell Says ‘Good-Bye’ to District 2",
-      "published": "2026-12-10T23:20:40+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Jen Campbell Says ‘Good-Bye’ to District 2",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxA4Pg--LGOxRp5-jD1IEj0?utm_source=follow.it",
-          "published": "2026-12-10T23:20:40+02:00"
-        }
-      ]
-    },
-    {
       "headline": "Fallbrook mobile home residents ask county to freeze space rents",
       "published": "2026-12-10T23:16:57+00:00",
       "outlet_count": 1,
@@ -497,6 +562,19 @@
       ]
     },
     {
+      "headline": "Jen Campbell Says ‘Good-Bye’ to District 2",
+      "published": "2026-12-10T21:20:40+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Jen Campbell Says ‘Good-Bye’ to District 2",
+          "link": "https://obrag.org/2026/12/jen-campbell-says-good-bye-to-district-2/",
+          "published": "2026-12-10T21:20:40+00:00"
+        }
+      ]
+    },
+    {
       "headline": "County Expands Support for CalFresh and Medi-Cal Work Requirements with Free Online Training Resource",
       "published": "2026-12-10T21:08:12+00:00",
       "outlet_count": 1,
@@ -519,45 +597,6 @@
           "title": "Library solar gets the green light, batteries not included",
           "link": "https://coronadotimes.com/news/2026/12/10/library-solar-gets-the-green-light-batteries-not-included/",
           "published": "2026-12-10T19:55:32+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Reader Rant: Good Ruling from Judge on PB Mega-Project Opens Need for Independent Investigation into Who in City Approved It Originally",
-      "published": "2026-12-10T19:53:25+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Reader Rant: Good Ruling from Judge on PB Mega-Project Opens Need for Independent Investigation into Who in City Approved It Originally",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwzTjTW8-FFAELe8vagjhpH?utm_source=follow.it",
-          "published": "2026-12-10T19:53:25+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "A Removal of a Name That’s About Welcoming Everyone",
-      "published": "2026-12-10T19:41:41+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "A Removal of a Name That’s About Welcoming Everyone",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDzk-EkVSFwDtEZWHIOukhKO?utm_source=follow.it",
-          "published": "2026-12-10T19:41:41+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "A Lone (and Too Late) ‘No’ Vote on Midway Rising",
-      "published": "2026-12-10T19:30:25+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "A Lone (and Too Late) ‘No’ Vote on Midway Rising",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxZNqfQ68WWW9EgazzIRWOq?utm_source=follow.it",
-          "published": "2026-12-10T19:30:25+02:00"
         }
       ]
     },
@@ -597,6 +636,45 @@
           "title": "Opinion: Keep the holiday cheer, skip the DUI",
           "link": "https://thecoastnews.com/opinion-keep-the-holiday-cheer-skip-the-dui/",
           "published": "2026-12-10T18:13:05+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Reader Rant: Good Ruling from Judge on PB Mega-Project Opens Need for Independent Investigation into Who in City Approved It Originally",
+      "published": "2026-12-10T17:53:25+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Reader Rant: Good Ruling from Judge on PB Mega-Project Opens Need for Independent Investigation into Who in City Approved It Originally",
+          "link": "https://obrag.org/2026/12/reader-rant-good-ruling-from-judge-on-pb-mega-project-opens-need-for-independent-investigation-into-who-in-city-approved-it-originally/",
+          "published": "2026-12-10T17:53:25+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "A Removal of a Name That’s About Welcoming Everyone",
+      "published": "2026-12-10T17:41:41+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "A Removal of a Name That’s About Welcoming Everyone",
+          "link": "https://obrag.org/2026/12/a-removal-of-a-name-thats-about-welcoming-everyone/",
+          "published": "2026-12-10T17:41:41+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "A Lone (and Too Late) ‘No’ Vote on Midway Rising",
+      "published": "2026-12-10T17:30:25+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "A Lone (and Too Late) ‘No’ Vote on Midway Rising",
+          "link": "https://obrag.org/2026/12/a-lone-and-too-late-no-vote-on-midway-rising/",
+          "published": "2026-12-10T17:30:25+00:00"
         }
       ]
     },
@@ -679,19 +757,6 @@
       ]
     },
     {
-      "headline": "Legal Notices, December 11, 2026",
-      "published": "2026-12-10T14:04:12+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Legal Notices, December 11, 2026",
-          "link": "https://thecoastnews.com/legal-notices-december-11-2026/",
-          "published": "2026-12-10T14:04:12+00:00"
-        }
-      ]
-    },
-    {
       "headline": "La Mesa’s New, Blue City Council",
       "published": "2026-12-10T10:15:00+00:00",
       "outlet_count": 1,
@@ -701,19 +766,6 @@
           "title": "La Mesa’s New, Blue City Council",
           "link": "https://voiceofsandiego.org/2026/12/10/la-mesas-new-blue-city-council/",
           "published": "2026-12-10T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Supervisors go on record opposing Powerlink project",
-      "published": "2026-12-10T07:55:53+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Supervisors go on record opposing Powerlink project",
-          "link": "https://thecoastnews.com/san-diego-county-supervisors-go-on-record-opposing-powerlink-project/",
-          "published": "2026-12-10T07:55:53+00:00"
         }
       ]
     },
@@ -729,70 +781,17 @@
           "published": "2026-12-10T01:37:53+00:00"
         }
       ]
-    },
-    {
-      "headline": "La Mesa’s New City Council Is the Bluest It’s Ever Been. What that Means for the City",
-      "published": "2026-12-10T01:06:08+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "La Mesa’s New City Council Is the Bluest It’s Ever Been. What that Means for the City",
-          "link": "https://voiceofsandiego.org/2026/12/09/la-mesas-new-city-council-is-the-bluest-its-ever-been-what-that-means-for-the-city/",
-          "published": "2026-12-10T01:06:08+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "New Opportunities for Wineries in the Unincorporated Area",
-      "published": "2026-12-10T00:23:01+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "New Opportunities for Wineries in the Unincorporated Area",
-          "link": "https://www.countynewscenter.com/new-opportunities-for-wineries-in-the-unincorporated-area/?utm_source=rss&utm_medium=rss&utm_campaign=new-opportunities-for-wineries-in-the-unincorporated-area",
-          "published": "2026-12-10T00:23:01+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "County Supervisors Advance New Vision for San Pasqual Academy",
-      "published": "2026-12-09T22:52:23+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "County Supervisors Advance New Vision for San Pasqual Academy",
-          "link": "https://www.countynewscenter.com/county-supervisors-advance-new-vision-for-san-pasqual-academy/?utm_source=rss&utm_medium=rss&utm_campaign=county-supervisors-advance-new-vision-for-san-pasqual-academy",
-          "published": "2026-12-09T22:52:23+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "El Niño Storm Prep in San Diego County",
-      "published": "2026-12-09T22:18:36+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "El Niño Storm Prep in San Diego County",
-          "link": "https://www.countynewscenter.com/el-nino-storm-prep-san-diego-county/?utm_source=rss&utm_medium=rss&utm_campaign=el-nino-storm-prep-san-diego-county",
-          "published": "2026-12-09T22:18:36+00:00"
-        }
-      ]
     }
   ],
   "debug": {
     "sources_configured": 23,
-    "sources_ok": 8,
+    "sources_ok": 9,
     "sources_failed": [
       "KPBS",
       "San Diego Union-Tribune",
       "San Diego Reader",
       "CalMatters (San Diego tag)",
       "Inside San Diego",
-      "Times-Advocate (Escondido)",
       "Imperial Beach News CA",
       "La Jolla Light",
       "Point Loma-OB Monthly",
