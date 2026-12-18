@@ -1,43 +1,407 @@
 {
-  "generated_at": "2026-12-17T18:50:28.690640+00:00",
+  "generated_at": "2026-12-18T18:39:33.337990+00:00",
   "story_count": 95,
   "stories": [
     {
-      "headline": "La temporada de gripe llegó antes a San Diego: cómo protegerse y evitar contagios",
-      "published": "2026-12-17T18:45:23+00:00",
+      "headline": "Beach and Bay Press: December 18, 2026",
+      "published": "2026-12-18T18:37:38+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "La temporada de gripe llegó antes a San Diego: cómo protegerse y evitar contagios",
-          "link": "https://timesofsandiego.com/espanol/2026/12/17/temporada-gripe-san-diego-prevenir-contagios/",
-          "published": "2026-12-17T18:45:23+00:00"
+          "title": "Beach and Bay Press: December 18, 2026",
+          "link": "https://timesofsandiego.com/print-editions/2026/12/18/beach-and-bay-press-december-18-2026/",
+          "published": "2026-12-18T18:37:38+00:00"
         }
       ]
     },
     {
-      "headline": "Distrito Escolar Unificado de San Diego enfrenta un déficit presupuestario millonario",
-      "published": "2026-12-17T18:27:51+00:00",
+      "headline": "Pacific Beach Town Council celebrates 75 years and raises funds for local schools",
+      "published": "2026-12-18T18:29:00+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "Distrito Escolar Unificado de San Diego enfrenta un déficit presupuestario millonario",
-          "link": "https://timesofsandiego.com/espanol/2026/12/17/distrito-escolar-san-diego-deficit-presupuestario-71-millones/",
-          "published": "2026-12-17T18:27:51+00:00"
+          "title": "Pacific Beach Town Council celebrates 75 years and raises funds for local schools",
+          "link": "https://timesofsandiego.com/community/2026/12/18/pacific-beach-town-council-celebrates-75-years-and-raises-funds-for-local-schools/",
+          "published": "2026-12-18T18:29:00+00:00"
         }
       ]
     },
     {
-      "headline": "A Styrofoam spill coated Windansea Beach. When no one answered their calls, neighbors cleaned it up.",
-      "published": "2026-12-17T18:00:00+00:00",
+      "headline": "Encinitas delays hearing on restaurant complex at Jack in the Box site",
+      "published": "2026-12-18T18:05:42+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Encinitas delays hearing on restaurant complex at Jack in the Box site",
+          "link": "https://thecoastnews.com/encinitas-delays-hearing-on-restaurant-complex-at-jack-in-the-box-site/",
+          "published": "2026-12-18T18:05:42+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Opinion: San Diego County is transforming from a conservative stronghold to a liberal ‘force field’",
+      "published": "2026-12-18T18:00:00+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "A Styrofoam spill coated Windansea Beach. When no one answered their calls, neighbors cleaned it up.",
-          "link": "https://timesofsandiego.com/life/2026/12/17/styrofoam-spill-windansea-neighbors-diy-clean-up/",
-          "published": "2026-12-17T18:00:00+00:00"
+          "title": "Opinion: San Diego County is transforming from a conservative stronghold to a liberal ‘force field’",
+          "link": "https://timesofsandiego.com/opinion/2026/12/18/san-diego-county-transforming-conservative-stronghold/",
+          "published": "2026-12-18T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Nearly 100 cited during Escondido traffic crackdown",
+      "published": "2026-12-18T16:29:43+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Nearly 100 cited during Escondido traffic crackdown",
+          "link": "https://thecoastnews.com/nearly-100-cited-during-escondido-traffic-crackdown/",
+          "published": "2026-12-18T16:29:43+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Carlsbad educator is among California’s tops, will compete for national Teacher of the Year award",
+      "published": "2026-12-18T16:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Carlsbad educator is among California’s tops, will compete for national Teacher of the Year award",
+          "link": "https://timesofsandiego.com/education/2026/12/18/teacher-of-the-year-carlsbad/",
+          "published": "2026-12-18T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "La Jolla cheerleaders win second consecutive CIF championship",
+      "published": "2026-12-18T15:45:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "La Jolla cheerleaders win second consecutive CIF championship",
+          "link": "https://timesofsandiego.com/sports/2026/12/18/la-jolla-cheerleaders-win-second-consecutive-cif-championship/",
+          "published": "2026-12-18T15:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Local Lawmakers Take Aim at Data Centers",
+      "published": "2026-12-18T10:15:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "Local Lawmakers Take Aim at Data Centers",
+          "link": "https://voiceofsandiego.org/2026/12/18/local-lawmakers-take-aim-at-data-centers/",
+          "published": "2026-12-18T10:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Encinitas prepara ayuda para familias inmigrantes y busca respuestas de ICE por las detenciones",
+      "published": "2026-12-18T03:56:19+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Encinitas prepara ayuda para familias inmigrantes y busca respuestas de ICE por las detenciones",
+          "link": "https://timesofsandiego.com/espanol/2026/12/17/encinitas-ayuda-familias-inmigrantes-ice/",
+          "published": "2026-12-18T03:56:19+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Viva El Vez! Chula Vista native Robert Lopez set for ‘final closing chapters’ of his Mexican Elvis persona",
+      "published": "2026-12-18T01:35:12+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Viva El Vez! Chula Vista native Robert Lopez set for ‘final closing chapters’ of his Mexican Elvis persona",
+          "link": "https://timesofsandiego.com/arts/2026/12/17/el-vez-robert-lopez-end-mexican-elvis-persona/",
+          "published": "2026-12-18T01:35:12+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Imperial Beach Swearing-In, a Beacon of South County Civility",
+      "published": "2026-12-18T01:30:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "Imperial Beach Swearing-In, a Beacon of South County Civility",
+          "link": "https://voiceofsandiego.org/2026/12/17/imperial-beach-swearing-in-a-beacon-of-south-county-civility/",
+          "published": "2026-12-18T01:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Come Out to Pac Shore’s Holiday and 85th Anniversary Party — Saturday, Dec. 19th",
+      "published": "2026-12-18T01:28:46+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Come Out to Pac Shore’s Holiday and 85th Anniversary Party — Saturday, Dec. 19th",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDzX1Xalo0VgArH4-UCXN6xL?utm_source=follow.it",
+          "published": "2026-12-18T01:28:46+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Interim city manager in place for Oceanside",
+      "published": "2026-12-18T01:17:21+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Interim city manager in place for Oceanside",
+          "link": "https://www.northcoastcurrent.com/oceanside-news/2026/12/interim-city-manager-in-place-for-oceanside/",
+          "published": "2026-12-18T01:17:21+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Opinion: An OB interfaith service answers the question about who gets a seat at the holiday table",
+      "published": "2026-12-18T00:55:57+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Opinion: An OB interfaith service answers the question about who gets a seat at the holiday table",
+          "link": "https://timesofsandiego.com/opinion/2026/12/17/ocean-beach-interfaith-service-seat-holiday-table-all/",
+          "published": "2026-12-18T00:55:57+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Newsom calls on Supreme Court to add justices to break death sentence stalemate",
+      "published": "2026-12-18T00:23:49+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Newsom calls on Supreme Court to add justices to break death sentence stalemate",
+          "link": "https://timesofsandiego.com/politics/2026/12/17/newsom-supreme-court-justices-death-sentence-stalemate/",
+          "published": "2026-12-18T00:23:49+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego police shoot, kill suspect in fatal stabbing at downtown senior home",
+      "published": "2026-12-17T23:55:39+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego police shoot, kill suspect in fatal stabbing at downtown senior home",
+          "link": "https://timesofsandiego.com/crime/2026/12/17/san-diego-police-shoot-suspect-fatal-stabbing-senior-home/",
+          "published": "2026-12-17T23:55:39+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Trails, stairs remain closed to Beacon’s and Grandview",
+      "published": "2026-12-17T23:44:34+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Trails, stairs remain closed to Beacon’s and Grandview",
+          "link": "https://www.northcoastcurrent.com/encinitas-news/2026/12/trails-stairs-remain-closed-to-beacons-and-grandview/",
+          "published": "2026-12-17T23:44:34+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Carlsbad extends deadline for feedback on Barrio traffic circle artwork",
+      "published": "2026-12-17T23:43:47+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Carlsbad extends deadline for feedback on Barrio traffic circle artwork",
+          "link": "https://thecoastnews.com/carlsbad-extends-deadline-for-feedback-on-barrio-traffic-circle-artwork/",
+          "published": "2026-12-17T23:43:47+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Carlsbad police to hold DUI checkpoint Dec. 18",
+      "published": "2026-12-17T23:21:11+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Carlsbad police to hold DUI checkpoint Dec. 18",
+          "link": "https://thecoastnews.com/carlsbad-police-to-hold-dui-checkpoint-dec-18/",
+          "published": "2026-12-17T23:21:11+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Man sentenced to over 19 years in fatal San Marcos hit-and-run",
+      "published": "2026-12-17T23:09:28+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Man sentenced to over 19 years in fatal San Marcos hit-and-run",
+          "link": "https://thecoastnews.com/man-sentenced-to-over-19-years-in-fatal-san-marcos-hit-and-run/",
+          "published": "2026-12-17T23:09:28+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego County home sales drop by double digits as state hits 2020 low",
+      "published": "2026-12-17T21:46:54+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "San Diego County home sales drop by double digits as state hits 2020 low",
+          "link": "https://thecoastnews.com/san-diego-county-home-sales-drop-by-double-digits-as-state-hits-2020-low/",
+          "published": "2026-12-17T21:46:54+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Camp Elliott: The former Marine training ground that became Mission Trails Park",
+      "published": "2026-12-17T21:32:43+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Camp Elliott: The former Marine training ground that became Mission Trails Park",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDz2TXzBsI_KBVHj-pCc6okS?utm_source=follow.it",
+          "published": "2026-12-17T21:32:43+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego County Probation Receives $490,000 Grant to Reduce Repeat DUI Offenses",
+      "published": "2026-12-17T21:21:58+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "San Diego County Probation Receives $490,000 Grant to Reduce Repeat DUI Offenses",
+          "link": "https://www.countynewscenter.com/san-diego-county-probation-receives-490000-grant-to-reduce-repeat-dui-offenses/?utm_source=rss&utm_medium=rss&utm_campaign=san-diego-county-probation-receives-490000-grant-to-reduce-repeat-dui-offenses",
+          "published": "2026-12-17T21:21:58+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Rolf leads new-look Lancers in Open Division title pursuit",
+      "published": "2026-12-17T21:16:56+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Rolf leads new-look Lancers in Open Division title pursuit",
+          "link": "https://thecoastnews.com/rolf-leads-new-look-lancers-in-open-division-title-pursuit/",
+          "published": "2026-12-17T21:16:56+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "La Costa Canyon’s Brady Berlucchi reaches 1,000 career points",
+      "published": "2026-12-17T20:54:19+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "La Costa Canyon’s Brady Berlucchi reaches 1,000 career points",
+          "link": "https://thecoastnews.com/la-costa-canyons-brady-berlucchi-reaches-1000-career-points/",
+          "published": "2026-12-17T20:54:19+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Reader Rant by Outraged PB Citizen: ‘Who Is Paying the Real Price of the Cost of Parking?’",
+      "published": "2026-12-17T20:07:21+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Reader Rant by Outraged PB Citizen: ‘Who Is Paying the Real Price of the Cost of Parking?’",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxfCFGOz68Jx1SxOVOHqeGI?utm_source=follow.it",
+          "published": "2026-12-17T20:07:21+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Kelly Purvis and Rebecca King sworn in to Coronado City Council",
+      "published": "2026-12-17T20:03:58+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Coronado Times",
+          "title": "Kelly Purvis and Rebecca King sworn in to Coronado City Council",
+          "link": "https://coronadotimes.com/news/2026/12/17/kelly-purvis-and-rebecca-king-sworn-in-to-coronado-city-council/",
+          "published": "2026-12-17T20:03:58+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Carrie Downey casts her last vote, and a big shadow",
+      "published": "2026-12-17T19:57:48+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Coronado Times",
+          "title": "Carrie Downey casts her last vote, and a big shadow",
+          "link": "https://coronadotimes.com/news/2026/12/17/carrie-downey-casts-her-last-vote-and-a-big-shadow/",
+          "published": "2026-12-17T19:57:48+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Coronado FC Boys U12 go unbeaten to win SoCal League title",
+      "published": "2026-12-17T19:48:54+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Coronado Times",
+          "title": "Coronado FC Boys U12 go unbeaten to win SoCal League title",
+          "link": "https://coronadotimes.com/news/2026/12/17/coronado-fc-boys-u12-go-unbeaten-to-win-socal-league-title/",
+          "published": "2026-12-17T19:48:54+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego Leaders Still Don’t Get Our Affordable Housing Crisis. Here Are Actions They Could Take.",
+      "published": "2026-12-17T19:43:57+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "San Diego Leaders Still Don’t Get Our Affordable Housing Crisis. Here Are Actions They Could Take.",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyXg6ATwZCbkPLr4n4uf8L2?utm_source=follow.it",
+          "published": "2026-12-17T19:43:57+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Border sewage plant gets $325 million in federal funding",
+      "published": "2026-12-17T19:04:39+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Coronado Times",
+          "title": "Border sewage plant gets $325 million in federal funding",
+          "link": "https://coronadotimes.com/news/2026/12/17/border-sewage-plant-gets-325-million-in-federal-funding/",
+          "published": "2026-12-17T19:04:39+00:00"
         }
       ]
     },
@@ -237,19 +601,6 @@
       ]
     },
     {
-      "headline": "The flu arrived early in San Diego County. Here’s what you can do to prevent the spread",
-      "published": "2026-12-17T16:47:55+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "The flu arrived early in San Diego County. Here’s what you can do to prevent the spread",
-          "link": "https://timesofsandiego.com/health/2026/12/17/flu-season-arrives-early-san-diego-county/",
-          "published": "2026-12-17T16:47:55+00:00"
-        }
-      ]
-    },
-    {
       "headline": "From roaming the streets to a warm, cozy bed: Rocco finds his furever home",
       "published": "2026-12-17T16:00:51+00:00",
       "outlet_count": 1,
@@ -328,32 +679,6 @@
       ]
     },
     {
-      "headline": "Live Nation obtains permit for downtown San Diego venue",
-      "published": "2026-12-17T01:56:15+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Live Nation obtains permit for downtown San Diego venue",
-          "link": "https://timesofsandiego.com/community/2026/12/16/live-nation-gets-permit-for-san-diego-venue/",
-          "published": "2026-12-17T01:56:15+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego Unified faces massive budget deficit",
-      "published": "2026-12-17T01:41:39+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "San Diego Unified faces massive budget deficit",
-          "link": "https://timesofsandiego.com/education/2026/12/16/san-diego-unified-budget-deficit/",
-          "published": "2026-12-17T01:41:39+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Inside a Construction Workers Union’s Increased Political Power Play",
       "published": "2026-12-17T01:30:00+00:00",
       "outlet_count": 1,
@@ -389,19 +714,6 @@
           "title": "Local family rallies to help longtime Encinitas florist relocate",
           "link": "https://thecoastnews.com/community-rallies-to-help-longtime-encinitas-florist-relocate/",
           "published": "2026-12-17T00:20:04+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Interpol brings sonic punch to SOMA, but North Park’s Wild Wild Wets leaves impression in raw opening set",
-      "published": "2026-12-16T23:50:15+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Interpol brings sonic punch to SOMA, but North Park’s Wild Wild Wets leaves impression in raw opening set",
-          "link": "https://timesofsandiego.com/arts/2026/12/16/interpol-soma-north-park-wild-wild-wets/",
-          "published": "2026-12-16T23:50:15+00:00"
         }
       ]
     },
@@ -445,19 +757,6 @@
       ]
     },
     {
-      "headline": "Programan para el 30 de marzo las elecciones especiales para el puesto de Marni von Wilpert en el Concejo de San Diego",
-      "published": "2026-12-16T22:24:42+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Programan para el 30 de marzo las elecciones especiales para el puesto de Marni von Wilpert en el Concejo de San Diego",
-          "link": "https://timesofsandiego.com/espanol/2026/12/16/eleccion-especial-concejo-san-diego-von-wilpert/",
-          "published": "2026-12-16T22:24:42+00:00"
-        }
-      ]
-    },
-    {
       "headline": "How Will Barnes’ New Title of National Pickleball Center Affect San Diego Eying its Overflow Parking Lot for Affordable Housing?",
       "published": "2026-12-16T22:19:43+02:00",
       "outlet_count": 1,
@@ -471,19 +770,6 @@
       ]
     },
     {
-      "headline": "Seaport San Diego regresa con una propuesta más modesta. Así ha cambiado el proyecto de remodelación en una década",
-      "published": "2026-12-16T22:16:16+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Seaport San Diego regresa con una propuesta más modesta. Así ha cambiado el proyecto de remodelación en una década",
-          "link": "https://timesofsandiego.com/espanol/2026/12/16/seaport-san-diego-nueva-propuesta/",
-          "published": "2026-12-16T22:16:16+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Barnes Tennis Center in Ocean Beach Picked as Official Pickleball National Center",
       "published": "2026-12-16T21:34:38+02:00",
       "outlet_count": 1,
@@ -493,292 +779,6 @@
           "title": "Barnes Tennis Center in Ocean Beach Picked as Official Pickleball National Center",
           "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDzd87enQUXCPVykU-QRFq_o?utm_source=follow.it",
           "published": "2026-12-16T21:34:38+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Discount Hobby Warehouse brings fun to life in San Marcos",
-      "published": "2026-12-16T21:14:40+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Discount Hobby Warehouse brings fun to life in San Marcos",
-          "link": "https://thecoastnews.com/discount-hobby-warehouse-brings-fun-to-life-in-san-marcos/",
-          "published": "2026-12-16T21:14:40+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Reward offered in search for Prius driver in hit-and-run death of Kenneth Chau",
-      "published": "2026-12-16T21:10:33+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Reward offered in search for Prius driver in hit-and-run death of Kenneth Chau",
-          "link": "https://timesofsandiego.com/crime/2026/12/16/san-diego-police-prius-hit-run-death-kenneth-chau/",
-          "published": "2026-12-16T21:10:33+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Give joy, opportunity and independence this holiday season",
-      "published": "2026-12-16T21:04:38+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Give joy, opportunity and independence this holiday season",
-          "link": "https://thecoastnews.com/give-joy-opportunity-and-independence-this-holiday-season/",
-          "published": "2026-12-16T21:04:38+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego County crop value dips 1% amid rising costs, tariffs",
-      "published": "2026-12-16T21:03:59+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "San Diego County crop value dips 1% amid rising costs, tariffs",
-          "link": "https://thecoastnews.com/san-diego-county-crop-value-dips-1-amid-rising-costs-tariffs/",
-          "published": "2026-12-16T21:03:59+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Best in Class opens enrollment in Rancho Santa Fe",
-      "published": "2026-12-16T20:57:39+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Best in Class opens enrollment in Rancho Santa Fe",
-          "link": "https://thecoastnews.com/best-in-class-opens-enrollment-in-rancho-santa-fe/",
-          "published": "2026-12-16T20:57:39+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Raise a puppy, change a life: Canine Companions seeks volunteers in North County",
-      "published": "2026-12-16T20:52:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Raise a puppy, change a life: Canine Companions seeks volunteers in North County",
-          "link": "https://thecoastnews.com/raise-a-puppy-change-a-life-canine-companions-seeks-volunteers-in-north-county/",
-          "published": "2026-12-16T20:52:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Family of Olivia Quinn, fatally shot by off-duty CBP officer in San Francisco, calls for his arrest after viewing her dashcam footage",
-      "published": "2026-12-16T20:41:27+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Family of Olivia Quinn, fatally shot by off-duty CBP officer in San Francisco, calls for his arrest after viewing her dashcam footage",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDw830DUi1xMKiiBJ-uV0kw1?utm_source=follow.it",
-          "published": "2026-12-16T20:41:27+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "North County’s next generation needs everyday heroes",
-      "published": "2026-12-16T20:30:02+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "North County’s next generation needs everyday heroes",
-          "link": "https://thecoastnews.com/north-countys-next-generation-needs-everyday-heroes/",
-          "published": "2026-12-16T20:30:02+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Cartoon: Scott Chambers",
-      "published": "2026-12-16T20:28:13+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Cartoon: Scott Chambers",
-          "link": "https://thecoastnews.com/cartoon-scott-chambers-341/",
-          "published": "2026-12-16T20:28:13+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Border Patrol Agent Charged with Murder of Alex Pretti in Minneapolis",
-      "published": "2026-12-16T20:19:34+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Border Patrol Agent Charged with Murder of Alex Pretti in Minneapolis",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwRklSjxXh7YUi83i92uZvE?utm_source=follow.it",
-          "published": "2026-12-16T20:19:34+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Holiday Safety Outreach Brings Crime Prevention Resources to Lakeside Businesses",
-      "published": "2026-12-16T19:03:38+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "Holiday Safety Outreach Brings Crime Prevention Resources to Lakeside Businesses",
-          "link": "https://www.countynewscenter.com/holiday-safety-outreach-brings-crime-prevention-resources-to-lakeside-businesses/?utm_source=rss&utm_medium=rss&utm_campaign=holiday-safety-outreach-brings-crime-prevention-resources-to-lakeside-businesses",
-          "published": "2026-12-16T19:03:38+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Vista Unified plans next steps for Measure N funds",
-      "published": "2026-12-16T18:38:52+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Vista Unified plans next steps for Measure N funds",
-          "link": "https://thecoastnews.com/vista-unified-plans-next-steps-for-measure-n-funds/",
-          "published": "2026-12-16T18:38:52+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "2025 Crop Report Values San Diego County Agriculture at $1.66 Billion",
-      "published": "2026-12-16T16:50:11+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "2025 Crop Report Values San Diego County Agriculture at $1.66 Billion",
-          "link": "https://www.countynewscenter.com/2025-crop-report-values-san-diego-county-agriculture-at-1-66-billion/?utm_source=rss&utm_medium=rss&utm_campaign=2025-crop-report-values-san-diego-county-agriculture-at-1-66-billion",
-          "published": "2026-12-16T16:50:11+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Beware of Storm-related Contractor Scams",
-      "published": "2026-12-16T15:56:32+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "Beware of Storm-related Contractor Scams",
-          "link": "https://www.countynewscenter.com/beware-of-storm-related-contractor-scams/?utm_source=rss&utm_medium=rss&utm_campaign=beware-of-storm-related-contractor-scams",
-          "published": "2026-12-16T15:56:32+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "The Promise of Fixing the TJ River Sewage Crisis",
-      "published": "2026-12-16T10:15:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "The Promise of Fixing the TJ River Sewage Crisis",
-          "link": "https://voiceofsandiego.org/2026/12/16/the-promise-of-fixing-the-tj-river-sewage-crisis/",
-          "published": "2026-12-16T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Supervisor’s TJ River Plan Would Clean River, Double County’s Debt",
-      "published": "2026-12-16T10:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Supervisor’s TJ River Plan Would Clean River, Double County’s Debt",
-          "link": "https://voiceofsandiego.org/2026/12/16/supervisors-tj-river-plan-would-clean-river-double-countys-debt/",
-          "published": "2026-12-16T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "County of San Diego Awarded $250,000 Grant for Child Safety Seat Education Program",
-      "published": "2026-12-16T02:22:37+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "County of San Diego Awarded $250,000 Grant for Child Safety Seat Education Program",
-          "link": "https://www.countynewscenter.com/county-of-san-diego-awarded-250000-grant-for-child-safety-seat-education-program/?utm_source=rss&utm_medium=rss&utm_campaign=county-of-san-diego-awarded-250000-grant-for-child-safety-seat-education-program",
-          "published": "2026-12-16T02:22:37+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego mayor pays visit to Torrey Hills third-graders",
-      "published": "2026-12-16T00:33:25+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "North Coast Current",
-          "title": "San Diego mayor pays visit to Torrey Hills third-graders",
-          "link": "https://www.northcoastcurrent.com/campus/2026/12/san-diego-mayor-pays-visit-to-torrey-hills-third-graders/",
-          "published": "2026-12-16T00:33:25+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Grauer School students deliver harvest to Encinitas food banks",
-      "published": "2026-12-16T00:32:39+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "North Coast Current",
-          "title": "Grauer School students deliver harvest to Encinitas food banks",
-          "link": "https://www.northcoastcurrent.com/campus/2026/12/grauer-school-students-deliver-harvest-to-encinitas-food-banks/",
-          "published": "2026-12-16T00:32:39+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "County Celebrates Grand Opening of New Santee Animal Shelter",
-      "published": "2026-12-16T00:27:44+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "County Celebrates Grand Opening of New Santee Animal Shelter",
-          "link": "https://www.countynewscenter.com/county-celebrates-grand-opening-of-new-santee-animal-shelter/?utm_source=rss&utm_medium=rss&utm_campaign=county-celebrates-grand-opening-of-new-santee-animal-shelter",
-          "published": "2026-12-16T00:27:44+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego County EMS Corps Graduates Advance to Fire Service Careers",
-      "published": "2026-12-16T00:09:06+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "San Diego County EMS Corps Graduates Advance to Fire Service Careers",
-          "link": "https://www.countynewscenter.com/san-diego-county-ems-corps-graduates-advance-to-fire-service-careers/?utm_source=rss&utm_medium=rss&utm_campaign=san-diego-county-ems-corps-graduates-advance-to-fire-service-careers",
-          "published": "2026-12-16T00:09:06+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego airport expects 1.5M holiday travelers, Carlsbad traffic surges",
-      "published": "2026-12-16T00:02:31+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "San Diego airport expects 1.5M holiday travelers, Carlsbad traffic surges",
-          "link": "https://thecoastnews.com/san-diego-airport-expects-1-5m-holiday-travelers-carlsbad-traffic-surges/",
-          "published": "2026-12-16T00:02:31+00:00"
         }
       ]
     }
