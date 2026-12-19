@@ -1,7 +1,267 @@
 {
-  "generated_at": "2026-12-18T18:39:33.337990+00:00",
-  "story_count": 95,
+  "generated_at": "2026-12-19T18:07:32.499478+00:00",
+  "story_count": 85,
   "stories": [
+    {
+      "headline": "UCSD committee’s report spurs concern over ‘steep decline’ in students’ math readiness",
+      "published": "2026-12-19T17:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "UCSD committee’s report spurs concern over ‘steep decline’ in students’ math readiness",
+          "link": "https://timesofsandiego.com/education/2026/12/19/ucsd-committees-report-spurs-concern-over-steep-decline-in-students-math-readiness/",
+          "published": "2026-12-19T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "What did Christmas cost in 1926? A quick look at holiday shopping in San Diego",
+      "published": "2026-12-19T15:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "What did Christmas cost in 1926? A quick look at holiday shopping in San Diego",
+          "link": "https://timesofsandiego.com/history/2026/12/19/what-did-christmas-cost-in-1926-a-quick-look-at-holiday-shopping-in-san-diego/",
+          "published": "2026-12-19T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "GoFundMe ranks Encinitas 24th in nation for generosity",
+      "published": "2026-12-19T01:26:17+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "GoFundMe ranks Encinitas 24th in nation for generosity",
+          "link": "https://www.northcoastcurrent.com/in-the-spirit/2026/12/gofundme-ranks-encinitas-24th-in-nation-for-generosity/",
+          "published": "2026-12-19T01:26:17+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Encinitas grants historic status to city founder Bob Bonde’s home",
+      "published": "2026-12-18T23:58:13+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Encinitas grants historic status to city founder Bob Bonde’s home",
+          "link": "https://thecoastnews.com/encinitas-grants-historic-status-to-city-founders-home/",
+          "published": "2026-12-18T23:58:13+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Encinitas advances plans for community memorial program",
+      "published": "2026-12-18T23:47:58+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Encinitas advances plans for community memorial program",
+          "link": "https://thecoastnews.com/encinitas-advances-plans-for-community-memorial-program/",
+          "published": "2026-12-18T23:47:58+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Escondido’s new council likely to end ICE contract at special meeting",
+      "published": "2026-12-18T23:29:47+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times-Advocate (Escondido)",
+          "title": "Escondido’s new council likely to end ICE contract at special meeting",
+          "link": "https://www.times-advocate.com/articles/escondidos-new-council-likely-to-end-ice-contract-at-special-meeting/",
+          "published": "2026-12-18T23:29:47+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Del Mar salon founder takes a personal approach to beauty, wellness",
+      "published": "2026-12-18T23:29:14+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Del Mar salon founder takes a personal approach to beauty, wellness",
+          "link": "https://thecoastnews.com/del-mar-salon-founder-takes-a-personal-approach-to-beauty-wellness/",
+          "published": "2026-12-18T23:29:14+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Encinitas council takes on recent ICE enforcement, relief for immigrant families",
+      "published": "2026-12-18T23:22:29+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Encinitas council takes on recent ICE enforcement, relief for immigrant families",
+          "link": "https://timesofsandiego.com/immigration/2026/12/18/encinitas-immigrant-support-ice-enforcement/",
+          "published": "2026-12-18T23:22:29+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Seven cited for unlicensed driving during Vista DUI checkpoint",
+      "published": "2026-12-18T22:53:38+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Seven cited for unlicensed driving during Vista DUI checkpoint",
+          "link": "https://thecoastnews.com/seven-cited-for-unlicensed-driving-during-vista-dui-checkpoint/",
+          "published": "2026-12-18T22:53:38+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Local Court Overturns How Far San Diego Allows High Density Projects to Be Built from Transit",
+      "published": "2026-12-18T21:36:06+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Local Court Overturns How Far San Diego Allows High Density Projects to Be Built from Transit",
+          "link": "https://obrag.org/2026/12/local-court-overturns-how-far-san-diego-allows-high-density-projects-to-be-built-from-transit/",
+          "published": "2026-12-18T21:36:06+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Opinion: Tribal warfare in Encinitas",
+      "published": "2026-12-18T21:32:01+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Opinion: Tribal warfare in Encinitas",
+          "link": "https://thecoastnews.com/opinion-tribal-warfare-in-encinitas/",
+          "published": "2026-12-18T21:32:01+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "With surf up and tides high, forecasters warn of possible holiday coastal flooding",
+      "published": "2026-12-18T21:06:21+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "With surf up and tides high, forecasters warn of possible holiday coastal flooding",
+          "link": "https://timesofsandiego.com/weather/2026/12/18/san-diego-surf-tides-forecast-coastal-flooding-holiday/",
+          "published": "2026-12-18T21:06:21+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Meet California’s Top Schools Chief",
+      "published": "2026-12-18T20:42:50+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "Meet California’s Top Schools Chief",
+          "link": "https://voiceofsandiego.org/2026/12/18/meet-californias-top-schools-chief/",
+          "published": "2026-12-18T20:42:50+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "VOSD Podcast: The Art of Political Umbrage",
+      "published": "2026-12-18T20:24:23+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "VOSD Podcast: The Art of Political Umbrage",
+          "link": "https://voiceofsandiego.org/2026/12/18/vosd-podcast-the-art-of-political-umbrage/",
+          "published": "2026-12-18T20:24:23+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "La Mesa Courier: December 18, 2026",
+      "published": "2026-12-18T20:14:03+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "La Mesa Courier: December 18, 2026",
+          "link": "https://timesofsandiego.com/print-editions/2026/12/18/la-mesa-courier-december-18-2026/",
+          "published": "2026-12-18T20:14:03+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Carlsbad planners greenlight 330 condos along El Camino Real",
+      "published": "2026-12-18T19:56:11+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Carlsbad planners greenlight 330 condos along El Camino Real",
+          "link": "https://thecoastnews.com/carlsbad-planners-greenlight-330-condos-along-el-camino-real/",
+          "published": "2026-12-18T19:56:11+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Should California lower the legal blood alcohol limit to .05%? A lawmaker is making the case",
+      "published": "2026-12-18T19:52:03+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Should California lower the legal blood alcohol limit to .05%? A lawmaker is making the case",
+          "link": "https://timesofsandiego.com/crime/2026/12/18/california-lower-legal-limit-dui/",
+          "published": "2026-12-18T19:52:03+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "La Jolla Village News: December 18, 2026",
+      "published": "2026-12-18T19:24:55+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "La Jolla Village News: December 18, 2026",
+          "link": "https://timesofsandiego.com/print-editions/2026/12/18/la-jolla-village-news-december-18-2026/",
+          "published": "2026-12-18T19:24:55+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Marcos author’s journey spans 100 books and counting",
+      "published": "2026-12-18T19:07:46+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "San Marcos author’s journey spans 100 books and counting",
+          "link": "https://thecoastnews.com/san-marcos-authors-journey-spans-100-books-and-counting/",
+          "published": "2026-12-18T19:07:46+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "When Ocean Beach Got Its Own Firehouse",
+      "published": "2026-12-18T18:45:57+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "When Ocean Beach Got Its Own Firehouse",
+          "link": "https://obrag.org/2026/12/when-ocean-beach-got-its-own-firehouse/",
+          "published": "2026-12-18T18:45:57+00:00"
+        }
+      ]
+    },
     {
       "headline": "Beach and Bay Press: December 18, 2026",
       "published": "2026-12-18T18:37:38+00:00",
@@ -42,6 +302,19 @@
       ]
     },
     {
+      "headline": "Golden Hill Celebrates Solstice with Canyon ‘River of Light’",
+      "published": "2026-12-18T18:00:36+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Golden Hill Celebrates Solstice with Canyon ‘River of Light’",
+          "link": "https://obrag.org/2026/12/golden-hill-celebrates-solstice-with-canyon-river-of-light/",
+          "published": "2026-12-18T18:00:36+00:00"
+        }
+      ]
+    },
+    {
       "headline": "Opinion: San Diego County is transforming from a conservative stronghold to a liberal ‘force field’",
       "published": "2026-12-18T18:00:00+00:00",
       "outlet_count": 1,
@@ -51,6 +324,19 @@
           "title": "Opinion: San Diego County is transforming from a conservative stronghold to a liberal ‘force field’",
           "link": "https://timesofsandiego.com/opinion/2026/12/18/san-diego-county-transforming-conservative-stronghold/",
           "published": "2026-12-18T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "A Styrofoam spill coated Windansea Beach. When no one answered their calls, neighbors cleaned it up.",
+      "published": "2026-12-18T17:56:13+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "A Styrofoam spill coated Windansea Beach. When no one answered their calls, neighbors cleaned it up.",
+          "link": "https://obrag.org/2026/12/a-styrofoam-spill-coated-windansea-beach-when-no-one-answered-their-calls-neighbors-cleaned-it-up/",
+          "published": "2026-12-18T17:56:13+00:00"
         }
       ]
     },
@@ -68,28 +354,15 @@
       ]
     },
     {
-      "headline": "Carlsbad educator is among California’s tops, will compete for national Teacher of the Year award",
-      "published": "2026-12-18T16:00:00+00:00",
+      "headline": "He tended their gardens for years. After an ICE arrest, they are fighting for his freedom",
+      "published": "2026-12-18T16:11:23+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "Times of San Diego",
-          "title": "Carlsbad educator is among California’s tops, will compete for national Teacher of the Year award",
-          "link": "https://timesofsandiego.com/education/2026/12/18/teacher-of-the-year-carlsbad/",
-          "published": "2026-12-18T16:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "La Jolla cheerleaders win second consecutive CIF championship",
-      "published": "2026-12-18T15:45:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "La Jolla cheerleaders win second consecutive CIF championship",
-          "link": "https://timesofsandiego.com/sports/2026/12/18/la-jolla-cheerleaders-win-second-consecutive-cif-championship/",
-          "published": "2026-12-18T15:45:00+00:00"
+          "source": "OB Rag",
+          "title": "He tended their gardens for years. After an ICE arrest, they are fighting for his freedom",
+          "link": "https://obrag.org/2026/12/he-tended-their-gardens-for-years-after-an-ice-arrest-they-are-fighting-for-his-freedom/",
+          "published": "2026-12-18T16:11:23+00:00"
         }
       ]
     },
@@ -107,32 +380,6 @@
       ]
     },
     {
-      "headline": "Encinitas prepara ayuda para familias inmigrantes y busca respuestas de ICE por las detenciones",
-      "published": "2026-12-18T03:56:19+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Encinitas prepara ayuda para familias inmigrantes y busca respuestas de ICE por las detenciones",
-          "link": "https://timesofsandiego.com/espanol/2026/12/17/encinitas-ayuda-familias-inmigrantes-ice/",
-          "published": "2026-12-18T03:56:19+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Viva El Vez! Chula Vista native Robert Lopez set for ‘final closing chapters’ of his Mexican Elvis persona",
-      "published": "2026-12-18T01:35:12+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Viva El Vez! Chula Vista native Robert Lopez set for ‘final closing chapters’ of his Mexican Elvis persona",
-          "link": "https://timesofsandiego.com/arts/2026/12/17/el-vez-robert-lopez-end-mexican-elvis-persona/",
-          "published": "2026-12-18T01:35:12+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Imperial Beach Swearing-In, a Beacon of South County Civility",
       "published": "2026-12-18T01:30:00+00:00",
       "outlet_count": 1,
@@ -146,19 +393,6 @@
       ]
     },
     {
-      "headline": "Come Out to Pac Shore’s Holiday and 85th Anniversary Party — Saturday, Dec. 19th",
-      "published": "2026-12-18T01:28:46+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Come Out to Pac Shore’s Holiday and 85th Anniversary Party — Saturday, Dec. 19th",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDzX1Xalo0VgArH4-UCXN6xL?utm_source=follow.it",
-          "published": "2026-12-18T01:28:46+02:00"
-        }
-      ]
-    },
-    {
       "headline": "Interim city manager in place for Oceanside",
       "published": "2026-12-18T01:17:21+00:00",
       "outlet_count": 1,
@@ -168,45 +402,6 @@
           "title": "Interim city manager in place for Oceanside",
           "link": "https://www.northcoastcurrent.com/oceanside-news/2026/12/interim-city-manager-in-place-for-oceanside/",
           "published": "2026-12-18T01:17:21+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Opinion: An OB interfaith service answers the question about who gets a seat at the holiday table",
-      "published": "2026-12-18T00:55:57+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Opinion: An OB interfaith service answers the question about who gets a seat at the holiday table",
-          "link": "https://timesofsandiego.com/opinion/2026/12/17/ocean-beach-interfaith-service-seat-holiday-table-all/",
-          "published": "2026-12-18T00:55:57+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Newsom calls on Supreme Court to add justices to break death sentence stalemate",
-      "published": "2026-12-18T00:23:49+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Newsom calls on Supreme Court to add justices to break death sentence stalemate",
-          "link": "https://timesofsandiego.com/politics/2026/12/17/newsom-supreme-court-justices-death-sentence-stalemate/",
-          "published": "2026-12-18T00:23:49+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego police shoot, kill suspect in fatal stabbing at downtown senior home",
-      "published": "2026-12-17T23:55:39+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "San Diego police shoot, kill suspect in fatal stabbing at downtown senior home",
-          "link": "https://timesofsandiego.com/crime/2026/12/17/san-diego-police-shoot-suspect-fatal-stabbing-senior-home/",
-          "published": "2026-12-17T23:55:39+00:00"
         }
       ]
     },
@@ -233,6 +428,32 @@
           "title": "Carlsbad extends deadline for feedback on Barrio traffic circle artwork",
           "link": "https://thecoastnews.com/carlsbad-extends-deadline-for-feedback-on-barrio-traffic-circle-artwork/",
           "published": "2026-12-17T23:43:47+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "OB Holiday Party & Auction — at the Harp on Thursday, Dec. 17th",
+      "published": "2026-12-17T23:29:31+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "OB Holiday Party & Auction — at the Harp on Thursday, Dec. 17th",
+          "link": "https://obrag.org/2026/12/ob-holiday-party-auction-at-the-harp-on-thursday-dec-17th/",
+          "published": "2026-12-17T23:29:31+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Come Out to Pac Shore’s Holiday and 85th Anniversary Party — Saturday, Dec. 19th",
+      "published": "2026-12-17T23:28:46+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Come Out to Pac Shore’s Holiday and 85th Anniversary Party — Saturday, Dec. 19th",
+          "link": "https://obrag.org/2026/12/come-out-to-pac-shores-holiday-and-85th-anniversary-party-saturday-dec-19th/",
+          "published": "2026-12-17T23:28:46+00:00"
         }
       ]
     },
@@ -276,19 +497,6 @@
       ]
     },
     {
-      "headline": "Camp Elliott: The former Marine training ground that became Mission Trails Park",
-      "published": "2026-12-17T21:32:43+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Camp Elliott: The former Marine training ground that became Mission Trails Park",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDz2TXzBsI_KBVHj-pCc6okS?utm_source=follow.it",
-          "published": "2026-12-17T21:32:43+02:00"
-        }
-      ]
-    },
-    {
       "headline": "San Diego County Probation Receives $490,000 Grant to Reduce Repeat DUI Offenses",
       "published": "2026-12-17T21:21:58+00:00",
       "outlet_count": 1,
@@ -324,19 +532,6 @@
           "title": "La Costa Canyon’s Brady Berlucchi reaches 1,000 career points",
           "link": "https://thecoastnews.com/la-costa-canyons-brady-berlucchi-reaches-1000-career-points/",
           "published": "2026-12-17T20:54:19+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Reader Rant by Outraged PB Citizen: ‘Who Is Paying the Real Price of the Cost of Parking?’",
-      "published": "2026-12-17T20:07:21+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Reader Rant by Outraged PB Citizen: ‘Who Is Paying the Real Price of the Cost of Parking?’",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxfCFGOz68Jx1SxOVOHqeGI?utm_source=follow.it",
-          "published": "2026-12-17T20:07:21+02:00"
         }
       ]
     },
@@ -380,15 +575,15 @@
       ]
     },
     {
-      "headline": "San Diego Leaders Still Don’t Get Our Affordable Housing Crisis. Here Are Actions They Could Take.",
-      "published": "2026-12-17T19:43:57+02:00",
+      "headline": "Camp Elliott: The former Marine training ground that became Mission Trails Park",
+      "published": "2026-12-17T19:32:43+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
-          "title": "San Diego Leaders Still Don’t Get Our Affordable Housing Crisis. Here Are Actions They Could Take.",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyXg6ATwZCbkPLr4n4uf8L2?utm_source=follow.it",
-          "published": "2026-12-17T19:43:57+02:00"
+          "title": "Camp Elliott: The former Marine training ground that became Mission Trails Park",
+          "link": "https://obrag.org/2026/12/camp-elliott-the-former-marine-training-ground-that-became-mission-trails-park/",
+          "published": "2026-12-17T19:32:43+00:00"
         }
       ]
     },
@@ -406,28 +601,28 @@
       ]
     },
     {
-      "headline": "One burned, 2 displaced in overnight Oceanside house fire",
-      "published": "2026-12-17T17:59:06+00:00",
+      "headline": "Reader Rant by Outraged PB Citizen: ‘Who Is Paying the Real Price of the Cost of Parking?’",
+      "published": "2026-12-17T18:07:21+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "The Coast News",
-          "title": "One burned, 2 displaced in overnight Oceanside house fire",
-          "link": "https://thecoastnews.com/one-burned-2-displaced-in-overnight-oceanside-house-fire/",
-          "published": "2026-12-17T17:59:06+00:00"
+          "source": "OB Rag",
+          "title": "Reader Rant by Outraged PB Citizen: ‘Who Is Paying the Real Price of the Cost of Parking?’",
+          "link": "https://obrag.org/2026/12/reader-rant-by-outraged-pb-citizen-who-is-paying-the-real-price-of-the-cost-of-parking/",
+          "published": "2026-12-17T18:07:21+00:00"
         }
       ]
     },
     {
-      "headline": "Shooting involving Carlsbad police reported at La Costa retail center",
-      "published": "2026-12-17T17:44:33+00:00",
+      "headline": "San Diego Leaders Still Don’t Get Our Affordable Housing Crisis. Here Are Actions They Could Take.",
+      "published": "2026-12-17T17:43:57+00:00",
       "outlet_count": 1,
       "coverage": [
         {
-          "source": "The Coast News",
-          "title": "Shooting involving Carlsbad police reported at La Costa retail center",
-          "link": "https://thecoastnews.com/shooting-involving-carlsbad-police-reported-at-la-costa-retail-center/",
-          "published": "2026-12-17T17:44:33+00:00"
+          "source": "OB Rag",
+          "title": "San Diego Leaders Still Don’t Get Our Affordable Housing Crisis. Here Are Actions They Could Take.",
+          "link": "https://obrag.org/2026/12/san-diego-leaders-still-dont-get-our-affordable-housing-crisis-here-are-actions-they-could-take/",
+          "published": "2026-12-17T17:43:57+00:00"
         }
       ]
     },
@@ -536,19 +731,6 @@
       ]
     },
     {
-      "headline": "Solana Beach thanks outgoing deputy mayor",
-      "published": "2026-12-17T17:23:11+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Solana Beach thanks outgoing deputy mayor",
-          "link": "https://thecoastnews.com/solana-beach-thanks-outgoing-deputy-mayor/",
-          "published": "2026-12-17T17:23:11+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Words of Faith: The Life Was the Light of Men!",
       "published": "2026-12-17T17:22:46+00:00",
       "outlet_count": 1,
@@ -558,19 +740,6 @@
           "title": "Words of Faith: The Life Was the Light of Men!",
           "link": "https://www.times-advocate.com/articles/words-of-faith-the-life-was-the-light-of-men/",
           "published": "2026-12-17T17:22:46+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "TA shorts 12/17/26",
-      "published": "2026-12-17T17:21:15+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times-Advocate (Escondido)",
-          "title": "TA shorts 12/17/26",
-          "link": "https://www.times-advocate.com/articles/ta-shorts-12-17-26/",
-          "published": "2026-12-17T17:21:15+00:00"
         }
       ]
     },
@@ -610,175 +779,6 @@
           "title": "From roaming the streets to a warm, cozy bed: Rocco finds his furever home",
           "link": "https://coronadotimes.com/news/2026/12/17/from-roaming-the-streets-to-a-warm-cozy-bed-rocco-finds-his-furever-home/",
           "published": "2026-12-17T16:00:51+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego Faces Its Earliest Holiday Flu Surge in Four Years",
-      "published": "2026-12-17T16:00:11+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "San Diego Faces Its Earliest Holiday Flu Surge in Four Years",
-          "link": "https://www.countynewscenter.com/san-diego-faces-its-earliest-holiday-flu-surge-in-four-years/?utm_source=rss&utm_medium=rss&utm_campaign=san-diego-faces-its-earliest-holiday-flu-surge-in-four-years",
-          "published": "2026-12-17T16:00:11+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Legal Notices, December 18, 2026",
-      "published": "2026-12-17T15:41:40+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Legal Notices, December 18, 2026",
-          "link": "https://thecoastnews.com/legal-notices-december-18-2026/",
-          "published": "2026-12-17T15:41:40+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Inside One Union’s Political Full-Court Press",
-      "published": "2026-12-17T10:15:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Inside One Union’s Political Full-Court Press",
-          "link": "https://voiceofsandiego.org/2026/12/17/inside-one-san-diego-unions-political-full-court-press/",
-          "published": "2026-12-17T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Sean Elo-Rivera Is Officially a ‘Socialist in Office’",
-      "published": "2026-12-17T02:47:57+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Sean Elo-Rivera Is Officially a ‘Socialist in Office’",
-          "link": "https://voiceofsandiego.org/2026/12/16/sean-elo-rivera-is-officially-a-socialist-in-office/",
-          "published": "2026-12-17T02:47:57+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "New Dem Majorities in Escondido, Encinitas Waste No Time",
-      "published": "2026-12-17T02:15:02+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "New Dem Majorities in Escondido, Encinitas Waste No Time",
-          "link": "https://voiceofsandiego.org/2026/12/16/new-dem-majorities-in-escondido-encinitas-waste-no-time/",
-          "published": "2026-12-17T02:15:02+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Inside a Construction Workers Union’s Increased Political Power Play",
-      "published": "2026-12-17T01:30:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Inside a Construction Workers Union’s Increased Political Power Play",
-          "link": "https://voiceofsandiego.org/2026/12/16/inside-a-construction-workers-unions-increased-political-power-play/",
-          "published": "2026-12-17T01:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "County and San Diego Foundation Extend Safety-Net Partnership Through June 2027",
-      "published": "2026-12-17T01:22:43+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "County and San Diego Foundation Extend Safety-Net Partnership Through June 2027",
-          "link": "https://www.countynewscenter.com/county-and-san-diego-foundation-extend-safety-net-partnership-through-june-2027/?utm_source=rss&utm_medium=rss&utm_campaign=county-and-san-diego-foundation-extend-safety-net-partnership-through-june-2027",
-          "published": "2026-12-17T01:22:43+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Local family rallies to help longtime Encinitas florist relocate",
-      "published": "2026-12-17T00:20:04+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Local family rallies to help longtime Encinitas florist relocate",
-          "link": "https://thecoastnews.com/community-rallies-to-help-longtime-encinitas-florist-relocate/",
-          "published": "2026-12-17T00:20:04+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Del Mar gets updates on dredging, fire services and fairgrounds",
-      "published": "2026-12-16T23:37:02+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Del Mar gets updates on dredging, fire services and fairgrounds",
-          "link": "https://thecoastnews.com/del-mar-gets-updates-on-dredging-fire-services-and-fairgrounds/",
-          "published": "2026-12-16T23:37:02+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Feds Indict Former CEO of ADU Building Firm — Multitaskr",
-      "published": "2026-12-16T23:21:09+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Feds Indict Former CEO of ADU Building Firm — Multitaskr",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyHzFZQ7fBuNIukLdGGwgrP?utm_source=follow.it",
-          "published": "2026-12-16T23:21:09+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Game On! It’s the OB Woman’s Club Monthly Game Night — Tuesday, Dec.22nd",
-      "published": "2026-12-16T23:05:33+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Game On! It’s the OB Woman’s Club Monthly Game Night — Tuesday, Dec.22nd",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDynw8nYZttiVgxB4abWU-yY?utm_source=follow.it",
-          "published": "2026-12-16T23:05:33+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "How Will Barnes’ New Title of National Pickleball Center Affect San Diego Eying its Overflow Parking Lot for Affordable Housing?",
-      "published": "2026-12-16T22:19:43+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "How Will Barnes’ New Title of National Pickleball Center Affect San Diego Eying its Overflow Parking Lot for Affordable Housing?",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwSDfE409eZ1baxIlOTlEOC?utm_source=follow.it",
-          "published": "2026-12-16T22:19:43+02:00"
-        }
-      ]
-    },
-    {
-      "headline": "Barnes Tennis Center in Ocean Beach Picked as Official Pickleball National Center",
-      "published": "2026-12-16T21:34:38+02:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Barnes Tennis Center in Ocean Beach Picked as Official Pickleball National Center",
-          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDzd87enQUXCPVykU-QRFq_o?utm_source=follow.it",
-          "published": "2026-12-16T21:34:38+02:00"
         }
       ]
     }
