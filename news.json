@@ -1,30 +1,160 @@
 {
-  "generated_at": "2026-12-19T18:07:32.499478+00:00",
+  "generated_at": "2026-12-20T18:10:05.803951+00:00",
   "story_count": 85,
   "stories": [
     {
-      "headline": "UCSD committee’s report spurs concern over ‘steep decline’ in students’ math readiness",
-      "published": "2026-12-19T17:00:00+00:00",
+      "headline": "California bans quartz countertops linked to worker deaths from silicosis",
+      "published": "2026-12-20T17:00:00+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "UCSD committee’s report spurs concern over ‘steep decline’ in students’ math readiness",
-          "link": "https://timesofsandiego.com/education/2026/12/19/ucsd-committees-report-spurs-concern-over-steep-decline-in-students-math-readiness/",
-          "published": "2026-12-19T17:00:00+00:00"
+          "title": "California bans quartz countertops linked to worker deaths from silicosis",
+          "link": "https://timesofsandiego.com/health/2026/12/20/california-bans-quartz-countertops-silicosis/",
+          "published": "2026-12-20T17:00:00+00:00"
         }
       ]
     },
     {
-      "headline": "What did Christmas cost in 1926? A quick look at holiday shopping in San Diego",
-      "published": "2026-12-19T15:00:00+00:00",
+      "headline": "San Diego firefighters and councilmembers deliver Christmas presents to families in need",
+      "published": "2026-12-20T16:00:00+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "What did Christmas cost in 1926? A quick look at holiday shopping in San Diego",
-          "link": "https://timesofsandiego.com/history/2026/12/19/what-did-christmas-cost-in-1926-a-quick-look-at-holiday-shopping-in-san-diego/",
-          "published": "2026-12-19T15:00:00+00:00"
+          "title": "San Diego firefighters and councilmembers deliver Christmas presents to families in need",
+          "link": "https://timesofsandiego.com/community/2026/12/20/san-diego-firefighters-and-councilmembers-deliver-christmas-presents-to-families-in-need/",
+          "published": "2026-12-20T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "La gripe se adelantó en San Diego. ¿Qué debes hacer para evitar contagios?",
+      "published": "2026-12-20T15:58:09+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "La gripe se adelantó en San Diego. ¿Qué debes hacer para evitar contagios?",
+          "link": "https://timesofsandiego.com/health/2026/12/20/gripe-san-diego-temporada-contagios-prevencion/",
+          "published": "2026-12-20T15:58:09+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "California busca reducir el límite legal de alcohol en la sangre para conducir: ¿de 0.08% a 0.05%?",
+      "published": "2026-12-20T15:39:58+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "California busca reducir el límite legal de alcohol en la sangre para conducir: ¿de 0.08% a 0.05%?",
+          "link": "https://timesofsandiego.com/espanol/2026/12/20/california-reducir-limite-alcohol-conducir/",
+          "published": "2026-12-20T15:39:58+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego Wave ya tiene calendario para 2027 y buscará dar el siguiente paso en la NWSL",
+      "published": "2026-12-20T15:25:51+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego Wave ya tiene calendario para 2027 y buscará dar el siguiente paso en la NWSL",
+          "link": "https://timesofsandiego.com/sports/2026/12/20/san-diego-wave-calendario-2027/",
+          "published": "2026-12-20T15:25:51+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Do California lawmakers share your priorities? Here’s what they talked about in 2026",
+      "published": "2026-12-20T15:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Do California lawmakers share your priorities? Here’s what they talked about in 2026",
+          "link": "https://timesofsandiego.com/politics/2026/12/20/california-legislature-bills/",
+          "published": "2026-12-20T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Your Holiday Reading List",
+      "published": "2026-12-20T14:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "Your Holiday Reading List",
+          "link": "https://voiceofsandiego.org/2026/12/20/your-holiday-reading-list/",
+          "published": "2026-12-20T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego County gas prices up slightly after dropping for 18 out of 19 days",
+      "published": "2026-12-20T00:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego County gas prices up slightly after dropping for 18 out of 19 days",
+          "link": "https://timesofsandiego.com/transportation/2026/12/19/san-diego-county-gas-prices-up-slightly-after-dropping-for-18-out-of-19-days/",
+          "published": "2026-12-20T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Suspect at large after fatal stabbing in Mission Valley",
+      "published": "2026-12-19T23:37:09+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Suspect at large after fatal stabbing in Mission Valley",
+          "link": "https://timesofsandiego.com/crime/2026/12/19/suspect-at-large-after-fatal-stabbing-in-mission-valley/",
+          "published": "2026-12-19T23:37:09+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego County unemployment rate down to 4.1%",
+      "published": "2026-12-19T22:08:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego County unemployment rate down to 4.1%",
+          "link": "https://timesofsandiego.com/business/2026/12/19/san-diego-county-unemployment-rate-down-to-4-1/",
+          "published": "2026-12-19T22:08:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Two Visions of the City",
+      "published": "2026-12-19T21:06:13+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "Two Visions of the City",
+          "link": "https://voiceofsandiego.org/2026/12/19/two-visions-of-the-city/",
+          "published": "2026-12-19T21:06:13+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Bishop’s School alum who won wheelchair title at Wimbledon now mentors younger players",
+      "published": "2026-12-19T21:05:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Bishop’s School alum who won wheelchair title at Wimbledon now mentors younger players",
+          "link": "https://timesofsandiego.com/sports/2026/12/19/bishops-school-mathewson-wheelchair-doubles-wimbledon/",
+          "published": "2026-12-19T21:05:00+00:00"
         }
       ]
     },
@@ -94,19 +224,6 @@
       ]
     },
     {
-      "headline": "Encinitas council takes on recent ICE enforcement, relief for immigrant families",
-      "published": "2026-12-18T23:22:29+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Encinitas council takes on recent ICE enforcement, relief for immigrant families",
-          "link": "https://timesofsandiego.com/immigration/2026/12/18/encinitas-immigrant-support-ice-enforcement/",
-          "published": "2026-12-18T23:22:29+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Seven cited for unlicensed driving during Vista DUI checkpoint",
       "published": "2026-12-18T22:53:38+00:00",
       "outlet_count": 1,
@@ -146,19 +263,6 @@
       ]
     },
     {
-      "headline": "With surf up and tides high, forecasters warn of possible holiday coastal flooding",
-      "published": "2026-12-18T21:06:21+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "With surf up and tides high, forecasters warn of possible holiday coastal flooding",
-          "link": "https://timesofsandiego.com/weather/2026/12/18/san-diego-surf-tides-forecast-coastal-flooding-holiday/",
-          "published": "2026-12-18T21:06:21+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Meet California’s Top Schools Chief",
       "published": "2026-12-18T20:42:50+00:00",
       "outlet_count": 1,
@@ -185,19 +289,6 @@
       ]
     },
     {
-      "headline": "La Mesa Courier: December 18, 2026",
-      "published": "2026-12-18T20:14:03+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "La Mesa Courier: December 18, 2026",
-          "link": "https://timesofsandiego.com/print-editions/2026/12/18/la-mesa-courier-december-18-2026/",
-          "published": "2026-12-18T20:14:03+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Carlsbad planners greenlight 330 condos along El Camino Real",
       "published": "2026-12-18T19:56:11+00:00",
       "outlet_count": 1,
@@ -207,32 +298,6 @@
           "title": "Carlsbad planners greenlight 330 condos along El Camino Real",
           "link": "https://thecoastnews.com/carlsbad-planners-greenlight-330-condos-along-el-camino-real/",
           "published": "2026-12-18T19:56:11+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Should California lower the legal blood alcohol limit to .05%? A lawmaker is making the case",
-      "published": "2026-12-18T19:52:03+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Should California lower the legal blood alcohol limit to .05%? A lawmaker is making the case",
-          "link": "https://timesofsandiego.com/crime/2026/12/18/california-lower-legal-limit-dui/",
-          "published": "2026-12-18T19:52:03+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "La Jolla Village News: December 18, 2026",
-      "published": "2026-12-18T19:24:55+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "La Jolla Village News: December 18, 2026",
-          "link": "https://timesofsandiego.com/print-editions/2026/12/18/la-jolla-village-news-december-18-2026/",
-          "published": "2026-12-18T19:24:55+00:00"
         }
       ]
     },
@@ -263,32 +328,6 @@
       ]
     },
     {
-      "headline": "Beach and Bay Press: December 18, 2026",
-      "published": "2026-12-18T18:37:38+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Beach and Bay Press: December 18, 2026",
-          "link": "https://timesofsandiego.com/print-editions/2026/12/18/beach-and-bay-press-december-18-2026/",
-          "published": "2026-12-18T18:37:38+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Pacific Beach Town Council celebrates 75 years and raises funds for local schools",
-      "published": "2026-12-18T18:29:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Pacific Beach Town Council celebrates 75 years and raises funds for local schools",
-          "link": "https://timesofsandiego.com/community/2026/12/18/pacific-beach-town-council-celebrates-75-years-and-raises-funds-for-local-schools/",
-          "published": "2026-12-18T18:29:00+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Encinitas delays hearing on restaurant complex at Jack in the Box site",
       "published": "2026-12-18T18:05:42+00:00",
       "outlet_count": 1,
@@ -311,19 +350,6 @@
           "title": "Golden Hill Celebrates Solstice with Canyon ‘River of Light’",
           "link": "https://obrag.org/2026/12/golden-hill-celebrates-solstice-with-canyon-river-of-light/",
           "published": "2026-12-18T18:00:36+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Opinion: San Diego County is transforming from a conservative stronghold to a liberal ‘force field’",
-      "published": "2026-12-18T18:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Opinion: San Diego County is transforming from a conservative stronghold to a liberal ‘force field’",
-          "link": "https://timesofsandiego.com/opinion/2026/12/18/san-diego-county-transforming-conservative-stronghold/",
-          "published": "2026-12-18T18:00:00+00:00"
         }
       ]
     },
@@ -753,32 +779,6 @@
           "title": "Encore Series at Lamb’s Players Theatre brings “Godspell” in January",
           "link": "https://coronadotimes.com/news/2026/12/17/encore-series-at-lambs-players-theatre-brings-godspell-in-january/",
           "published": "2026-12-17T17:19:48+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Recycling Around the Christmas Tree Makes a Happy Holiday",
-      "published": "2026-12-17T17:15:08+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "Recycling Around the Christmas Tree Makes a Happy Holiday",
-          "link": "https://www.countynewscenter.com/recycling-around-the-christmas-tree-makes-a-happy-holiday/?utm_source=rss&utm_medium=rss&utm_campaign=recycling-around-the-christmas-tree-makes-a-happy-holiday",
-          "published": "2026-12-17T17:15:08+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "From roaming the streets to a warm, cozy bed: Rocco finds his furever home",
-      "published": "2026-12-17T16:00:51+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "From roaming the streets to a warm, cozy bed: Rocco finds his furever home",
-          "link": "https://coronadotimes.com/news/2026/12/17/from-roaming-the-streets-to-a-warm-cozy-bed-rocco-finds-his-furever-home/",
-          "published": "2026-12-17T16:00:51+00:00"
         }
       ]
     }
