@@ -1,7 +1,85 @@
 {
-  "generated_at": "2026-12-25T19:36:54.744959+00:00",
+  "generated_at": "2026-12-26T18:41:04.001628+00:00",
   "story_count": 75,
   "stories": [
+    {
+      "headline": "Sheriffs investigating 62-year-old man’s Christmas Day death at Central Jail",
+      "published": "2026-12-26T18:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Sheriffs investigating 62-year-old man’s Christmas Day death at Central Jail",
+          "link": "https://timesofsandiego.com/crime/2026/12/26/sheriffs-investigating-62-year-old-mans-christmas-day-death-at-central-jail/",
+          "published": "2026-12-26T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Will Newsom opt in? 9 governors are split — or silent — on Trump’s school voucher tax credit",
+      "published": "2026-12-26T17:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Will Newsom opt in? 9 governors are split — or silent — on Trump’s school voucher tax credit",
+          "link": "https://timesofsandiego.com/education/2026/12/26/california-school-voucher-tax-credit/",
+          "published": "2026-12-26T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Alicia Keys big part of San Diego’s highs in the arts for 2026",
+      "published": "2026-12-26T17:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Alicia Keys big part of San Diego’s highs in the arts for 2026",
+          "link": "https://timesofsandiego.com/arts/2026/12/26/highs-and-lows-san-diego-arts-2026/",
+          "published": "2026-12-26T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "12 facts about Loma Portal that you probably don’t know",
+      "published": "2026-12-26T15:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "12 facts about Loma Portal that you probably don’t know",
+          "link": "https://timesofsandiego.com/history/2026/12/26/12-facts-about-loma-portal-that-you-probably-dont-know/",
+          "published": "2026-12-26T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego’s lip-smacking – and lamentable – dining moments of 2026",
+      "published": "2026-12-26T01:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego’s lip-smacking – and lamentable – dining moments of 2026",
+          "link": "https://timesofsandiego.com/culture/2026/12/25/san-diego-restaurants-best-of-2026/",
+          "published": "2026-12-26T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Top 6 Beach and Bay Press stories in 2026",
+      "published": "2026-12-25T23:30:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Top 6 Beach and Bay Press stories in 2026",
+          "link": "https://timesofsandiego.com/community/2026/12/25/top-6-beach-and-bay-press-stories-in-2026/",
+          "published": "2026-12-25T23:30:00+00:00"
+        }
+      ]
+    },
     {
       "headline": "The 5 biggest stories in downtown San Diego in 2026 – Gaslamp chaos, new Padres owners",
       "published": "2026-12-25T19:00:00+00:00",
@@ -198,19 +276,6 @@
       ]
     },
     {
-      "headline": "These 5 stories shaped La Mesa in 2026, with big voter shifts on council, school board",
-      "published": "2026-12-24T18:30:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "These 5 stories shaped La Mesa in 2026, with big voter shifts on council, school board",
-          "link": "https://timesofsandiego.com/life/2026/12/24/5-stories-shaped-la-mesa-2026/",
-          "published": "2026-12-24T18:30:00+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Ninth rape this semester reported at CSUSM",
       "published": "2026-12-24T18:28:52+00:00",
       "outlet_count": 1,
@@ -224,32 +289,6 @@
       ]
     },
     {
-      "headline": "Elf on the Shelf, moms and the never-ending labor of the holidays",
-      "published": "2026-12-24T16:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Elf on the Shelf, moms and the never-ending labor of the holidays",
-          "link": "https://timesofsandiego.com/culture/2026/12/24/elf-on-the-shelf-holidays/",
-          "published": "2026-12-24T16:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego debe reducir el alcance de los grandes proyectos de vivienda cerca del transporte público",
-      "published": "2026-12-24T00:52:38+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "San Diego debe reducir el alcance de los grandes proyectos de vivienda cerca del transporte público",
-          "link": "https://timesofsandiego.com/espanol/2026/12/23/san-diego-debe-reducir-el-alcance-de-los-grandes-proyectos-de-vivienda-cerca-del-transporte-publico/",
-          "published": "2026-12-24T00:52:38+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Santee Voters Rejected Another Sales Tax Hike. Now What?",
       "published": "2026-12-23T23:51:53+00:00",
       "outlet_count": 1,
@@ -259,45 +298,6 @@
           "title": "Santee Voters Rejected Another Sales Tax Hike. Now What?",
           "link": "https://voiceofsandiego.org/2026/12/23/santee-voters-rejected-another-sales-tax-hike-now-what/",
           "published": "2026-12-23T23:51:53+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Development, the fight over council District 2: These stories shaped the Peninsula in ’26",
-      "published": "2026-12-23T23:45:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Development, the fight over council District 2: These stories shaped the Peninsula in ’26",
-          "link": "https://timesofsandiego.com/life/2026/12/23/development-midway-city-council-district-race-2026/",
-          "published": "2026-12-23T23:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego must reduce scope of large housing developments near transit",
-      "published": "2026-12-23T22:18:51+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "San Diego must reduce scope of large housing developments near transit",
-          "link": "https://timesofsandiego.com/housing/2026/12/23/san-diego-must-reduce-scope-of-large-housing-developments-near-transit/",
-          "published": "2026-12-23T22:18:51+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Point Loma sports honor roll: League titles, recognition for players, coach",
-      "published": "2026-12-23T20:57:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Point Loma sports honor roll: League titles, recognition for players, coach",
-          "link": "https://timesofsandiego.com/sports/2026/12/23/point-loma-sports-honor-roll-league-titles-recognition-for-players-coach/",
-          "published": "2026-12-23T20:57:00+00:00"
         }
       ]
     },
