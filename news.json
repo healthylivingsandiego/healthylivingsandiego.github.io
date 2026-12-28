@@ -1,17 +1,355 @@
 {
-  "generated_at": "2026-12-27T18:43:11.454300+00:00",
-  "story_count": 81,
+  "generated_at": "2026-12-28T23:42:20.108878+00:00",
+  "story_count": 88,
   "stories": [
     {
-      "headline": "Times of San Diego’s top Automated License Plate Reader coverage of 2026",
-      "published": "2026-12-27T17:00:00+00:00",
+      "headline": "When Immigration Raids Ramped Up, San Diegans Pushed Back",
+      "published": "2026-12-28T23:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "When Immigration Raids Ramped Up, San Diegans Pushed Back",
+          "link": "https://voiceofsandiego.org/2026/12/28/when-immigration-raids-ramped-up-san-diegans-pushed-back/",
+          "published": "2026-12-28T23:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "El Niño Could Bring Heavy Rain, Flooding to San Diego County",
+      "published": "2026-12-28T22:38:32+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "El Niño Could Bring Heavy Rain, Flooding to San Diego County",
+          "link": "https://www.countynewscenter.com/el-nino-could-bring-heavy-rain-flooding-to-san-diego-county/?utm_source=rss&utm_medium=rss&utm_campaign=el-nino-could-bring-heavy-rain-flooding-to-san-diego-county",
+          "published": "2026-12-28T22:38:32+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego State unveils new Mission Valley student housing project",
+      "published": "2026-12-28T22:00:00+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "Times of San Diego’s top Automated License Plate Reader coverage of 2026",
-          "link": "https://timesofsandiego.com/crime/2026/12/27/top-automated-license-plate-reader-alpr-2026/",
-          "published": "2026-12-27T17:00:00+00:00"
+          "title": "San Diego State unveils new Mission Valley student housing project",
+          "link": "https://timesofsandiego.com/community/2026/12/28/san-diego-state-unveils-mission-valley-student-housing/",
+          "published": "2026-12-28T22:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Artist Guild Members from Museum of Art Continue Their Intervention Onto Newport Ave",
+      "published": "2026-12-28T21:53:38+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Artist Guild Members from Museum of Art Continue Their Intervention Onto Newport Ave",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDzED7h_h6YiAdpKeqrTiRWA?utm_source=follow.it",
+          "published": "2026-12-28T21:53:38+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Travel books that transport you",
+      "published": "2026-12-28T21:45:08+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Travel books that transport you",
+          "link": "https://thecoastnews.com/travel-books-that-transport-you/",
+          "published": "2026-12-28T21:45:08+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Commentary: Let’s save Beacon’s, but for real this time",
+      "published": "2026-12-28T21:38:29+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Commentary: Let’s save Beacon’s, but for real this time",
+          "link": "https://thecoastnews.com/commentary-lets-save-beacons-but-for-real-this-time/",
+          "published": "2026-12-28T21:38:29+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Who’s News: 1/1/27",
+      "published": "2026-12-28T21:35:44+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Who’s News: 1/1/27",
+          "link": "https://thecoastnews.com/whos-news-1-1-27/",
+          "published": "2026-12-28T21:35:44+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Opinion: Franchising is not the same as exploitation",
+      "published": "2026-12-28T21:29:17+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Opinion: Franchising is not the same as exploitation",
+          "link": "https://thecoastnews.com/opinion-franchising-is-not-the-same-as-exploitation/",
+          "published": "2026-12-28T21:29:17+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Se esperan lluvias y oleaje intenso esta semana en San Diego",
+      "published": "2026-12-28T21:22:45+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Se esperan lluvias y oleaje intenso esta semana en San Diego",
+          "link": "https://timesofsandiego.com/espanol/2026/12/28/lluvias-oleaje-intenso-esta-semana-en-san-diego/",
+          "published": "2026-12-28T21:22:45+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "No more COLA: Military cuts San Diego’s cost-of-living pay for 2027",
+      "published": "2026-12-28T21:10:12+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Coronado Times",
+          "title": "No more COLA: Military cuts San Diego’s cost-of-living pay for 2027",
+          "link": "https://coronadotimes.com/news/2026/12/28/no-more-cola-military-cuts-san-diegos-cost-of-living-pay-for-2027/",
+          "published": "2026-12-28T21:10:12+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The Loma Theatre: A Neighborhood Landmark That Found a Second Life",
+      "published": "2026-12-28T20:41:50+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "The Loma Theatre: A Neighborhood Landmark That Found a Second Life",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDwwCw70Kjsk-uJbjYuwjDrD?utm_source=follow.it",
+          "published": "2026-12-28T20:41:50+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "6 Steps City Councils Should Take When They Contract With the San Diego County Sheriff’s Office",
+      "published": "2026-12-28T20:11:41+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "6 Steps City Councils Should Take When They Contract With the San Diego County Sheriff’s Office",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyKpTf3UTJ13taJOktci3qz?utm_source=follow.it",
+          "published": "2026-12-28T20:11:41+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Top 10 best / movies of 2026",
+      "published": "2026-12-28T20:05:23+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times-Advocate (Escondido)",
+          "title": "Top 10 best / movies of 2026",
+          "link": "https://www.times-advocate.com/articles/top-10-best-movies-of-2026/",
+          "published": "2026-12-28T20:05:23+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The San Diego New Year’s Eve Guide: Don’t drop the ball before the ball even drops",
+      "published": "2026-12-28T20:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "The San Diego New Year’s Eve Guide: Don’t drop the ball before the ball even drops",
+          "link": "https://timesofsandiego.com/san-diego-events/2026/12/28/the-san-diego-new-years-eve-guide-dont-drop-the-ball-before-the-ball-even-drops/",
+          "published": "2026-12-28T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Want to restore trust, City Council? Fix your broken meetings",
+      "published": "2026-12-28T19:23:37+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Want to restore trust, City Council? Fix your broken meetings",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxSaX-YTbXGjJfWsUn5Wh87?utm_source=follow.it",
+          "published": "2026-12-28T19:23:37+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Padres change hands, Aztecs make move to Pac-12 – San Diego sports highlights in 2026",
+      "published": "2026-12-28T19:15:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Padres change hands, Aztecs make move to Pac-12 – San Diego sports highlights in 2026",
+          "link": "https://timesofsandiego.com/sports/2026/12/28/padres-aztecs-pac-12-san-diego-sports-2026/",
+          "published": "2026-12-28T19:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Gathering for the Hunt",
+      "published": "2026-12-28T19:01:33+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Gathering for the Hunt",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyt-pRCN3ysrCioGVfn5rsF?utm_source=follow.it",
+          "published": "2026-12-28T19:01:33+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Two Patrick Henry High juniors start nonprofit to provide hygiene products to those in need",
+      "published": "2026-12-28T18:49:32+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Two Patrick Henry High juniors start nonprofit to provide hygiene products to those in need",
+          "link": "https://timesofsandiego.com/education/2026/12/28/two-patrick-henry-high-teens-nonprofit-provide-hygiene-products/",
+          "published": "2026-12-28T18:49:32+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Trump Launches Unprovoked Terrorist Attack on Cuba — Condemnations of 3rd War in One Year Pour in Across America and Around World",
+      "published": "2026-12-28T18:34:28+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Trump Launches Unprovoked Terrorist Attack on Cuba — Condemnations of 3rd War in One Year Pour in Across America and Around World",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDx-kBr64vORgzSrnr1-fvTf?utm_source=follow.it",
+          "published": "2026-12-28T18:34:28+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "Opinion: By passing RISE Act, House can help clear barriers for disabled college students",
+      "published": "2026-12-28T18:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Opinion: By passing RISE Act, House can help clear barriers for disabled college students",
+          "link": "https://timesofsandiego.com/opinion/2026/12/28/rise-act-congress-barriers-disabled-college-students/",
+          "published": "2026-12-28T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Some classic cars no longer need smog checks under a new California law. Thank Jay Leno",
+      "published": "2026-12-28T17:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Some classic cars no longer need smog checks under a new California law. Thank Jay Leno",
+          "link": "https://timesofsandiego.com/politics/2026/12/28/some-classic-cars-no-longer-need-smog-checks-under-a-new-california-law-thank-jay-leno/",
+          "published": "2026-12-28T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "‘They try to make you feel like you’re a criminal’: Children in ICE detention criticize ‘monotonous’ conditions in court filings",
+      "published": "2026-12-28T15:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "‘They try to make you feel like you’re a criminal’: Children in ICE detention criticize ‘monotonous’ conditions in court filings",
+          "link": "https://timesofsandiego.com/immigration/2026/12/28/they-try-to-make-you-feel-like-youre-a-criminal-children-in-ice-detention-criticize-monotonous-conditions-in-court-filings/",
+          "published": "2026-12-28T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The Ocean Has a Fever",
+      "published": "2026-12-28T10:15:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "The Ocean Has a Fever",
+          "link": "https://voiceofsandiego.org/2026/12/28/the-ocean-has-a-terrible-fever-2/",
+          "published": "2026-12-28T10:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "The Ocean Has a Terrible Fever",
+      "published": "2026-12-28T10:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "The Ocean Has a Terrible Fever",
+          "link": "https://voiceofsandiego.org/2026/12/28/the-ocean-has-a-terrible-fever/",
+          "published": "2026-12-28T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "¿Dónde reciclar tu árbol de Navidad en San Diego? Estos son los 16 centros de recolección gratuitos",
+      "published": "2026-12-28T01:02:16+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "¿Dónde reciclar tu árbol de Navidad en San Diego? Estos son los 16 centros de recolección gratuitos",
+          "link": "https://timesofsandiego.com/community/2026/12/27/donde-reciclar-arbol-navidad-san-diego-2026/",
+          "published": "2026-12-28T01:02:16+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Las 10 noticias más leídas de 2026 en San Diego: del alto costo de vida a la deportación de un empresario",
+      "published": "2026-12-28T00:50:38+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Las 10 noticias más leídas de 2026 en San Diego: del alto costo de vida a la deportación de un empresario",
+          "link": "https://timesofsandiego.com/community/2026/12/27/las-10-noticias-mas-leidas-de-2026-en-san-diego-del-alto-costo-de-vida-a-la-deportacion-de-un-empresario/",
+          "published": "2026-12-28T00:50:38+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "What’s old is new again",
+      "published": "2026-12-27T19:13:22+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "What’s old is new again",
+          "link": "https://thecoastnews.com/whats-old-is-new-again/",
+          "published": "2026-12-27T19:13:22+00:00"
         }
       ]
     },
@@ -29,19 +367,6 @@
       ]
     },
     {
-      "headline": "Kelp forests off San Diego coast perish in seas warmed by El Niño: ‘It’s as if you clear cut a rainforest’",
-      "published": "2026-12-27T15:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Kelp forests off San Diego coast perish in seas warmed by El Niño: ‘It’s as if you clear cut a rainforest’",
-          "link": "https://timesofsandiego.com/environment/2026/12/27/kelp-forests-off-san-diego-coast-perish-in-seas-warmed-by-el-nino-its-as-if-you-clear-cut-a-rainforest/",
-          "published": "2026-12-27T15:00:00+00:00"
-        }
-      ]
-    },
-    {
       "headline": "LC35 poker tournament raises over $53K for Carlsbad youth club",
       "published": "2026-12-27T00:58:24+00:00",
       "outlet_count": 1,
@@ -51,110 +376,6 @@
           "title": "LC35 poker tournament raises over $53K for Carlsbad youth club",
           "link": "https://www.northcoastcurrent.com/north-coast-life/2026/12/lc35-poker-tournament-raises-over-53k-for-carlsbad-youth-club/",
           "published": "2026-12-27T00:58:24+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Need to recycle your Christmas tree? Here’s where you can go in San Diego County",
-      "published": "2026-12-27T00:35:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Need to recycle your Christmas tree? Here’s where you can go in San Diego County",
-          "link": "https://timesofsandiego.com/life/2026/12/26/need-to-recycle-your-christmas-tree-heres-where-you-can-go-in-san-diego-county/",
-          "published": "2026-12-27T00:35:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Our reporters share their most memorable stories from 2026, in their own words",
-      "published": "2026-12-27T00:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Our reporters share their most memorable stories from 2026, in their own words",
-          "link": "https://timesofsandiego.com/life/2026/12/26/reporters-most-memorable-stories-2026/",
-          "published": "2026-12-27T00:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Average San Diego County gas prices increases for seventh time in eight days",
-      "published": "2026-12-26T23:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Average San Diego County gas prices increases for seventh time in eight days",
-          "link": "https://timesofsandiego.com/transportation/2026/12/26/average-san-diego-county-gas-prices-increases-for-seventh-time-in-eight-days/",
-          "published": "2026-12-26T23:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Becerra names former L.A. school administrator as California’s first education commissioner",
-      "published": "2026-12-26T21:30:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Becerra names former L.A. school administrator as California’s first education commissioner",
-          "link": "https://timesofsandiego.com/education/2026/12/26/becerra-names-former-l-a-school-administrator-as-californias-first-education-commissioner/",
-          "published": "2026-12-26T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Feds cut $2.7 million from Calif. Coastal Commission for ‘non-adherence to the state’",
-      "published": "2026-12-26T20:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Feds cut $2.7 million from Calif. Coastal Commission for ‘non-adherence to the state’",
-          "link": "https://timesofsandiego.com/environment/2026/12/26/feds-cut-2-7-million-from-calif-coastal-commission-for-non-adherence-to-the-state/",
-          "published": "2026-12-26T20:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Sheriffs investigating 62-year-old man’s Christmas Day death at Central Jail",
-      "published": "2026-12-26T18:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Sheriffs investigating 62-year-old man’s Christmas Day death at Central Jail",
-          "link": "https://timesofsandiego.com/crime/2026/12/26/sheriffs-investigating-62-year-old-mans-christmas-day-death-at-central-jail/",
-          "published": "2026-12-26T18:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Will Newsom opt in? 9 governors are split — or silent — on Trump’s school voucher tax credit",
-      "published": "2026-12-26T17:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Will Newsom opt in? 9 governors are split — or silent — on Trump’s school voucher tax credit",
-          "link": "https://timesofsandiego.com/education/2026/12/26/california-school-voucher-tax-credit/",
-          "published": "2026-12-26T17:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Alicia Keys big part of San Diego’s highs in the arts for 2026",
-      "published": "2026-12-26T17:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Alicia Keys big part of San Diego’s highs in the arts for 2026",
-          "link": "https://timesofsandiego.com/arts/2026/12/26/highs-and-lows-san-diego-arts-2026/",
-          "published": "2026-12-26T17:00:00+00:00"
         }
       ]
     },
@@ -173,14 +394,14 @@
     },
     {
       "headline": "Christmas Eve: OB Pier Parking Lot Home to Violence",
-      "published": "2026-12-25T05:14:26+00:00",
+      "published": "2026-12-25T07:14:26+02:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "OB Rag",
           "title": "Christmas Eve: OB Pier Parking Lot Home to Violence",
-          "link": "https://obrag.org/2026/12/christmas-eve-ob-pier-parking-lot-home-to-violence/",
-          "published": "2026-12-25T05:14:26+00:00"
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyFWrukWKswbDgHXhozxgmi?utm_source=follow.it",
+          "published": "2026-12-25T07:14:26+02:00"
         }
       ]
     },
@@ -207,6 +428,19 @@
           "title": "Oceanside preps to broadcast as KOCT goes dark",
           "link": "https://www.northcoastcurrent.com/oceanside-news/2026/12/oceanside-preps-to-broadcast-as-koct-goes-dark/",
           "published": "2026-12-24T22:38:39+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Wednesday’s Super Moon",
+      "published": "2026-12-24T20:54:12+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Wednesday’s Super Moon",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDzwk2JcxwoKtFjgQyIZ2Mny?utm_source=follow.it",
+          "published": "2026-12-24T20:54:12+02:00"
         }
       ]
     },
@@ -272,19 +506,6 @@
           "title": "Coronado author promotes global citizenship for children with book and adventure kit series",
           "link": "https://coronadotimes.com/news/2026/12/24/coronado-author-promotes-global-citizenship-for-children-with-book-and-adventure-kit-series/",
           "published": "2026-12-24T18:59:33+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Wednesday’s Super Moon",
-      "published": "2026-12-24T18:54:12+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Wednesday’s Super Moon",
-          "link": "https://obrag.org/2026/12/wednesdays-super-moon/",
-          "published": "2026-12-24T18:54:12+00:00"
         }
       ]
     },
@@ -445,19 +666,6 @@
       ]
     },
     {
-      "headline": "Jim Desmond leaves legacy of service on Board of Supervisors",
-      "published": "2026-12-23T20:47:35+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times-Advocate (Escondido)",
-          "title": "Jim Desmond leaves legacy of service on Board of Supervisors",
-          "link": "https://www.times-advocate.com/articles/jim-desmond-leaves-legacy-of-service-on-board-of-supervisors/",
-          "published": "2026-12-23T20:47:35+00:00"
-        }
-      ]
-    },
-    {
       "headline": "County seeks housing partners to expand homes for veterans",
       "published": "2026-12-23T16:08:16+00:00",
       "outlet_count": 1,
@@ -523,6 +731,32 @@
       ]
     },
     {
+      "headline": "Mike James at Book-Signing for New Memoir: ‘Lived and Learned in Ocean Beach: Fifty Years on Trouble Street’ — Wednesday, Dec.23rd at Calif Wild Ales",
+      "published": "2026-12-22T23:13:37+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Mike James at Book-Signing for New Memoir: ‘Lived and Learned in Ocean Beach: Fifty Years on Trouble Street’ — Wednesday, Dec.23rd at Calif Wild Ales",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDxmNEkF3pMqQI0WCOXQaJzA?utm_source=follow.it",
+          "published": "2026-12-22T23:13:37+02:00"
+        }
+      ]
+    },
+    {
+      "headline": "3 Stories From the Peninsula on Following Your Craft Dream",
+      "published": "2026-12-22T22:34:02+02:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "3 Stories From the Peninsula on Following Your Craft Dream",
+          "link": "https://api.follow.it/track-rss-story-click/v3/6LOs7Hf7uDyZnC79btVouNhVaL_UTFh6?utm_source=follow.it",
+          "published": "2026-12-22T22:34:02+02:00"
+        }
+      ]
+    },
+    {
       "headline": "Encinitas bookkeeper helps North County businesses thrive",
       "published": "2026-12-22T22:21:49+00:00",
       "outlet_count": 1,
@@ -545,240 +779,6 @@
           "title": "Your rental’s New Year’s resolutions",
           "link": "https://thecoastnews.com/your-rentals-new-years-resolutions/",
           "published": "2026-12-22T22:04:37+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Have yourself a surfy little Christmas",
-      "published": "2026-12-22T21:49:53+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Have yourself a surfy little Christmas",
-          "link": "https://thecoastnews.com/have-yourself-a-surfy-little-christmas/",
-          "published": "2026-12-22T21:49:53+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Mike James at Book-Signing for New Memoir: ‘Lived and Learned in Ocean Beach: Fifty Years on Trouble Street’ — Wednesday, Dec.23rd at Calif Wild Ales",
-      "published": "2026-12-22T21:13:37+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Mike James at Book-Signing for New Memoir: ‘Lived and Learned in Ocean Beach: Fifty Years on Trouble Street’ — Wednesday, Dec.23rd at Calif Wild Ales",
-          "link": "https://obrag.org/2026/12/mike-james-at-book-signing-for-new-memoir-lived-and-learned-in-ocean-beach-fifty-years-on-trouble-street-wednesday-dec-23rd-at-calif-wild-ales/",
-          "published": "2026-12-22T21:13:37+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Partial Human Remains Found at End of Narragansett in OB —  UPDATE: More Remains Found at Dog Beach",
-      "published": "2026-12-22T20:55:55+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Partial Human Remains Found at End of Narragansett in OB —  UPDATE: More Remains Found at Dog Beach",
-          "link": "https://obrag.org/2026/12/partial-human-remains-found-at-end-of-narragansett-in-ob/",
-          "published": "2026-12-22T20:55:55+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "3 Stories From the Peninsula on Following Your Craft Dream",
-      "published": "2026-12-22T20:34:02+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "3 Stories From the Peninsula on Following Your Craft Dream",
-          "link": "https://obrag.org/2026/12/3-stories-from-the-peninsula-on-following-your-craft-dream/",
-          "published": "2026-12-22T20:34:02+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Escondido Charter football beefing up staff to build on breakthrough year",
-      "published": "2026-12-22T20:11:01+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Escondido Charter football beefing up staff to build on breakthrough year",
-          "link": "https://thecoastnews.com/escondido-charter-football-beefing-up-staff-to-build-on-breakthrough-year/",
-          "published": "2026-12-22T20:11:01+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Young lineup has La Costa Canyon girls basketball off to good start",
-      "published": "2026-12-22T19:53:57+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Young lineup has La Costa Canyon girls basketball off to good start",
-          "link": "https://thecoastnews.com/young-lineup-has-la-costa-canyon-girls-basketball-off-to-good-start/",
-          "published": "2026-12-22T19:53:57+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Dutch Bros applies to replace old Denny’s with coffee shop in Encinitas",
-      "published": "2026-12-22T19:17:19+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Dutch Bros applies to replace old Denny’s with coffee shop in Encinitas",
-          "link": "https://thecoastnews.com/dutch-bros-applies-to-replace-old-dennys-with-coffee-shop-in-encinitas/",
-          "published": "2026-12-22T19:17:19+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "County opts not to dissolve special road division in Fallbrook, for now",
-      "published": "2026-12-22T19:10:45+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "County opts not to dissolve special road division in Fallbrook, for now",
-          "link": "https://thecoastnews.com/county-opts-not-to-dissolve-special-road-division-in-fallbrook-for-now/",
-          "published": "2026-12-22T19:10:45+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Oceanside tween becomes star pickleball player",
-      "published": "2026-12-22T18:53:17+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Oceanside tween becomes star pickleball player",
-          "link": "https://thecoastnews.com/oceanside-tween-becomes-star-pickleball-player/",
-          "published": "2026-12-22T18:53:17+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Cartoon: Scott Chambers",
-      "published": "2026-12-22T18:34:29+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Cartoon: Scott Chambers",
-          "link": "https://thecoastnews.com/cartoon-scott-chambers-342/",
-          "published": "2026-12-22T18:34:29+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diegans Demand an End to ICE at Our Airport",
-      "published": "2026-12-22T18:28:56+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "San Diegans Demand an End to ICE at Our Airport",
-          "link": "https://obrag.org/2026/12/san-diegans-demand-an-end-to-ice-at-our-airport/",
-          "published": "2026-12-22T18:28:56+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "A Real-World Conversation About Balboa Park’s Future — Jan. 16 Forum at Mission Valley Library",
-      "published": "2026-12-22T17:50:19+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "A Real-World Conversation About Balboa Park’s Future — Jan. 16 Forum at Mission Valley Library",
-          "link": "https://obrag.org/2026/12/a-real-world-conversation-about-balboa-parks-future-jan-16-forum-at-mission-valley-library/",
-          "published": "2026-12-22T17:50:19+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "County Offices to Close for the Christmas Holiday",
-      "published": "2026-12-22T17:40:52+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "County Offices to Close for the Christmas Holiday",
-          "link": "https://www.countynewscenter.com/county-offices-to-close-for-the-christmas-holiday/?utm_source=rss&utm_medium=rss&utm_campaign=county-offices-to-close-for-the-christmas-holiday",
-          "published": "2026-12-22T17:40:52+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Monday’s Storm Brought Snow to Local San Diego Mountains",
-      "published": "2026-12-22T17:30:10+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Monday’s Storm Brought Snow to Local San Diego Mountains",
-          "link": "https://obrag.org/2026/12/mondays-storm-brought-snow-to-local-san-diego-mountains/",
-          "published": "2026-12-22T17:30:10+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Another Downtown Art Space Gets Pushed Out",
-      "published": "2026-12-22T10:15:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Another Downtown Art Space Gets Pushed Out",
-          "link": "https://voiceofsandiego.org/2026/12/22/another-downtown-art-space-gets-pushed-out/",
-          "published": "2026-12-22T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "The Ghost of an Art Scene Lives in an East Village Luxury Apartment",
-      "published": "2026-12-22T10:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "The Ghost of an Art Scene Lives in an East Village Luxury Apartment",
-          "link": "https://voiceofsandiego.org/2026/12/22/the-ghost-of-an-art-scene-lives-in-an-east-village-luxury-apartment/",
-          "published": "2026-12-22T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "A holiday of traditions",
-      "published": "2026-12-22T03:11:57+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "A holiday of traditions",
-          "link": "https://thecoastnews.com/a-holiday-of-traditions/",
-          "published": "2026-12-22T03:11:57+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Grauer School senior earns pilot’s license at 17",
-      "published": "2026-12-22T02:56:38+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "North Coast Current",
-          "title": "Grauer School senior earns pilot’s license at 17",
-          "link": "https://www.northcoastcurrent.com/top-stories/2026/12/grauer-school-senior-earns-pilots-license-at-17/",
-          "published": "2026-12-22T02:56:38+00:00"
         }
       ]
     }
