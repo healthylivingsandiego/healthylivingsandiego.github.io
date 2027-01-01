@@ -1,7 +1,163 @@
 {
-  "generated_at": "2026-12-31T20:47:32.261911+00:00",
+  "generated_at": "2027-01-01T21:10:03.448742+00:00",
   "story_count": 85,
   "stories": [
+    {
+      "headline": "MTS: Transit central to economic development in region, even as agency faces financial crossroads",
+      "published": "2027-01-01T18:05:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "MTS: Transit central to economic development in region, even as agency faces financial crossroads",
+          "link": "https://timesofsandiego.com/transportation/2027/01/01/mts-report-transit-economic-development-san-diego/",
+          "published": "2027-01-01T18:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "These new California laws take effect Jan. 1",
+      "published": "2027-01-01T16:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "These new California laws take effect Jan. 1",
+          "link": "https://timesofsandiego.com/politics/2027/01/01/new-california-laws-jan-1/",
+          "published": "2027-01-01T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Worst of winter storm expected to hit San Diego Friday with some areas already flooding",
+      "published": "2027-01-01T14:15:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Worst of winter storm expected to hit San Diego Friday with some areas already flooding",
+          "link": "https://timesofsandiego.com/community/2027/01/01/winter-storm-san-diego-friday-rainfall-flooding/",
+          "published": "2027-01-01T14:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "North County cities prep for major New Year’s storm",
+      "published": "2027-01-01T02:29:20+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "North County cities prep for major New Year’s storm",
+          "link": "https://www.northcoastcurrent.com/weather/el-nino/2026/12/north-county-cities-prep-for-major-new-years-storm/",
+          "published": "2027-01-01T02:29:20+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Authorities seek leads in San Marcos vehicle vandalism cases",
+      "published": "2027-01-01T01:51:43+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Authorities seek leads in San Marcos vehicle vandalism cases",
+          "link": "https://www.northcoastcurrent.com/law-enforcement/2026/12/authorities-seek-leads-in-san-marcos-vehicle-vandalism-cases/",
+          "published": "2027-01-01T01:51:43+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Police investigate fatal Carlsbad shooting, second death in San Marcos",
+      "published": "2027-01-01T01:40:52+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Police investigate fatal Carlsbad shooting, second death in San Marcos",
+          "link": "https://www.northcoastcurrent.com/law-enforcement/2026/12/police-investigate-fatal-carlsbad-shooting-second-death-in-san-marcos/",
+          "published": "2027-01-01T01:40:52+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Person injured in Oceanside house fire Christmas Eve",
+      "published": "2027-01-01T01:20:37+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "Person injured in Oceanside house fire Christmas Eve",
+          "link": "https://www.northcoastcurrent.com/law-enforcement/2026/12/person-injured-in-oceanside-house-fire-christmas-eve/",
+          "published": "2027-01-01T01:20:37+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Trump signs bill renaming Escondido post office for heroic Navy fighter pilot",
+      "published": "2026-12-31T23:43:48+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Trump signs bill renaming Escondido post office for heroic Navy fighter pilot",
+          "link": "https://thecoastnews.com/trump-signs-bill-renaming-escondido-post-office-for-heroic-navy-fighter-pilot/",
+          "published": "2026-12-31T23:43:48+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Infill Innovation files for bankruptcy amid millions in investor claims",
+      "published": "2026-12-31T22:43:03+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Infill Innovation files for bankruptcy amid millions in investor claims",
+          "link": "https://thecoastnews.com/infill-innovation-files-for-bankruptcy-amid-millions-in-investor-claims/",
+          "published": "2026-12-31T22:43:03+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego abre refugios ante las tormentas invernales que se intensifican en todo el condado",
+      "published": "2026-12-31T22:17:31+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego abre refugios ante las tormentas invernales que se intensifican en todo el condado",
+          "link": "https://timesofsandiego.com/espanol/2026/12/31/tormenta-san-diego-refugios-areas-riesgo/",
+          "published": "2026-12-31T22:17:31+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Winter storm expected to intensify across San Diego County",
+      "published": "2026-12-31T21:55:44+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "The Coast News",
+          "title": "Winter storm expected to intensify across San Diego County",
+          "link": "https://thecoastnews.com/winter-storm-expected-to-intensify-across-san-diego-county/",
+          "published": "2026-12-31T21:55:44+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "San Diego at odds with state housing law that encourages projects near transit",
+      "published": "2026-12-31T21:30:19+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "San Diego at odds with state housing law that encourages projects near transit",
+          "link": "https://timesofsandiego.com/politics/2026/12/31/san-diego-state-housing-law-transit-sb-79/",
+          "published": "2026-12-31T21:30:19+00:00"
+        }
+      ]
+    },
     {
       "headline": "New cardio hip hop class at the John D. Spreckels Center",
       "published": "2026-12-31T19:56:55+00:00",
@@ -289,19 +445,6 @@
       ]
     },
     {
-      "headline": "Cada vez más migrantes optan por abandonar el país en lugar de esperar a obtener asilo",
-      "published": "2026-12-30T23:21:52+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Cada vez más migrantes optan por abandonar el país en lugar de esperar a obtener asilo",
-          "link": "https://timesofsandiego.com/espanol/2026/12/30/migrantes-abandono-solicitudes-asilo/",
-          "published": "2026-12-30T23:21:52+00:00"
-        }
-      ]
-    },
-    {
       "headline": "County of San Diego Annual Report Highlights Progress on Housing, Mental Health, Public Safety and More",
       "published": "2026-12-30T22:56:57+00:00",
       "outlet_count": 1,
@@ -315,45 +458,6 @@
       ]
     },
     {
-      "headline": "Opinion: A California political juggernaut may have run its course after decades of power",
-      "published": "2026-12-30T22:55:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Opinion: A California political juggernaut may have run its course after decades of power",
-          "link": "https://timesofsandiego.com/opinion/2026/12/30/california-politics-newsom-pelosi-brown-power/",
-          "published": "2026-12-30T22:55:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Muere Luis Natividad, uno de los grandes impulsores del movimiento chicano en San Diego",
-      "published": "2026-12-30T22:54:58+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Muere Luis Natividad, uno de los grandes impulsores del movimiento chicano en San Diego",
-          "link": "https://timesofsandiego.com/espanol/2026/12/30/muere-luis-natividad-movimiento-chicano-san-diego/",
-          "published": "2026-12-30T22:54:58+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "$350M is there to fund a San Diego airport transit connection. Observers wonder why SANDAG isn’t eager to grab it",
-      "published": "2026-12-30T22:25:18+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "$350M is there to fund a San Diego airport transit connection. Observers wonder why SANDAG isn’t eager to grab it",
-          "link": "https://timesofsandiego.com/transportation/2026/12/30/millions-funding-san-diego-airport-transit-sandag/",
-          "published": "2026-12-30T22:25:18+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Obituary – Constance (Connie) Kane Mcintire",
       "published": "2026-12-30T22:07:27+00:00",
       "outlet_count": 1,
@@ -363,19 +467,6 @@
           "title": "Obituary – Constance (Connie) Kane Mcintire",
           "link": "https://thecoastnews.com/obituary-constance-connie-kane-mcintire/",
           "published": "2026-12-30T22:07:27+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "More and more migrants are opting to leave the country rather than wait for asylum",
-      "published": "2026-12-30T21:50:36+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "More and more migrants are opting to leave the country rather than wait for asylum",
-          "link": "https://timesofsandiego.com/immigration/2026/12/30/migrants-voluntary-departure-asylum/",
-          "published": "2026-12-30T21:50:36+00:00"
         }
       ]
     },
@@ -688,97 +779,6 @@
           "title": "Voice of San Diego’s Top 10 Articles of the Year",
           "link": "https://voiceofsandiego.org/2026/12/30/voice-of-san-diegos-top-10-articles-of-the-year/",
           "published": "2026-12-30T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "One dead in early morning Oceanside crash; El Camino Real closed",
-      "published": "2026-12-29T23:34:55+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "One dead in early morning Oceanside crash; El Camino Real closed",
-          "link": "https://thecoastnews.com/one-dead-in-early-morning-oceanside-crash-el-camino-real-closed/",
-          "published": "2026-12-29T23:34:55+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Suspect in shooting at Vista bar parking lot arrested",
-      "published": "2026-12-29T23:31:51+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Suspect in shooting at Vista bar parking lot arrested",
-          "link": "https://thecoastnews.com/suspect-in-shooting-at-vista-bar-parking-lot-arrested/",
-          "published": "2026-12-29T23:31:51+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Fallbrook musician’s murder still unsolved 13 years later",
-      "published": "2026-12-29T22:42:46+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Fallbrook musician’s murder still unsolved 13 years later",
-          "link": "https://thecoastnews.com/fallbrook-musicians-murder-still-unsolved-13-years-later/",
-          "published": "2026-12-29T22:42:46+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Santa Margarita School parents raise concerns over reported threat",
-      "published": "2026-12-29T22:05:55+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Santa Margarita School parents raise concerns over reported threat",
-          "link": "https://thecoastnews.com/santa-margarita-school-parents-raise-concerns-over-reported-threat/",
-          "published": "2026-12-29T22:05:55+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "New Medi-Cal Work Requirement Forms will be Out Soon",
-      "published": "2026-12-29T20:56:30+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "County News Center",
-          "title": "New Medi-Cal Work Requirement Forms will be Out Soon",
-          "link": "https://www.countynewscenter.com/new-medi-cal-work-requirement-forms-will-be-out-soon/?utm_source=rss&utm_medium=rss&utm_campaign=new-medi-cal-work-requirement-forms-will-be-out-soon",
-          "published": "2026-12-29T20:56:30+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Cartoon: Scott Chambers",
-      "published": "2026-12-29T19:52:50+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Cartoon: Scott Chambers",
-          "link": "https://thecoastnews.com/cartoon-scott-chambers-343/",
-          "published": "2026-12-29T19:52:50+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Encinitas Ranch among SoCal’s most-played golf courses in 2026",
-      "published": "2026-12-29T18:16:29+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "The Coast News",
-          "title": "Encinitas Ranch among SoCal’s most-played golf courses in 2026",
-          "link": "https://thecoastnews.com/encinitas-ranch-among-socals-most-played-golf-courses-in-2026/",
-          "published": "2026-12-29T18:16:29+00:00"
         }
       ]
     }
