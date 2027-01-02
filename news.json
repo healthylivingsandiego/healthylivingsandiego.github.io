@@ -1,7 +1,111 @@
 {
-  "generated_at": "2027-01-01T21:10:03.448742+00:00",
+  "generated_at": "2027-01-02T19:14:03.074356+00:00",
   "story_count": 85,
   "stories": [
+    {
+      "headline": "San Diego Politics Predictions for 2027",
+      "published": "2027-01-02T19:04:13+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "San Diego Politics Predictions for 2027",
+          "link": "https://voiceofsandiego.org/2027/01/02/san-diego-politics-predictions-for-2027/",
+          "published": "2027-01-02T19:04:13+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Newsom opts California into Trump’s scholarship tax credit program",
+      "published": "2027-01-02T19:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Newsom opts California into Trump’s scholarship tax credit program",
+          "link": "https://timesofsandiego.com/education/2027/01/02/newsom-opts-california-into-trumps-scholarship-tax-credit-program/",
+          "published": "2027-01-02T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Flash Flood Drowns Ocean Beach on New Year’s Day – A Video",
+      "published": "2027-01-02T17:13:23+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "OB Rag",
+          "title": "Flash Flood Drowns Ocean Beach on New Year’s Day – A Video",
+          "link": "https://obrag.org/2027/01/flash-flood-drowns-ocean-beach-on-new-years-day-a-video/",
+          "published": "2027-01-02T17:13:23+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Have a seat! Literally. Mission Bay High selling pieces of its music history",
+      "published": "2027-01-02T16:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "Have a seat! Literally. Mission Bay High selling pieces of its music history",
+          "link": "https://timesofsandiego.com/education/2027/01/02/have-a-seat-literally-mission-bay-high-selling-pieces-of-its-music-history/",
+          "published": "2027-01-02T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "When Downtown San Diego supplied the Pacific Fleet",
+      "published": "2027-01-02T15:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Times of San Diego",
+          "title": "When Downtown San Diego supplied the Pacific Fleet",
+          "link": "https://timesofsandiego.com/military/2027/01/02/when-downtown-san-diego-supplied-the-pacific-fleet/",
+          "published": "2027-01-02T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "VOSD Podcast: What We Learned in 2026",
+      "published": "2027-01-02T03:00:00+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "Voice of San Diego",
+          "title": "VOSD Podcast: What We Learned in 2026",
+          "link": "https://voiceofsandiego.org/2027/01/01/vosd-podcast-what-we-learned-in-2026/",
+          "published": "2027-01-02T03:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "North County rains in 2027 with heavy storm",
+      "published": "2027-01-02T02:50:25+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "North Coast Current",
+          "title": "North County rains in 2027 with heavy storm",
+          "link": "https://www.northcoastcurrent.com/weather/el-nino/2027/01/north-county-rains-in-2027-with-heavy-storm/",
+          "published": "2027-01-02T02:50:25+00:00"
+        }
+      ]
+    },
+    {
+      "headline": "Lakeside Equestrian Park Closes as Area Floods",
+      "published": "2027-01-01T22:32:55+00:00",
+      "outlet_count": 1,
+      "coverage": [
+        {
+          "source": "County News Center",
+          "title": "Lakeside Equestrian Park Closes as Area Floods",
+          "link": "https://www.countynewscenter.com/lakeside-equestrian-park-closes-flooding/?utm_source=rss&utm_medium=rss&utm_campaign=lakeside-equestrian-park-closes-flooding",
+          "published": "2027-01-01T22:32:55+00:00"
+        }
+      ]
+    },
     {
       "headline": "MTS: Transit central to economic development in region, even as agency faces financial crossroads",
       "published": "2027-01-01T18:05:00+00:00",
@@ -16,26 +120,26 @@
       ]
     },
     {
-      "headline": "These new California laws take effect Jan. 1",
+      "headline": "These new California laws took effect Jan. 1",
       "published": "2027-01-01T16:00:00+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "These new California laws take effect Jan. 1",
+          "title": "These new California laws took effect Jan. 1",
           "link": "https://timesofsandiego.com/politics/2027/01/01/new-california-laws-jan-1/",
           "published": "2027-01-01T16:00:00+00:00"
         }
       ]
     },
     {
-      "headline": "Worst of winter storm expected to hit San Diego Friday with some areas already flooding",
+      "headline": "Worst of winter storm hits San Diego, with residents facing flooding, evacuation warnings, power outages",
       "published": "2027-01-01T14:15:00+00:00",
       "outlet_count": 1,
       "coverage": [
         {
           "source": "Times of San Diego",
-          "title": "Worst of winter storm expected to hit San Diego Friday with some areas already flooding",
+          "title": "Worst of winter storm hits San Diego, with residents facing flooding, evacuation warnings, power outages",
           "link": "https://timesofsandiego.com/community/2027/01/01/winter-storm-san-diego-friday-rainfall-flooding/",
           "published": "2027-01-01T14:15:00+00:00"
         }
@@ -328,19 +432,6 @@
       ]
     },
     {
-      "headline": "Mission Valley on alert: Flood watch issued for New Year’s",
-      "published": "2026-12-31T02:27:22+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "Mission Valley on alert: Flood watch issued for New Year’s",
-          "link": "https://timesofsandiego.com/weather/2026/12/30/san-diego-flood-watch-mission-valley-new-years-day/",
-          "published": "2026-12-31T02:27:22+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Woman dies in Oceanside car crash",
       "published": "2026-12-31T01:15:34+00:00",
       "outlet_count": 1,
@@ -393,19 +484,6 @@
       ]
     },
     {
-      "headline": "‘For Your Consideration’ series shines spotlight on buzzworthy films from 2026",
-      "published": "2026-12-31T00:00:06+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "‘For Your Consideration’ series shines spotlight on buzzworthy films from 2026",
-          "link": "https://timesofsandiego.com/arts/2026/12/30/for-your-consideration-awards-season-films-2026/",
-          "published": "2026-12-31T00:00:06+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Carlsbad police investigate apparent murder-suicide",
       "published": "2026-12-30T23:55:28+00:00",
       "outlet_count": 1,
@@ -428,19 +506,6 @@
           "title": "9 New Changes for Californians in the New Year",
           "link": "https://obrag.org/2026/12/9-new-changes-for-californians-in-the-new-year/",
           "published": "2026-12-30T23:49:35+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego mega ADU-developer files for bankruptcy with $22M in debt",
-      "published": "2026-12-30T23:35:18+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Times of San Diego",
-          "title": "San Diego mega ADU-developer files for bankruptcy with $22M in debt",
-          "link": "https://timesofsandiego.com/business/2026/12/30/san-diego-mega-adu-developer-bankruptcy/",
-          "published": "2026-12-30T23:35:18+00:00"
         }
       ]
     },
@@ -705,19 +770,6 @@
       ]
     },
     {
-      "headline": "Rainbow Over OB Before the Storm",
-      "published": "2026-12-30T18:45:08+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "OB Rag",
-          "title": "Rainbow Over OB Before the Storm",
-          "link": "https://obrag.org/2026/12/rainbow-over-ob-before-the-storm/",
-          "published": "2026-12-30T18:45:08+00:00"
-        }
-      ]
-    },
-    {
       "headline": "Legal Notices, January 1, 2027",
       "published": "2026-12-30T16:01:52+00:00",
       "outlet_count": 1,
@@ -727,58 +779,6 @@
           "title": "Legal Notices, January 1, 2027",
           "link": "https://thecoastnews.com/legal-notices-january-1-2027/",
           "published": "2026-12-30T16:01:52+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Sewage plant expansion will be complete by end of 2027, EPA says",
-      "published": "2026-12-30T14:31:56+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Coronado Times",
-          "title": "Sewage plant expansion will be complete by end of 2027, EPA says",
-          "link": "https://coronadotimes.com/news/2026/12/30/sewage-plant-expansion-will-be-complete-by-end-of-2027-epa-says/",
-          "published": "2026-12-30T14:31:56+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "County Contracting Needs an Oversight Overhaul",
-      "published": "2026-12-30T10:15:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "County Contracting Needs an Oversight Overhaul",
-          "link": "https://voiceofsandiego.org/2026/12/30/county-contracting-needs-an-oversight-overhaul/",
-          "published": "2026-12-30T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "San Diego County Needs to Keep Better Tabs on $2B in Contracts",
-      "published": "2026-12-30T10:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "San Diego County Needs to Keep Better Tabs on $2B in Contracts",
-          "link": "https://voiceofsandiego.org/2026/12/30/san-diego-county-needs-to-keep-better-tabs-on-2b-in-contracts/",
-          "published": "2026-12-30T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "headline": "Voice of San Diego’s Top 10 Articles of the Year",
-      "published": "2026-12-30T10:00:00+00:00",
-      "outlet_count": 1,
-      "coverage": [
-        {
-          "source": "Voice of San Diego",
-          "title": "Voice of San Diego’s Top 10 Articles of the Year",
-          "link": "https://voiceofsandiego.org/2026/12/30/voice-of-san-diegos-top-10-articles-of-the-year/",
-          "published": "2026-12-30T10:00:00+00:00"
         }
       ]
     }
